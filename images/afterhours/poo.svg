@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 188" shape-rendering="crispEdges">
+  <title>A view of the castle from the dungeon</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#11142f"/><stop offset=".36" stop-color="#332448"/><stop offset=".72" stop-color="#925788"/><stop offset="1" stop-color="#ff9f77"/></linearGradient>
+    <radialGradient id="rim"><stop stop-color="#fff5a8" stop-opacity=".81"/><stop offset=".33" stop-color="#ff9970" stop-opacity=".51"/><stop offset="1" stop-color="#ff4b24" stop-opacity="0"/></radialGradient>
+    <radialGradient id="light"><stop stop-color="#b9ffbe" stop-opacity=".75"/><stop offset=".33" stop-color="#5ef2b6" stop-opacity=".48"/><stop offset="1" stop-color="#0b8d86" stop-opacity="0"/></radialGradient>
+    <pattern id="stars" width="103" height="66" patternUnits="userSpaceOnUse">
+      <path fill="#fff4c0" d="M14 16H15V17H14ZM42 29H43V30H42ZM97 58H98V59H97ZM63 11H64V12H63ZM73 44H74V45H73Z"/>
+      <path fill="#aa6690" d="M31 7H32V8H31ZM47 61H48V62H47ZM91 18H92V19H91ZM7 52H8V53H7Z"/>
+    </pattern>
+    <path id="glint" fill="#fffbe8" d="M0-3H1V-1H2V0H4V1H2V2H1V4H0V2H-1V1H-3V0H-1V-1H0Z"/>
+    <g id="spire">
+      <path fill="#282049" d="M-5 63V27H-7V21H-5V15H-3V10H-2V5H-1V1H1V5H2V10H3V15H5V21H7V27H5V63Z"/>
+      <path fill="#513767" d="M1 63V24H5V27H4V63Z"/>
+      <path fill="#ae5570" d="M0 3H1V6H2V12H3V17H5V21H0Z"/>
+      <path fill="#e97e71" d="M5 25H6V27H5ZM2 12H3V16H2ZM3 16H4V20H3Z"/>
+      <path fill="#ffdc86" d="M-3 30H-2V34H-3ZM1 38H2V42H1ZM-3 45H-2V48H-3Z"/>
+    </g>
+    <g id="edge">
+      <path fill="#11142f" d="M0 0H146V12H128V17H101V24H91V29H88V35H86V44H83V37H81V30H75V38H67V46H60V67H54V89H64V101H71V117H106V130H146V158H0Z"/>
+      <path fill="#20234b" d="M47 19H90V24H64V32H55V43H46V51H38V35H43V26H47ZM84 15H114V17H84ZM18 50H31V64H26V72H20V84H11V72H16V61H18ZM37 65H43V70H40V84H45V90H50V96H31V86H35Z"/>
+      <path fill="#2d4270" d="M41 37H46V29H54V25H68V27H57V31H51V38H46V47H41ZM32 80H37V94H45V98H32Z"/>
+      <path fill="#4d7898" d="M63 25H79V26H63ZM34 86H36V90H34Z"/>
+      <use href="#gem" transform="translate(41 107) scale(1.29)"/>
+      <use href="#gem" transform="translate(25 102) rotate(-25) scale(.89)"/>
+      <use href="#gem" transform="translate(50 112) rotate(25) scale(.94)"/>
+    </g>
+    <g id="gem">
+      <circle cy="-13" r="17" fill="url(#light)"/>
+      <path d="M-6 0V-15H-4V-19H-2V-23H1V-20H3V-16H5V1H-6Z" fill="#124e65"/>
+      <path d="M-6-1V-15H-4V-19H-2V-23H1V-20H2V-16H0V-12H-2V-4H-4V-1Z" fill="#21b69a"/>
+      <path d="M-6-10V-15H-4V-19H-2V-23H1V-20H-1V-17H-3V-12H-4V-10Z" fill="#abffc0"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H800V106H0Z"/>
+  <path fill="url(#stars)" d="M0 0H800V76H0Z"/>
+  <use href="#glint" x="338" y="37"/><use href="#glint" x="437" y="23"/><use href="#glint" x="458" y="48"/>
+  <circle fill="url(#rim)" cx="390" cy="71" r="59"/>
+  <path fill="#ffe9aa" d="M409 31H417V32H421V33H424V36H421V35H413V37H410V40H408V48H410V51H414V53H420V52H423V50H426V53H424V55H421V57H417V58H410V57H407V55H404V52H402V48H401V41H402V37H404V34H406V32H409Z"/>
+  <path fill="#d5849d" opacity=".74" d="M271 54H295V52H310V50H339V52H347V54H366V55H271ZM390 61H413V59H426V57H439V59H458V61H478V63H390Z"/>
+  <path fill="#95548d" d="M173 88L219 52L257 75L289 46L305 58L320 42L344 67L353 57L391 89L416 69L429 76L457 38L480 56L501 29L549 72L586 51L613 63L643 55V115H173Z"/>
+  <path fill="#633775" d="M272 83L320 42L307 69L323 62L311 79L352 57L335 89H405L420 77L429 83L457 38L447 66L461 58L454 76L501 29L487 69L511 57L545 90V116H272Z"/>
+  <path fill="#ffc7bc" d="M309 52L320 42L333 55L323 51L324 55L318 50L311 55L315 50ZM443 56L457 38L473 52L464 48L468 56L457 48L453 53L454 48ZM490 45L501 29L516 44L505 38L506 43L499 37Z"/>
+  <path fill="#492b65" d="M71 86L166 77L196 61L225 80L262 64L289 75L313 94L351 69L372 87L408 92L435 88L458 74L470 78L486 67L498 72L557 65L571 76L589 68L616 85L670 65L729 82V116H71Z"/>
+  <path fill="#2c2451" d="M0 71L298 82L313 93L328 91L351 97H391L415 103L444 92L458 88L473 82L485 82L524 61L613 56L800 73V126H0Z"/>
+  <!-- A cluster of lit spires looking down on a hairpin in the river. -->
+  <use href="#spire" transform="translate(359 48) scale(.85)"/>
+  <use href="#spire" transform="translate(387 45) scale(.9)"/>
+  <use href="#spire" transform="translate(371 25) scale(1.2)"/>
+  <path fill="#bd4861" d="M370 26V15H371V16H382V18H387V19H382V21H371V26Z"/>
+  <path fill="#271f43" d="M346 100V75H350V72H353V75H356V72H359V75H367V64H383V74H394V71H398V74H404V103Z"/>
+  <path fill="#483060" d="M375 68H382V73H385V99H375ZM390 77H402V100H390ZM349 79H357V98H349Z"/>
+  <path fill="#ffbf7c" d="M350 81H352V84H350ZM355 85H356V88H355ZM377 72H379V75H377ZM378 80H379V83H378ZM380 86H382V88H380ZM392 80H394V84H392ZM399 88H401V92H399Z"/>
+  <use href="#spire" transform="translate(345 63) scale(.66)"/><use href="#spire" transform="translate(399 58) scale(.7)"/>
+  <path fill="#201d40" d="M304 98H329V93H349V95H363V91H383V97H390V94H405V98H413V101H419V105H305Z"/>
+  <path fill="#11142f" d="M0 87L92 90L133 93H221V95H251V97H295V103H313V105H473V98H493V93H531V89H565V92H672V89H800V188H0Z"/>
+  <use href="#edge"/><use href="#edge" transform="translate(800 0) scale(-1 1)"/>
+</svg>

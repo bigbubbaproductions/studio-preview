@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 52" shape-rendering="crispEdges">
+  <title>A letter sealed with a little heart</title>
+  <defs>
+    <radialGradient id="shine"><stop stop-color="#ff8e71" stop-opacity=".8"/><stop offset="1" stop-color="#ff7b44" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle fill="url(#shine)" cx="20" cy="11" r="13"/>
+  <path fill="#30102a" d="M11 7H13V5H19V7H21V5H27V7H29V13H27V15H25V17H23V19H21V21H19V19H17V17H15V15H13V13H11Z"/>
+  <path fill="#ff4556" d="M13 7H18V9H22V7H27V13H25V14H23V16H21V18H19V16H17V14H15V12H13Z"/>
+  <path fill="#ffad85" d="M13 7H17V8H14V11H13ZM22 7H26V8H22Z"/>
+  <path fill="#fff0c6" d="M14 8H16V10H14ZM4 9H5V11H7V12H5V14H4V12H2V11H4ZM34 14H35V16H37V17H35V19H34V17H32V16H34Z"/>
+  <path fill="#1c0c28" d="M3 25H37V27H39V49H37V51H3V49H1V27H3Z"/>
+  <path fill="#c88457" d="M3 27H37V49H3Z"/>
+  <path fill="#ffcb7d" d="M4 29H36V46H4Z"/>
+  <path fill="#d8824d" d="M4 45H8V43H11V41H14V39H26V41H29V43H32V45H36V47H4Z"/>
+  <path fill="#ffe3a0" d="M6 46H9V44H12V42H15V40H25V42H28V44H31V46H34V47H6Z"/>
+  <path fill="#a85944" d="M4 28H36V33H33V35H30V37H27V39H24V41H16V39H13V37H10V35H7V33H4Z"/>
+  <path fill="#fff2bb" d="M4 27H36V31H33V33H30V35H27V37H24V39H16V37H13V35H10V33H7V31H4Z"/>
+  <path fill="#fffddd" d="M4 27H36V29H4Z"/>
+  <path fill="#ae3742" d="M16 36H19V37H21V36H24V40H22V42H21V43H19V42H18V40H16Z"/><path fill="#fd5b43" d="M16 36H19V37H21V36H24V39H22V40H20V41H19V39H16Z"/>
+  <path fill="#ffc684" d="M17 37H19V38H17Z"/>
+</svg>

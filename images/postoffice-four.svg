@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 220 265" width="220" height="265" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="upright" x1=".1" y1="0" x2=".93" y2="1">
+      <stop stop-color="#fff393"/><stop offset=".33" stop-color="#ffc84a"/><stop offset=".67" stop-color="#f68c29"/><stop offset="1" stop-color="#d45324"/>
+    </linearGradient>
+    <linearGradient id="board" x2=".11" y2="1">
+      <stop stop-color="#fff5a1"/><stop offset=".2" stop-color="#ffdb5c"/><stop offset="1" stop-color="#ef8221"/>
+    </linearGradient>
+    <radialGradient id="bolt" cx=".3" cy=".25" r=".74">
+      <stop stop-color="#fffcd4"/><stop offset=".29" stop-color="#ffd465"/><stop offset=".66" stop-color="#fb891d"/><stop offset="1" stop-color="#a83519"/>
+    </radialGradient>
+    <g id="tack">
+      <circle cy="1.8" r="7.8" fill="#862e1d"/>
+      <circle r="6.8" fill="url(#bolt)" stroke="#b14d24"/>
+      <ellipse rx="2.6" ry="1.65" transform="rotate(-35) translate(0 -3)" fill="#fff8c8"/>
+    </g>
+    <g id="rope">
+      <path stroke="#59151e" stroke-width="4" fill="#ce5525" d="M0-3Q13-9 18-2L6 38q-1 8-9 6L-5 78q-10 5-18-3l6-35q-8 0-5-7Z"/>
+      <path fill="#e39547" d="M0-3Q13-9 17-2L3 37q-2 3-10 2l-4 38q-9 2-12-4l6-33q-9-2-3-8Z"/>
+      <path fill="#fff2a6" d="m3-3 9-1-29 38-3-2Zm-17 44 5-1-12 31Z"/>
+      <path fill="none" stroke="#9d4621" stroke-width="1.65" d="m0-2 13 6M-5 6l15 8M-9 14l14 9m-20-1 16 8m-22 2 14 6m-11 5 10 7m-12 2 12 7m-12 3 10 6m-12 3 9 5"/>
+    </g>
+  </defs>
+
+  <!-- End grain and the burnt edge of the boards -->
+  <g stroke="#32142a" stroke-width="6" fill="#873022">
+    <path d="m124 11 49 1 11 8-1 62-4 14 5 11-1 135-9 10-46 2-6-9 3-82 7-18-9-20Z"/>
+    <path d="m107 8 59 8-12 30-58 76-14 7 4 5-36 51-29 2-9-38 57-85 13-7-4-5Z"/>
+    <path d="m10 143 194-4 7 11-2 43-30 7-39-2-14-3-27 5-78 1-9-9Z"/>
+  </g>
+  <path fill="#ce4e23" d="m180 203-1 39-7 5-2-42ZM54 155l69-95-4 15-52 75Z"/>
+  <path fill="#66202a" d="m127 189 44 1v42l-7-21-33-1-6 19Zm53 15-4 11 2-20 21-3-10 13Z"/>
+  <path fill="url(#upright)" d="m124 11 50 1-3 69 3 24-3 35-4 33 5 23-3 45-18-1-6-6-1 6-19 2 2-38 6-13-9-67-2-7Z"/>
+  <path fill="#ffe476" d="m169 14 6-3-4 70 3 24-3 35-5 1 3-39-3-18Z"/>
+  <path fill="#b54a1d" d="m119 75 11-23 29-12-25 40-7 37Zm11 121 19-11 19 6 3 29-9-11-29-4Z"/>
+  <path fill="#ffa625" d="m136 209-5 19-3-24 15 3 1 21Z"/>
+  <path fill="#fbaa1d" d="m100 18 23-5 21 35-18 30-6-3-10 21-42 54-44 7 2-19Z"/>
+  <path fill="url(#upright)" d="m107 7 56 8-27 37-14 6 2 7-25 34-10 4v9l-38 47-39-10 57-85 13-7-4-5Z"/>
+  <path fill="#fff496" d="m108 7 55 8-5 6-45-5-28 35-4-1Zm-35 57-53 86-8-1 57-85 13-7Z"/>
+  <path fill="#ae441e" d="m129 37-7 21 14-6 17-23-21 20ZM24 135l35 9 19-18-33 4-5-12Z"/>
+
+  <!-- Knots and growth lines on each separate timber -->
+  <path fill="#d8741f" d="M110 29q-10 17-22 40t-45 51l26-32q8-9 10-16Zm28 42q8 48-5 62l3-24Zm13 12q-12 40 4 51-9-29-4-51Zm11-28-4 18 3 29 5-21-5 4Z"/>
+  <g fill="none" stroke="#d4701d" stroke-width="2.1">
+    <path d="M49 109Q91 75 91 63t11-20M66 113q16-8 31-44t19-39m31 39q-10 9-3 42l-1 15"/>
+    <ellipse transform="rotate(29 88 82)" cx="88" cy="82" rx="4" ry="11"/>
+  </g>
+  <path fill="#fff59a" d="m138 71 3-4v29Zm17 35q1-24 4-14l-2 19 4 19Zm-59-3 18-39-4 18Zm-38-2 20-28-6 14Z"/>
+  <path fill="url(#board)" d="m10 143 61-3 14 5 16-4 103-2 3 22-16 6 15 2-2 18-24 3-102-3-9-7-6 8-50 4-4-19 19-7-18-4Z"/>
+  <path fill="#fff293" d="m10 143 61-3 14 5 16-4 103-2-4 6-97 1-18 5-12-4-62 4Z"/>
+  <path fill="#d2661f" d="m15 181 13-4 34 1 19-4 9 4 22-5 48 6 46-8-2 16-24 3-102-3-9-7-6 8-50 4Z"/>
+  <path fill="#ffae2a" d="m13 180 13-3 36-1 54-6 45 3 44-2-2 10-79 1-31-5-13 3-16-1-24 6-24 1Z"/>
+  <path d="m36 156q31-7 53 0t43-1m-89 14q19-13 43-6t40 4m-57 8q34 1 43-5m54-19q21 4 29-2" fill="none" stroke="#db6f24" stroke-width="2"/>
+  <ellipse cx="109" cy="160" rx="13" ry="4" fill="none" stroke="#d87424" stroke-width="2"/>
+  <ellipse cx="106" cy="160" rx="6" ry="1.8" fill="#934021"/>
+  <path fill="#fff68e" d="M101 149h55l-37 3Zm-54 21q17-10 31-7Z"/>
+  <use xlink:href="#tack" x="34" y="160"/>
+  <use xlink:href="#tack" x="47" y="173"/>
+  <use xlink:href="#tack" x="120" y="29"/>
+  <use xlink:href="#tack" x="140" y="34"/>
+  <use xlink:href="#rope" transform="translate(57 139) scale(.67)"/>
+  <use xlink:href="#rope" transform="translate(68 138) scale(.68)"/>
+  <g transform="translate(149 162) rotate(9)" stroke-width="3">
+    <path fill="#872923" stroke="#7f281f" d="m0-23 8 15 17 3-13 13 4 18-16-9-17 9 4-18-12-13 17-3Z"/>
+    <path fill="#ffbf21" stroke="#bc481c" d="m0-27 8 16 17 3-13 13 4 18-16-9-17 9 4-18-12-13 17-3Z"/>
+    <path fill="#ffe751" d="M0-27V1l-8-12-17 3L0 1l-17 22 4-18L0 1l16 22-4-18L0 1l25-9-17-3Z"/>
+    <path fill="#ffffc9" d="M0-27v8l-7 9 1-6Zm-24 19 16-3 3 5Zm8 31L-5 8l-8 6Z"/>
+    <path fill="#e66c1d" d="M0 1v13l-17 9Zm25-9L0 1l12 4Z"/>
+  </g>
+</svg>

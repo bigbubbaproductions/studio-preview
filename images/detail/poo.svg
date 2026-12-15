@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 92" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <title>The long way to the surface through a cavern lit by gems and torches</title>
+  <defs>
+    <linearGradient id="shaft" x2="0" y2="1">
+      <stop stop-color="#11142f"/><stop offset=".28" stop-color="#24214c"/>
+      <stop offset=".57" stop-color="#563572"/><stop offset=".8" stop-color="#293456"/>
+    </linearGradient>
+    <radialGradient id="furnace">
+      <stop stop-color="#ffd67e"/><stop offset=".23" stop-color="#ed815b" stop-opacity=".69"/><stop offset="1" stop-color="#af5374" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#b0fcff"/><stop offset=".13" stop-color="#559dea" stop-opacity=".82"/><stop offset="1" stop-color="#332b9e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="roof" x2="0" y2="1">
+      <stop stop-color="#11142f"/><stop offset="1" stop-color="#11142f" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stone" width="34" height="16" patternUnits="userSpaceOnUse">
+      <path fill="#14122b" d="M0 0h34v1H0zM0 8h34v1H0zM0 1h1v7H0zM19 1h1v7h-1zM9 9h1v7H9zM25 9h1v7h-1z"/>
+      <path fill="#86759a" d="M2 1h14v1H2zM21 1h10v1H21zM12 9h8v1h-8zM27 9h6v1h-6zM3 5h3v1H3z"/>
+    </pattern>
+    <g id="arch">
+      <path fill="#171638" d="M-22 70V16h2v-5h3V8h4V5h5V3H8v2h5v3h4v3h3v5h2v54z"/>
+      <path fill="#2a2051" d="M-18 70V21h2v-6h3v-4h6V8H7v3h6v4h3v6h2v49z"/>
+      <path fill="#75498b" d="M-21 16h2v-5h3V8h4V6h5V4H7v2h5v2h4v3h3v5h2v8h-2v-7h-3v-4h-3v-3H7V8H-7v2h-6v3h-3v4h-3v7h-2z"/>
+      <path fill="#201740" d="M-17 38h34v2h-34zM-8 10h2v52h-2zM6 10h2v52H6zM-1 9h2v53h-2z"/>
+    </g>
+    <g id="torch">
+      <path fill="#120f28" d="M-1 0h3v18h-3zM-4 17h9v2h3v10H5v3h-9v-3h-3V19h3z"/>
+      <circle fill="url(#furnace)" cy="24" r="28"/>
+      <path fill="#ff9c38" d="M-4 20h9v9h-9z"/><path fill="#fff397" d="M-2 19h4v3h2v6h-7v-5h1z"/>
+      <path fill="#fffce7" d="M-1 23h3v4h-3z"/>
+      <path fill="#ffb56b" d="M2 5h1v3H2zM-1 11h1v2h-1zM-4 16h9v1h-9zM-4 30h9v1h-9z"/>
+    </g>
+    <g id="shard">
+      <path fill="#211a60" d="M0 0h5v4h3v4h3v7h-2v9H7v7H5v6h-9v-6h-2v-9h-2V9h2V6h3V3h3z"/>
+      <path fill="#4257b3" d="M1 1h3v4h3v5h2v5H7v8H5v8H3v4h-6v-7h-1v-9h-2v-9h2V7h2V5h3z"/>
+      <path fill="#349ee2" d="M1 2h2v6H1v8h-2v10h-2v-9h-2v-7h2V7h2V5h2z"/>
+      <path fill="#bbfcff" d="M1 1h3v4H2v3H0v3h-2v7h-1v-9h1V6h2V4h1zM5 9h2v3H5z"/>
+      <path fill="#753297" d="M4 16h2v8H4v8H2v3H0v-7h2v-6h2z"/>
+    </g>
+    <g id="gem-bed">
+      <circle fill="url(#glow)" cy="-27" r="37"/>
+      <use href="#shard" transform="translate(1 -42) skewX(-7)"/>
+      <use href="#shard" transform="translate(-19 -30) scale(.7) skewX(19)"/>
+      <use href="#shard" transform="translate(20 -26) scale(.62) skewX(-29)"/>
+      <path fill="#151332" d="M-24-4h6v-4h4v-4h9v3h9v-3h7v4h9v6h3v6h-47z"/>
+      <path fill="#4b3b8a" d="M-14-12h9v3h-7v2h-6v-1h4zM4-12h7v3H4zM11-8h9v2h-9z"/>
+    </g>
+    <g id="ore">
+      <path fill="#11263d" d="M2 0h6v2h2v5H8v2H2V7H0V2h2z"/>
+      <path fill="#11b692" d="M2 1h6v2h1v3H7v2H3V6H1V3h1z"/>
+      <path fill="#96ff79" d="M2 1h6v1H5v2H3v2H1V3h1z"/>
+      <path fill="#eeffcc" d="M2 2h2v2H2z"/>
+    </g>
+    <g id="trail">
+      <use href="#ore"/><use href="#ore" x="12" y="-3"/><use href="#ore" x="21"/>
+      <use href="#ore" x="34" y="-2"/><use href="#ore" x="41"/>
+    </g>
+    <pattern id="stack" width="32" height="9" x="320" y="34" patternUnits="userSpaceOnUse">
+      <path fill="#391c33" d="M4 0h24v2h4v6H0V2h4z"/>
+      <path fill="#9d5241" d="M5 1h22v2h3v4H2V3h3z"/>
+      <path fill="#cf7e48" d="M5 1h8v2h8v1H6v2H2V3h3z"/>
+      <path fill="#ffbb67" d="M5 2h7v1H5zM2 4h4v2H2z"/>
+      <path fill="#6b3241" d="M24 2h3v2h3v3h-8V5h2z"/>
+    </pattern>
+    <path id="spark" fill="#f9ffbf" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+  </defs>
+
+  <path fill="url(#shaft)" d="M0 0h640v92H0z"/>
+  <path fill="url(#stone)" opacity=".29" d="M0 0h640v70H0z"/>
+  <g opacity=".55">
+    <use href="#arch" x="39" y="28"/><use href="#arch" x="101" y="19"/>
+    <use href="#arch" x="163" y="23"/><use href="#arch" x="225" y="16"/>
+    <use href="#arch" x="287" y="24"/><use href="#arch" x="349" y="13"/>
+    <use href="#arch" x="411" y="23"/><use href="#arch" x="473" y="20"/>
+    <use href="#arch" x="535" y="27"/><use href="#arch" x="597" y="19"/>
+  </g>
+  <path fill="#161434" d="M0 0h640v19h-25v12h-5v-7h-8v-7h-32v6h-8v9h-6v-8h-7v-5h-24v5h-6v13h-5v-7h-3v-9h-12v-7h-49v6h-7v9h-4v-6h-8v-6h-29v-5h-33v7h-4v-5h-41v6h-3v-6h-19v4h-4v-7h-23v8h-9v7h-3v-7h-13v-5h-21v6h-12v-4h-23v5h-8v15h-6v-8h-6v-9h-45v6h-7v6h-6v-6h-18v-6H0z"/>
+  <use href="#torch" x="70" y="1"/><use href="#torch" x="195" y="12"/>
+  <use href="#torch" x="274" y="4"/><use href="#torch" x="375" y="8"/>
+  <use href="#torch" x="490" y="2"/><use href="#torch" x="566" y="14"/>
+  <path fill="#12142e" d="M0 50h64v6h39v10h87v-6h37v9h45v6h100v-7h48v-9h62v7h46v-8h40v-8h72v42H0z"/>
+  <path fill="url(#stone)" opacity=".6" d="M0 54h64v6h39v10h87v-6h37v9h45v6h100v-7h48v-9h62v7h46v-8h40v-8h72v40H0z"/>
+  <use href="#gem-bed" transform="translate(33 63) scale(1.15)"/>
+  <use href="#gem-bed" x="153" y="68"/>
+  <use href="#gem-bed" transform="translate(233 74) scale(.72)"/>
+  <use href="#gem-bed" transform="translate(413 78) scale(.89)"/>
+  <use href="#gem-bed" x="524" y="65"/>
+  <use href="#gem-bed" transform="translate(620 61) scale(-1.12 1.12)"/>
+
+  <!-- The tower recedes into darkness above the belt. -->
+  <path fill="url(#stack)" d="M320 2h32v66h-32z"/>
+  <path fill="#161433" d="M311 63h50v13h-50z"/>
+  <path fill="#3f4274" d="M313 65h46v9h-46z"/>
+  <path fill="#777fa3" d="M313 65h46v2h-46zM315 70h2v2h-2zM356 70h2v2h-2z"/>
+  <path fill="#d1884b" d="M330 63h12v2h2v8h-2v2h-12v-2h-2v-8h2z"/>
+  <use href="#ore" x="331" y="64"/>
+  <path fill="#372456" d="M245 69h58v5h8v8h-66zM361 69h37v15h-37z"/>
+  <path fill="#594982" d="M245 69h58v2h-58zM361 69h37v2h-37z"/>
+  <path fill="#1f1a40" d="M242 73h61v6h-61zM361 73h38v6h-38z"/>
+  <use href="#trail" x="372" y="62"/><use href="#trail" x="175" y="57"/>
+  <use href="#ore" x="251" y="61"/><use href="#ore" x="306" y="65"/>
+  <use href="#spark" x="212" y="53"/><use href="#spark" x="245" y="40"/><use href="#spark" x="313" y="50"/>
+  <use href="#spark" x="390" y="55"/><use href="#spark" x="415" y="19"/>
+  <use href="#spark" x="63" y="52"/><use href="#spark" x="474" y="48"/>
+  <path fill="url(#roof)" d="M0 0h640v30H0z"/>
+
+  <path fill="#141430" d="M0 67h40v5h42v-4h30v8h29v-5h38v-4h35v8h18v-4h28v5h45v-2h62v4h35v-6h33v-4h34v4h41v-2h65v-7h65v29H0z"/>
+  <path fill="#294061" d="M10 67h30v2H10zM85 68h27v2H85zM191 67h23v3h-23zM232 71h28v3h-28zM305 74h62v2h-62zM402 72h33v2h-33zM435 68h34v2h-34zM510 70h65v3h-65z"/>
+  <path fill="#1e2645" d="M0 75h25v4h18v-3h63v7h20v-4h17v3h55v-3h40v4h31v-2h26v3h36v-4h32v6h24v-3h35v-6h21v4h36v-5h27v5h42v-5h61v-5h31v21H0z"/>
+</svg>

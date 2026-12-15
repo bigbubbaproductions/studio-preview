@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="332" height="72" viewBox="0 0 332 72" preserveAspectRatio="none">
+  <!-- Repeatable red walnut. Cases rest along the top at y=17. -->
+  <defs>
+    <linearGradient id="top" x2="0" y2="1">
+      <stop stop-color="#51192a"/><stop offset=".16" stop-color="#ac4829"/>
+      <stop offset=".86" stop-color="#e5843a"/><stop offset="1" stop-color="#a94a23"/>
+    </linearGradient>
+    <linearGradient id="end" x2="0" y2="1">
+      <stop stop-color="#77301e"/><stop offset=".07" stop-color="#b9532b"/>
+      <stop offset=".44" stop-color="#9c3924"/><stop offset=".9" stop-color="#6e201e"/>
+      <stop offset="1" stop-color="#4c1820"/>
+    </linearGradient>
+    <linearGradient id="inlay" x2="0" y2="1">
+      <stop stop-color="#ffdb8e"/><stop offset=".5" stop-color="#ffac49"/>
+      <stop offset="1" stop-color="#b85022"/>
+    </linearGradient>
+  </defs>
+  <path fill="#321224" d="M0 0h332v72H0z"/>
+  <path fill="url(#top)" d="M0 2h332v21H0z"/>
+  <g fill="#64231d" opacity=".48">
+    <path d="M0 8h56q23 2 63 0t93 0h120v1h-96Q186 6 94 10L0 9zM0 14q89-2 184 1t148-1v1q-35 4-149 1T0 15z"/>
+    <path d="m14 2 4 19h2L15 2zm303 0-4 19h2l3-19z"/>
+  </g>
+  <path fill="url(#end)" d="M0 23h332v42H0z"/>
+  <path fill="url(#inlay)" d="M0 21h332v6H0z"/>
+  <g fill="none" stroke="#581620" opacity=".52" stroke-linecap="round">
+    <path stroke-width="2" d="M0 34q76 2 105 0c52-4 109 6 156-2 28-5 35 2 71 2M0 51c36 0 47-17 78-10s58 11 110 8 33-12 76-10 26 12 68 12"/>
+    <path d="M0 41q27 1 61-3t97 6 81-6c25-7 53-2 68 0M278 57c-87-13-124 8-200-3s-8 4-78 3M293 51c-18 2-28-5-36-6s-29 3-30 2 20-7 36-5 10 4 30 9z"/>
+    <path stroke-width="2.4" d="M0 60c41 2 90-5 102-2M11 51q19-1 43-6t22 4-42 1M235 53c47-5 51 7 97 7"/>
+  </g>
+  <g fill="none" stroke="#ee8040" stroke-width="1.6" opacity=".55">
+    <path d="M0 36c34 3 83-2 87 0M198 32q31 4 66-1t68 5M0 53c38 0 34-10 67-11s45 19 105 10M202 52q30-19 78-9t52 10M0 63q60 0 74-4M304 61q16 2 28 2"/>
+    <path d="M50 46q13-4 22 1t-22-1M224 57c27-8 52 0 64 0"/>
+  </g>
+  <path fill="#e16f35" opacity=".8" d="M0 65h332v2H0z"/>
+  <path fill="#240e1a" d="M0 70h332v2H0z"/>
+</svg>

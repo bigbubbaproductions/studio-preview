@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="92" height="100" viewBox="0 0 92 100">
+  <!-- A pocket companion for the old mobile games. -->
+  <defs>
+    <linearGradient id="frame" x1=".26" y1="0" x2=".78" y2="1">
+      <stop stop-color="#91f4d7"/><stop offset=".35" stop-color="#34d4c7"/>
+      <stop offset="1" stop-color="#1697a2"/>
+    </linearGradient>
+    <linearGradient id="screen" x2="0" y2="1">
+      <stop stop-color="#32245a"/><stop offset="1" stop-color="#ac519a"/>
+    </linearGradient>
+    <path id="spark" d="M0-9Q1-1 7 0 1 1 0 9-1 1-7 0-1-1 0-9"/>
+  </defs>
+  <g transform="rotate(-14 46 50)" stroke-linejoin="round">
+    <rect x="16" y="9" width="54" height="82" rx="10" fill="#195671" stroke="#100d29" stroke-width="3"/>
+    <rect x="21" y="6" width="53" height="80" rx="10" fill="url(#frame)" stroke="#13213b" stroke-width="2"/>
+    <path d="M23 27V17q0-9 9-9h31q8 0 8 8" fill="none" stroke="#d0ffe5" stroke-width="2.7" stroke-linecap="round"/>
+    <path d="M41 14h13" stroke="#14435c" stroke-width="3.3" stroke-linecap="round"/>
+    <path d="M41 16h13" stroke="#b4fff0" stroke-width="1.1" stroke-linecap="round"/>
+    <rect x="27" y="21" width="41" height="48" fill="url(#screen)" rx="5" stroke="#181733" stroke-width="3"/>
+    <path fill="#e2faff" opacity=".2" d="M29 37V26q0-4 4-4h22L29 53zM29 58l31-36h4L29 63z"/>
+    <circle cx="47" cy="77" r="4.6" fill="#ffc143" stroke="#291936" stroke-width="1.7"/>
+    <path d="M44 76q2-4 6-1" fill="none" stroke="#fff1b6" stroke-width="1.8" stroke-linecap="round"/>
+    <path fill="#ffe156" stroke="#3c1641" stroke-width="1.8" d="m48 31 4 9 10 1-8 7 2 10-9-5-9 5 2-10-7-7 10-1z"/>
+    <path fill="#3f1c49" d="M43 43h2v4h-2zm7 0h2v4h-2z"/>
+    <path d="M46 48q1.5 2 3 0" fill="none" stroke="#3f1c49" stroke-width="1.3" stroke-linecap="round"/>
+  </g>
+  <g fill="#ffd954"><use href="#spark" x="11" y="27"/><use href="#spark" x="81" y="15"/></g>
+  <use href="#spark" transform="translate(17 83) scale(.6)" fill="#fff1be"/>
+</svg>

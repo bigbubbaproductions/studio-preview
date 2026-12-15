@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 188" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>Dusk over the city and the gym lights</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#14152e"/><stop offset=".3" stop-color="#313059"/><stop offset=".65" stop-color="#80507a"/><stop offset="1" stop-color="#ffa861"/></linearGradient>
+    <radialGradient id="sun"><stop stop-color="#ffecaa"/><stop offset=".34" stop-color="#ffc18a" stop-opacity=".62"/><stop offset="1" stop-color="#ffa346" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lamp"><stop stop-color="#ddfffe"/><stop offset=".25" stop-color="#90fff7" stop-opacity=".5"/><stop offset="1" stop-color="#9bf6ff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="beam" x2="0" y2="1"><stop stop-color="#d1fdff" stop-opacity=".29"/><stop offset="1" stop-color="#cbfff6" stop-opacity="0"/></linearGradient>
+    <pattern id="offices" width="12" height="18" patternUnits="userSpaceOnUse">
+      <path fill="#889bd8" d="M0 1H3V3H0ZM5 7H8V9H5Z"/>
+      <path fill="#ffca87" d="M0 7H3V9H0ZM5 1H8V3H5ZM0 13H3V15H0Z"/>
+    </pattern>
+    <pattern id="fence" width="10" height="20" patternUnits="userSpaceOnUse">
+      <path d="M0 0L10 20M0 20L10 0" stroke="#21203e" stroke-width=".95"/>
+    </pattern>
+    <g id="tower">
+      <path fill="#382944" d="M-14-35H15L10-20H-11ZM-16-35L0-44L17-35Z"/>
+      <path d="M-9-25L-13 0M9-25L13 0M-9-19L10-3M9-19L-10-3" stroke="#382944" stroke-width="2.6"/>
+      <path d="M-10-33H11M-9-29H10M-8-25H9" stroke="#674262" stroke-width=".85"/>
+    </g>
+    <g id="block">
+      <path d="M-5 0V-43H8V-63H11V-70H13V-63H21V-28H25V-42H32V-55H48V-29H54V-38H64V-44H72V-52H80V-57H83V-52H91V-29H101V-18H112V0Z" fill="currentColor"/>
+      <path fill="url(#offices)" d="M10-58H18V-19H10ZM34-47H45V-31H34ZM26-37H31V-23H26ZM54-32H64V-24H54ZM76-48H89V-40H76ZM77-33H83V-21H77Z"/>
+    </g>
+    <g id="light">
+      <path d="M-10 0L10-1L76 94L-9 97Z" fill="url(#beam)"/>
+      <path d="M0 1V76" stroke="#18223b" stroke-width="2.6"/>
+      <path d="M0 8L-9-2M0 8L12 3" stroke="#346176" stroke-width="1.7"/>
+      <g transform="rotate(17)">
+        <rect x="-13" y="-6" width="26" height="11" rx="2" fill="#214761" stroke="#18213d" stroke-width="1.4"/>
+        <ellipse rx="36" ry="28" fill="url(#lamp)"/>
+        <path d="M-10-2.9H10M-10 2H10" stroke="#fffde4" stroke-width="3.9" stroke-dasharray=".2 4.8"/>
+      </g>
+    </g>
+    <g id="side">
+      <path fill="url(#fence)" d="M0 65H110V127H0Z"/>
+      <path d="M0 63H109M32 63V127M94 63V127" stroke="#20354e" stroke-width="2.7"/>
+      <path d="M0 64H107" stroke="#45989e" stroke-width=".9"/>
+      <use href="#light" transform="translate(27 49) scale(1.36)"/>
+    </g>
+    <path id="star" fill="#ffdf8b" d="M0-3L.75-.67L3 0L.75.67L0 3L-.75.67L-3 0L-.75-.67Z"/>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H800V110H0Z"/>
+  <ellipse fill="url(#sun)" cx="384" cy="53" rx="91" ry="65"/>
+  <circle fill="#fff3b3" cx="384" cy="51" r="18"/>
+  <path fill="#dc7092" opacity=".55" d="M305 64H328L335 60H372L378 63H394L396 65H305ZM399 49H417L422 46H438L443 48H462L470 50H399Z"/>
+  <path d="M351 58H378M365 62H404M434 67H462" stroke="#ffc196" stroke-width="1.3" opacity=".8"/>
+  <use href="#star" x="341" y="31"/><use href="#star" x="399" y="26"/><use href="#star" x="447" y="23"/><use href="#star" x="491" y="46"/>
+  <g color="#514066">
+    <use href="#block" transform="translate(240 107) scale(1.23 .88)"/>
+    <use href="#block" transform="translate(354 109) scale(.63 .42)"/>
+    <use href="#block" transform="translate(422 107) scale(1.1 .87)"/>
+  </g>
+  <g color="#2e2b53">
+    <use href="#block" transform="translate(97 116) scale(1.46 1.27)"/>
+    <use href="#block" transform="translate(254 126) scale(1.31 .79)"/>
+    <use href="#block" transform="translate(397 117) scale(.95 .44)"/>
+    <use href="#block" transform="translate(496 116) scale(1.56 .98)"/>
+  </g>
+  <use href="#tower" transform="translate(323 99) scale(.84)"/>
+  <use href="#tower" transform="translate(458 95) scale(.62)"/>
+  <path fill="#14152e" d="M0 82H299V94H320V100H343V106H457V102H478V83H800V188H0Z"/>
+  <path fill="url(#fence)" d="M280 83H515V103H280Z"/>
+  <path d="M280 83H515M324 83V100M357 83V100M397 83V100M437 83V100M471 83V100" stroke="#191a37" stroke-width="1.95"/>
+  <path d="M280 82H515" stroke="#62959e" stroke-width="1"/>
+  <use href="#side"/><use href="#side" transform="translate(800) scale(-1 1)"/>
+</svg>

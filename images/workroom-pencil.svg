@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 54 534" fill="none" stroke="#301429" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <title>Red cedar pencil</title>
+  <defs>
+    <linearGradient id="brass">
+      <stop stop-color="#c5753a"/><stop offset=".18" stop-color="#ffd673"/><stop offset=".28" stop-color="#fffcb0"/>
+      <stop offset=".38" stop-color="#ffcd72"/><stop offset=".63" stop-color="#de8638"/><stop offset=".92" stop-color="#ae462d"/><stop offset="1" stop-color="#e89535"/>
+    </linearGradient>
+    <g id="ridge"><path fill="url(#brass)" d="M3 0q23 4 48 1v7Q25 12 3 7z" stroke-width="2"/></g>
+  </defs>
+  <path d="M6 39V11Q11 1 28 2q18 1 20 8v28Z" fill="#ee6f64"/>
+  <path d="M10 31V13Q11 6 30 7" stroke="#ffb27b" stroke-width="5"/>
+  <path fill="#bd3a48" stroke="none" d="M48 36H7v-7q33 3 33-22 9-1 8 29"/>
+  <path d="M5 78h44v378l-23 75-21-75Z" fill="#b32e39"/>
+  <path d="M7 84h7v373l-7-4Zm9 1h18v377l-19 1Z" fill="#ef6241" stroke="none"/>
+  <path d="M8 437V86h4v353zm9-58V89h3v289zM7 462v-9h5z" fill="#ffb457" stroke="none"/>
+  <path d="M41 85v356" stroke="#8a1f39" stroke-width="6"/>
+  <path d="M15 93v199m0 112v52" stroke-width="1.7" opacity=".67"/>
+  <path d="M6 454q5-10 10 0 10-10 17 0 11-7 16 2l-23 75Z" fill="#f5b671"/>
+  <path d="m9 454 8 2 7 47zm9 1 12-3-3 45z" fill="#ffe9a2" stroke="none"/>
+  <path d="m34 456 11-1-17 58Z" fill="#cc7246" stroke="none"/>
+  <path d="M19 506q8-5 14 0l-7 25Z" fill="#463654"/>
+  <path d="m23 508 2 6" stroke="#aaa6bf" stroke-width="2"/>
+  <path d="M5 33q15 3 44 1v54Q32 91 5 87Z" fill="url(#brass)"/>
+  <use href="#ridge" y="33"/><use href="#ridge" y="47"/><use href="#ridge" y="67"/><use href="#ridge" y="81"/>
+  <path d="m25 106 3 8 8 1-7 5 2 8-6-4-7 4 2-8-7-5 9-1z" stroke="#8a2c31" stroke-width="1.5" fill="url(#brass)"/>
+  <g stroke="#ffd373" stroke-width="2"><path d="M19 145h11m-11 6h11M24 164v47m0 13v22"/></g>
+</svg>

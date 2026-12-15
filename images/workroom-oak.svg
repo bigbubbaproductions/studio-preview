@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 384" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>Three hand-planed boards</title>
+  <defs>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#e3804e" stop-opacity=".62"/>
+      <stop offset=".04" stop-color="#ad4735" stop-opacity=".32"/>
+      <stop offset=".13" stop-color="#904334" stop-opacity=".06"/>
+      <stop offset=".8" stop-color="#33152f" stop-opacity=".06"/>
+      <stop offset=".96" stop-color="#311733" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#260e23" stop-opacity=".71"/>
+    </linearGradient>
+    <g id="grain">
+      <path fill="url(#edge)" d="M0 0h1080v128H0z"/>
+      <g stroke-width="3" stroke="#461a28" opacity=".56">
+        <path d="M0 21q246 1 326-4m46-1q48-3 99-2m21 0q20 0 51 2c170 11 287-3 461 2l76 3M0 42q74-1 173-5c106-4 173 30 268 22q97-2 146-14m44-5q37-6 70-3c115 14 277 5 379 5"/>
+        <path d="M17 34q126-8 190-4m-5-3q54-5 147 18c50 12 120 7 165 0M0 66c45 0 55-14 124-14s58 26 135 29q134 0 191 8m41-1 63-9m83-11c70-10 88 18 204 8s134-10 239-10"/>
+        <path d="M0 94q46 1 81-7m82 5q136 1 211 6c69 6 114 0 178-4m22 0q54 1 141-1c131-4 220 11 310 3l55-2M30 109l113 2m36-7q100-1 172 5m33-1 194-6m9 1c180 3 240 21 397 8"/>
+      </g>
+      <g stroke="#d98b50" stroke-width="2.6" opacity=".43">
+        <path d="M20 25q44 0 93-2m33 1q79-6 129-2m41 6q30 4 61 4m21-7 73 2m146 6c85-17 242 16 343 4m-8-10h86M13 72q50-2 74-14m41 5q32-7 53 9m-1 2q25 13 72 14m23-22c56 5 112 15 237-1m60 4q46-14 86-17m113 0c93 5 120 9 223 0"/>
+        <path d="M57 106q14 1 54-2m112 9 54 1m127-15 49 1m102 8 131-2m42 1q68-9 156-7m14 2 32 1"/>
+      </g>
+      <g fill="#451b2a" opacity=".68">
+        <path d="M0 1h1080v3H846l-18 3-76-1-46-3-210 1-76 3-32-2-258 2-26 4-29-2-35-5H0zM0 128v-3l259-4-42 4 262-1 55-3 58 3 206-4-5 3 235 2h52v3z"/>
+        <path d="M489 41q91-1 146-13l-74 6-42 1 34 1zM766 82l128-2 40-6-90 4zM72 81q37-29 77-11c34 18-8 21-25 18q-32-7-52-7Z"/>
+      </g>
+      <path stroke="#d08248" stroke-width="2.4" opacity=".55" d="M42 85c54-3 49-39 109-17 32 12 23 28 0 28h-40m0-14q35 9 31-3t-34 1q15 3 18-4"/>
+      <path stroke="#35142b" stroke-width="2.6" d="M0 128h1080M1 0h1078"/>
+      <path stroke="#e99556" stroke-width="2.5" opacity=".5" d="M31 3h239m33 0h54m32 0h103m156 0h180m48 0h111"/>
+    </g>
+  </defs>
+  <path fill="#874234" d="M0 0h1080v128H0z"/>
+  <path fill="#914333" d="M0 128h1080v128H0z"/>
+  <path fill="#773535" d="M0 256h1080v128H0z"/>
+  <use href="#grain"/>
+  <use href="#grain" transform="translate(1080 128) scale(-1 1)"/>
+  <g transform="translate(-358 256)"><use href="#grain"/><use href="#grain" x="1080"/></g>
+</svg>

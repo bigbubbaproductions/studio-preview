@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 104" shape-rendering="crispEdges">
+  <title>A gem-studded post chute in the dungeon</title>
+  <defs>
+    <radialGradient id="blue"><stop stop-color="#2acaff"/><stop offset=".36" stop-color="#366ee2" stop-opacity=".73"/><stop offset="1" stop-color="#394bb0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="flame"><stop stop-color="#fff07e"/><stop offset=".28" stop-color="#ffb43d" stop-opacity=".9"/><stop offset="1" stop-color="#ff6349" stop-opacity="0"/></radialGradient>
+    <g id="crystal">
+      <path fill="#110f2c" d="M-1-26H2V-23H4V-20H6V-16H8V-3H7V2H4V4H-4V1H-6V-6H-7V-19H-5V-22H-3V-24H-1Z"/>
+      <path fill="#4e56aa" d="M0-24H2V-21H4V-18H6V-4H5V2H-3V-2H-5V-18H-3V-21H-1V-23H0Z"/>
+      <path fill="#577ef1" d="M0-24H2V-21H4V-18H2V-15H-1V-7H-3V-3H-5V-18H-3V-21H-1V-23H0Z"/>
+      <path fill="#76e9ff" d="M0-24H2V-20H0V-17H-2V-12H-4V-7H-5V-18H-3V-21H-1V-23H0Z"/>
+      <path fill="#252b6b" d="M2-15H4V-10H6V-4H5V2H0V-3H2Z"/>
+      <path fill="#917ae7" d="M-3-5H-1V-1H2V-3H4V1H-2V-2H-3Z"/>
+      <path fill="#e2fdff" d="M0-24H1V-22H0V-20H-2V-17H-4V-20H-2V-22H0Z"/>
+    </g>
+    <g id="gem">
+      <path fill="#10172f" d="M0 0H8V2H10V7H8V9H6V11H0V9H-2V7H-4V2H0Z"/>
+      <path fill="#24827b" d="M0 2H7V3H8V6H6V8H4V9H2V8H0V6H-2V3H0Z"/>
+      <path fill="#1cec9a" d="M0 2H7V3H8V5H-2V3H0ZM1 5H4V8H2V7H1Z"/>
+      <path fill="#b2ffbf" d="M0 2H4V3H2V5H-1V3H0Z"/>
+    </g>
+    <g id="spark"><path fill="#b0ebff" d="M0-3H1V-1H2V0H4V1H2V2H1V4H0V2H-1V1H-3V0H-1V-1H0Z"/><path fill="white" d="M0-1H1V2H0Z"/></g>
+    <g id="brick">
+      <path fill="#161933" d="M1 0H21V1H22V10H0V2H1Z"/>
+      <path fill="currentColor" d="M1 1H20V2H21V8H1Z"/>
+      <path fill="#7687bd" opacity=".35" d="M1 1H19V2H2V5H1Z"/>
+    </g>
+    <g id="pin">
+      <path fill="#15122a" d="M-2-3H2V-2H3V2H2V3H-2V2H-3V-2H-2Z"/>
+      <path fill="#d87823" d="M-2-2H2V2H-2Z"/><path fill="#fffaa0" d="M-2-2H1V0H-2Z"/>
+    </g>
+  </defs>
+  <ellipse cx="98" cy="58" rx="94" ry="45" fill="url(#blue)" opacity=".47"/>
+  <g color="#242a54">
+    <use href="#brick" x="39" y="32"/><use href="#brick" x="61" y="32"/><use href="#brick" x="83" y="32"/>
+    <use href="#brick" x="49" y="42"/><use href="#brick" x="71" y="42"/><use href="#brick" x="93" y="42"/>
+    <use href="#brick" x="17" y="52"/><use href="#brick" x="39" y="52"/><use href="#brick" x="61" y="52"/><use href="#brick" x="83" y="52"/>
+    <use href="#brick" x="27" y="62"/><use href="#brick" x="71" y="62"/><use href="#brick" x="93" y="62"/>
+    <use href="#brick" x="144" y="42"/><use href="#brick" x="155" y="52"/><use href="#brick" x="144" y="62"/>
+  </g>
+  <g color="#1a2043">
+    <use href="#brick" x="49" y="22"/><use href="#brick" x="71" y="22"/><use href="#brick" x="83" y="12"/>
+    <use href="#brick" x="27" y="42"/><use href="#brick" x="155" y="32"/>
+  </g>
+  <path fill="#10102a" d="M13 84H36V78H168V81H182V85H190V90H166V95H138V99H92V96H58V93H29V91H12Z"/>
+  <path fill="#363961" d="M14 82H171V84H185V88H159V90H168V93H141V95H111V97H96V95H67V92H36V90H14Z"/>
+  <path fill="#555385" d="M17 82H165V84H177V85H156V87H167V88H142V91H117V94H105V93H80V90H58V87H27V85H17Z"/>
+  <path fill="#141430" d="M12 86H54V89H36V88H12ZM63 90H108V91H92V92H62ZM104 86H149V88H104ZM103 94H124V95H103Z"/>
+  <path fill="#80c2f1" d="M15 84H27V85H15ZM101 86H117V87H101ZM164 87H177V88H164ZM155 90H161V91H155ZM114 94H119V95H114Z"/>
+  <!-- Heavy stone courses and the copper chute. -->
+  <path fill="#100f2b" d="M84 83V42H86V34H89V28H94V22H99V17H106V13H114V11H125V13H132V16H138V20H144V26H148V33H152V40H154V81H157V86H82V83Z"/>
+  <path fill="#343961" d="M87 81V43H89V35H93V27H98V22H104V18H112V15H124V16H132V19H137V23H142V28H146V35H150V43H152V81Z"/>
+  <path fill="#5a5f91" d="M88 44V36H92V29H97V23H102V19H111V16H127V18H134V21H139V26H144V32H146V37H140V34H137V30H132V26H127V24H110V27H104V32H100V36H96V44Z"/>
+  <path fill="#8a8bb0" d="M88 44V36H91V30H96V24H101V19H110V15H124V17H111V21H103V25H98V31H93V37H90V44Z"/>
+  <path fill="#1d1839" d="M86 46H99V48H86ZM88 35H94V37H98V39H92V37H88ZM100 21H103V25H105V32H103V26H100ZM135 20H138V26H136V31H133V27H135ZM138 38H142V35H149V37H144V39H138ZM138 46H153V48H138Z"/>
+  <path fill="#171635" d="M98 79V42H100V37H103V32H108V29H114V27H125V29H131V33H135V38H138V43H140V79Z"/>
+  <path fill="#282c50" d="M101 78V43H104V39H108V34H115V32H124V33H130V36H133V40H136V78Z"/>
+  <g color="#484c79">
+    <use href="#brick" transform="translate(86 48) scale(.56 1.4)"/><use href="#brick" transform="translate(86 62) scale(.56 1.4)"/>
+    <use href="#brick" transform="translate(140 48) scale(.56 1.4)"/><use href="#brick" transform="translate(140 62) scale(.56 1.4)"/>
+    <use href="#brick" transform="translate(83 76) scale(.83 .9)"/><use href="#brick" transform="translate(137 76) scale(.83 .9)"/>
+  </g>
+  <path fill="#100f2a" d="M109 10H129V22H127V29H111V23H109Z"/>
+  <path fill="#49487d" d="M111 12H127V20H125V27H113V20H111Z"/><path fill="#7d81ad" d="M111 12H127V14H113V19H111Z"/>
+  <use href="#gem" x="116" y="13"/><ellipse fill="url(#blue)" cx="119" cy="18" rx="19" ry="15" opacity=".48"/>
+  <path fill="#15122c" d="M94 44H143V67H139V77H98V67H94Z"/>
+  <path fill="#844530" d="M96 46H141V65H137V73H100V65H96Z"/>
+  <path fill="#df842f" d="M96 46H141V51H137V61H140V63H96V61H100V51H96Z"/>
+  <path fill="#ffe068" d="M96 46H141V48H99V52H96Z"/>
+  <path fill="#552239" d="M101 50H136V62H101ZM100 65H138V68H100Z"/><path fill="#110d25" d="M102 52H135V61H102Z"/>
+  <path fill="#ffcc65" d="M100 63H138V65H100Z"/><use href="#pin" x="138" y="55"/><use href="#pin" x="134" y="70"/>
+  <path fill="#5d3034" d="M106 41V38H109V36H112V33H117V30H122V28H125V35H129V38H132V42H106Z"/>
+  <path fill="#d88427" d="M108 40V38H112V36H115V34H119V31H123V35H126V38H129V41Z"/>
+  <path fill="#ffe27d" d="M108 39H112V38H118V40H108ZM114 35H120V36H114ZM119 31H122V33H119Z"/>
+  <!-- Light and facets. -->
+  <path fill="#422744" d="M36 13H39V26H43V29H45V41H42V44H33V42H30V29H32V26H36Z"/>
+  <path fill="#eda13f" d="M37 14H38V28H41V30H43V40H32V30H34V28H37Z"/>
+  <circle fill="url(#flame)" cx="37" cy="35" r="23"/><path fill="#fffba6" d="M34 31H41V39H34Z"/><path fill="white" d="M35 31H39V36H35Z"/>
+  <ellipse fill="url(#blue)" cx="155" cy="66" rx="33" ry="29"/>
+  <use href="#crystal" transform="translate(163 76) rotate(34) scale(.87)"/>
+  <use href="#crystal" transform="translate(157 78) rotate(5) scale(1.23)"/>
+  <use href="#crystal" transform="translate(150 80) rotate(-29) scale(.82)"/>
+  <use href="#gem" x="140" y="77"/><use href="#gem" x="154" y="76"/>
+  <use href="#gem" x="121" y="81"/><use href="#gem" transform="translate(105 85) scale(.73)"/>
+  <use href="#crystal" transform="translate(32 80) rotate(-23) scale(.82)"/>
+  <use href="#crystal" transform="translate(26 80) rotate(-44) scale(.53)"/>
+  <use href="#gem" transform="translate(32 77) scale(.78)"/>
+  <use href="#spark" x="171" y="49"/><use href="#spark" x="87" y="22"/><use href="#spark" x="135" y="79"/><use href="#spark" x="17" y="56"/>
+</svg>

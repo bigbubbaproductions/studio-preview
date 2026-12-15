@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 -10 500 296" width="500" height="296" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="saddle" x1="0" y1="0" x2=".26" y2="1">
+      <stop stop-color="#c7542e"/><stop offset=".4" stop-color="#85283a"/><stop offset="1" stop-color="#491734"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" y1=".15" x2=".84" y2=".7">
+      <stop stop-color="#f98422"/><stop offset=".46" stop-color="#fff171"/><stop offset="1" stop-color="#ee952b"/>
+    </linearGradient>
+    <g id="ring">
+      <rect width="33" height="52" rx="11" fill="url(#brass)" stroke="#430f22" stroke-width="4"/>
+      <rect width="16" height="31" x="8" y="11" rx="4" fill="#381126"/>
+      <path fill="#a03525" stroke="#55142c" stroke-width="4" d="M13 24h35v29L9 36Z"/>
+      <path fill="#ffd06b" d="M15 25h28v4l-28-1Z"/>
+    </g>
+  </defs>
+  <path d="M47 117C116-21 384-23 454 105" stroke="#250d26" fill="none" stroke-width="39"/>
+  <path d="M47 117C116-21 384-23 454 105" stroke="url(#saddle)" fill="none" stroke-width="31"/>
+  <path d="M37 116C121-48 404-11 466 99" fill="none" stroke="#d88644" stroke-width="3" stroke-dasharray="8 6"/>
+  <path fill="url(#saddle)" stroke="#290f26" stroke-width="6" d="M31 107Q44 76 250 80t217 23v122q-7 38-42 41l-359-1q-31-2-35-37Z"/>
+  <use xlink:href="#ring" transform="translate(11 89) rotate(8)"/>
+  <use xlink:href="#ring" transform="translate(489 89) scale(-1 1) rotate(8)"/>
+  <rect x="56" y="91" width="384" height="88" rx="29" fill="#37132a" stroke="#ed7733" stroke-width="4"/>
+  <g transform="translate(101 19) rotate(8)" stroke="#4e162a" stroke-width="5">
+    <rect width="184" height="155" rx="5" fill="#ffe8b6"/>
+    <rect x="14" y="14" width="156" height="104" rx="3" fill="#5066b5"/>
+    <circle fill="#ffc239" cx="111" cy="62" r="28" stroke="none"/>
+    <path fill="#25736b" d="m15 74 53-37 39 35 33-22 29 21v46H15Z" stroke="none"/>
+    <path fill="#fff0cf" d="m50 50 18-13 16 15-10 1-6-4-7 5Z" stroke="none"/>
+  </g>
+  <g transform="translate(213 51) rotate(-8)">
+    <rect width="165" height="123" rx="7" fill="#ffdd8f" stroke="#50142b" stroke-width="5"/>
+    <path fill="#fff0be" stroke="#c06634" stroke-width="3" d="M7 4h151l-67 68q-9 8-20-1Z"/>
+    <circle fill="#cc2731" stroke="#8a2232" stroke-width="3" cx="83" cy="58" r="23"/>
+    <path fill="url(#brass)" d="m83 41 5 10 11 2-8 8 2 11-10-6-10 6 1-11-7-8 11-3Z"/>
+  </g>
+  <path fill="url(#saddle)" stroke="#2e0d27" stroke-width="7" d="M49 121q0-15 36-10l51 9q128 15 239-4l36-9q36-7 41 17l-3 125q-2 26-35 27l-323 1q-41 0-43-30Z"/>
+  <path d="M55 122q0-12 34-5l50 9q128 14 238-4l33-9q34-8 35 12" stroke="#f6903b" stroke-width="6" fill="none"/>
+  <path d="M69 131q174 32 359-4l2 116q0 16-22 17H96q-30 0-27-16Z" stroke="#ffc85d" stroke-width="3.2" stroke-dasharray="8 6" fill="none"/>
+  <path fill="#ec6f31" d="M72 273q-19-2-25-31l6-52q6 70 29 77ZM450 219q-11 37-41 49l20 2q16-5 21-22Z"/>
+  <g fill="url(#brass)" stroke="#53132d" stroke-width="3">
+    <circle cx="68" cy="143" r="8"/><circle cx="429" cy="141" r="8"/>
+    <circle cx="80" cy="248" r="8"/><circle cx="419" cy="246" r="8"/>
+  </g>
+</svg>

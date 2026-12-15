@@ -1,0 +1,27 @@
+<svg width="98" height="110" viewBox="0 0 98 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="steel" x1=".13" y1=".12" x2=".96" y2=".88">
+      <stop stop-color="#e4712a"/><stop offset=".19" stop-color="#fff7a8"/><stop offset=".42" stop-color="#ffa838"/><stop offset=".72" stop-color="#ac4b2a"/><stop offset=".88" stop-color="#ffaf30"/><stop offset="1" stop-color="#fff698"/>
+    </linearGradient>
+    <linearGradient id="glaze" x2=".9" y2=".6"><stop stop-color="#fffba4"/><stop offset=".36" stop-color="#f2a334"/><stop offset=".59" stop-color="#ffeb76"/><stop offset=".98" stop-color="#b85817"/></linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <circle cx="75" cy="18" r="14" fill="#2c1532" stroke="#261020" stroke-width="4"/>
+    <circle cx="75" cy="18" r="11" stroke="url(#steel)" stroke-width="6"/>
+    <path id="fold" d="M64 20C53 23 47 9 37 18S39 49 45 59" stroke="#2e1223" stroke-width="12"/>
+    <path d="M64 20C53 23 47 9 37 18S39 49 45 59" stroke="#ae4821" stroke-width="7"/>
+    <path d="M64 20C53 23 47 9 37 18S39 49 45 59" stroke="#ffb534" stroke-width="7" stroke-dasharray="4 6"/>
+    <path d="M76 14C64 9 48 13 43 27S49 46 44 60" stroke="#301120" stroke-width="13"/>
+    <path d="M76 14C64 9 48 13 43 27S49 46 44 60" stroke="#ce5821" stroke-width="8"/>
+    <path d="M76 12C64 7 47 12 42 26S48 45 43 59" stroke="#ffab30" stroke-width="5"/>
+    <path d="M76 10C64 5 47 10 41 26S46 45 42 57" stroke="#fff382" stroke-width="3.7" stroke-dasharray="3 6"/>
+    <path d="M38 51q7-1 12 0l2 15q-8 5-16 0Z" fill="url(#glaze)" stroke="#30112b" stroke-width="3"/>
+    <path d="M40 56h7m-7 5h8" stroke="#9c4523" stroke-width="2.2"/>
+    <ellipse cx="44" cy="77" rx="7.9" ry="10" stroke="#240b25" stroke-width="9"/>
+    <ellipse cx="44" cy="77" rx="7.9" ry="10" stroke="url(#steel)" stroke-width="4"/>
+    <path d="M37 74q1-5 7-6" stroke="#fffcbb" stroke-width="2.4"/>
+    <ellipse cx="44" cy="94" rx="12.5" ry="13" fill="#421532" stroke="#190923" stroke-width="3"/>
+    <ellipse cx="44" cy="94" rx="9.6" ry="10.4" stroke="url(#glaze)" stroke-width="5"/>
+    <path d="M43 87q3-1 6-3" stroke="#df8038" stroke-width="4.5"/>
+  </g>
+</svg>

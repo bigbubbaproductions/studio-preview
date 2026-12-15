@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 92" preserveAspectRatio="none">
+  <title>Opening night at the fairground beyond the farm</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#1e1123"/><stop offset=".24" stop-color="#302152"/>
+      <stop offset=".45" stop-color="#784073"/><stop offset=".61" stop-color="#f17461"/>
+      <stop offset=".74" stop-color="#ffc760"/>
+    </linearGradient>
+    <linearGradient id="tent" x2=".4" y2="1">
+      <stop stop-color="#ff8772"/><stop offset=".53" stop-color="#de3642"/><stop offset="1" stop-color="#942044"/>
+    </linearGradient>
+    <linearGradient id="silk" x2=".12" y2="1">
+      <stop stop-color="#fffdb3"/><stop offset="1" stop-color="#ffba68"/>
+    </linearGradient>
+    <radialGradient id="fire">
+      <stop stop-color="#fff4a1"/><stop offset=".16" stop-color="#ffd459" stop-opacity=".77"/>
+      <stop offset=".72" stop-color="#ff6533" stop-opacity=".23"/><stop offset="1" stop-color="#ff6633" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool">
+      <stop stop-color="#ffffc9"/><stop offset=".2" stop-color="#8affeb" stop-opacity=".81"/>
+      <stop offset="1" stop-color="#59bfed" stop-opacity="0"/>
+    </radialGradient>
+    <g id="spruce">
+      <path d="M0-31C.7-21 4-18 5-16L2-17 7-9 4-10 9-2 2-3V4H-2V-3L-9-2-4-10-7-9-2-17-5-16Q-1-22 0-31" fill="currentColor"/>
+    </g>
+    <g id="ridge">
+      <use href="#spruce" transform="translate(3 0) scale(.75)"/><use href="#spruce" x="13" y="-3"/>
+      <use href="#spruce" transform="translate(24 -1) scale(.65)"/><use href="#spruce" transform="translate(32 2) scale(.82)"/>
+      <use href="#spruce" transform="translate(44 -1) scale(.69)"/><use href="#spruce" x="51" y="-6"/>
+      <use href="#spruce" transform="translate(61 1) scale(.86)"/>
+    </g>
+    <g id="spire">
+      <path fill="#431f3a" d="M-3 2 0-22 3 2H1L0-10-1 2Z"/>
+      <path fill="#ffd45e" d="M0-22Q5-24 9-19Q7-21 0-19Z"/>
+    </g>
+    <g id="big-top">
+      <path fill="#391632" d="M-23 1V-11H23V1H-23"/>
+      <path fill="url(#tent)" d="M-22-12H22V1H-22Z"/>
+      <path fill="url(#silk)" d="M-20-12H-15V1H-20ZM-9-12H-5V1H-9ZM5-12H9V1H5ZM15-12H20V1H15Z"/>
+      <path fill="#4b1834" d="M-23-12H23V-8Q19-5 16-8Q11-5 8-8Q4-6 0-8Q-4-6-8-8Q-11-5-16-8Q-20-5-23-8Z"/>
+      <path fill="#41132e" d="M0-11Q0-4-7 1H7Q0-4 0-11"/>
+      <path fill="url(#tent)" stroke="#592037" stroke-width=".7" d="M0-29Q-8-18-25-13V-10Q-21-6-16-10Q-12-6-8-10Q-4-6 0-10Q4-6 8-10Q12-6 16-10Q21-6 25-10V-13Q8-18 0-29"/>
+      <path fill="url(#silk)" d="M0-29Q-7-17-16-13V-10Q-12-6-8-10V-13Q-4-18 0-29M0-29Q7-17 16-13V-10Q12-6 8-10V-13Q4-18 0-29"/>
+      <path d="M-24-12H24" stroke="#ffe871" stroke-width="1.5" stroke-linecap="round" stroke-dasharray=".1 2.9"/>
+      <use href="#spire" transform="translate(0 -25) scale(.82 .63)"/>
+    </g>
+    <g id="bulb">
+      <circle fill="url(#fire)" r="7"/><circle r="1.5" fill="#fee982"/><circle r=".85" fill="#fffbbc"/>
+    </g>
+    <g id="mint">
+      <circle fill="url(#cool)" r="7"/><circle r="1.5" fill="#90fff6"/><circle r=".8" fill="white"/>
+    </g>
+    <path id="twinkle" d="M0-2.5.58-.5 2.1 0 .58.5 0 2.5-.58.5-2.1 0-.58-.5Z" fill="#ffdf95"/>
+    <g id="car">
+      <path d="M0-1V2" stroke="#38213d" stroke-width=".65"/>
+      <path fill="#632042" d="M-3 3Q0-1 3 3V6Q3 8 0 8T-3 6Z"/>
+      <path fill="#ffe787" d="M-2 3Q0 1 2 3V5H-2Z"/>
+      <path fill="#ff7e52" d="M-3 5H3V6H-3Z"/>
+    </g>
+    <g id="triad">
+      <path stroke="#fff6a6" stroke-width=".62" d="M0 0V-25M0 0 12.5-21.65M0 0 21.65-12.5"/>
+      <path fill="none" stroke="#f47d5e" d="M0-25 12.5-21.65 21.65-12.5 25 0"/>
+      <use href="#mint" y="-25"/><use href="#bulb" x="12.5" y="-21.65"/><use href="#mint" x="21.65" y="-12.5"/>
+    </g>
+    <g id="wheel">
+      <circle r="25" fill="none" stroke="#351534" stroke-width="2.8"/>
+      <circle r="21" fill="none" stroke="#ffd66c" stroke-width="1.1"/>
+      <circle r="16" fill="none" stroke="#8fffd5" stroke-width="1" stroke-linecap="round" stroke-dasharray=".15 2.36"/>
+      <use href="#triad"/><use href="#triad" transform="rotate(90)"/><use href="#triad" transform="rotate(180)"/><use href="#triad" transform="rotate(270)"/>
+      <path d="M-17 36 0 0 17 36M-10 21H10" fill="none" stroke="#41213d" stroke-width="4.2" stroke-linejoin="round"/>
+      <path d="M-17 36 0 0 17 36M-10 21H10" fill="none" stroke="#ffb04d" stroke-width="1" stroke-dasharray="1.5 .9"/>
+      <circle r="5" fill="#c13544" stroke="#ffdb75" stroke-width="1.4"/>
+      <use href="#bulb" transform="scale(1.6)"/>
+      <use href="#car" y="-25"/><use href="#car" x="12.5" y="-21.65"/><use href="#car" x="21.65" y="-12.5"/>
+      <use href="#car" x="25"/><use href="#car" x="21.65" y="12.5"/><use href="#car" x="12.5" y="21.65"/>
+      <use href="#car" y="25"/><use href="#car" x="-12.5" y="21.65"/><use href="#car" x="-21.65" y="12.5"/>
+      <use href="#car" x="-25"/><use href="#car" x="-21.65" y="-12.5"/><use href="#car" x="-12.5" y="-21.65"/>
+    </g>
+    <g id="strand">
+      <path fill="none" stroke="#2b142e" stroke-width="1.1" d="M0 0Q50 41 100 0"/>
+      <use href="#bulb" x="10" y="9"/><use href="#mint" x="20" y="15"/>
+      <use href="#bulb" x="30" y="19"/><use href="#bulb" x="40" y="21"/>
+      <use href="#mint" x="50" y="22"/><use href="#bulb" x="60" y="21"/>
+      <use href="#bulb" x="70" y="19"/><use href="#mint" x="80" y="15"/><use href="#bulb" x="90" y="9"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H640V92H0Z"/>
+  <path fill="#cd6291" opacity=".54" d="M11 38Q92 33 158 38Q117 31 89 32Q104 28 122 28Q68 24 11 38M359 31Q423 18 467 29Q433 25 410 31L431 34Z"/>
+  <path fill="#ffa682" opacity=".63" d="M144 44Q174 37 255 40Q232 43 144 44M419 39Q477 32 531 37Q499 40 419 39"/>
+  <use href="#twinkle" x="102" y="19"/><use href="#twinkle" x="187" y="25"/>
+  <use href="#twinkle" x="232" y="12"/><use href="#twinkle" x="272" y="22"/>
+  <use href="#twinkle" x="354" y="18"/><use href="#twinkle" x="389" y="28"/>
+  <use href="#twinkle" x="454" y="14"/><use href="#twinkle" x="536" y="24"/>
+  <ellipse cx="280" cy="56" rx="93" ry="39" fill="url(#fire)"/>
+  <circle cx="280" cy="56" r="9" fill="#fff0a6"/>
+  <path fill="#7d405d" d="M0 59Q64 33 142 49T267 59Q329 52 410 49Q465 37 534 44T640 33V92H0Z"/>
+  <path fill="#4e254b" d="M0 37Q140 43 237 63Q313 73 403 55Q459 51 489 54Q535 53 584 33L640 30V92H0Z"/>
+  <g color="#462249">
+    <use href="#ridge" x="17" y="50"/><use href="#ridge" x="77" y="58"/>
+    <use href="#ridge" x="123" y="60"/><use href="#ridge" x="443" y="61"/>
+    <use href="#ridge" x="503" y="53"/><use href="#ridge" x="563" y="47"/>
+  </g>
+  <use href="#big-top" transform="translate(185 67) scale(.8)"/>
+  <use href="#big-top" transform="translate(271 68) scale(.66)"/>
+  <use href="#wheel" x="321" y="39"/>
+  <use href="#big-top" transform="translate(434 65) scale(.71)"/>
+  <use href="#big-top" transform="translate(368 74) scale(1.13)"/>
+  <path d="M0 49Q97 56 157 63T279 68Q334 86 432 63Q471 56 503 62T640 37V92H0Z" fill="#2d1436"/>
+  <g color="#2d1436">
+    <use href="#ridge" x="9" y="58"/><use href="#ridge" x="71" y="65"/>
+    <use href="#ridge" x="540" y="60"/><use href="#ridge" x="601" y="49"/>
+  </g>
+  <g fill="#291330">
+    <path d="M180 17H184V72H180ZM274 48H277V73H274ZM408 45H411V71H408ZM516 12H520V65H516Z"/>
+  </g>
+  <use href="#strand" transform="translate(-12 11) matrix(1.94 .08 0 1.6 0 0)"/>
+  <use href="#strand" transform="translate(182 19) matrix(.93 .31 0 .9 0 0)"/>
+  <use href="#strand" transform="translate(409 47) matrix(1.09 -.31 0 .8 0 0)"/>
+  <use href="#strand" transform="translate(518 16) matrix(1.45 -.13 0 1.7 0 0)"/>
+  <use href="#strand" transform="translate(275 52) matrix(1.34 -.03 0 .68 0 0)"/>
+  <path fill="#391f32" d="M0 56Q82 86 164 73T309 83Q384 86 419 77T483 72Q539 68 640 58V92H0Z"/>
+</svg>

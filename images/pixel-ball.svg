@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" shape-rendering="crispEdges">
+  <title>Basketball</title>
+  <!-- The hot rim and the leather lit by the last rays of sunset. -->
+  <path fill="#201126" d="M11 0h10v1h3v1h1v1h2v2h2v2h1v1h1v3h1v10h-1v3h-1v1h-1v2h-2v2h-2v1h-1v1h-3v1H11v-1H8v-1H7v-1H5v-2H3v-2H2v-1H1v-3H0V11h1V8h1V7h1V5h2V3h2V2h1V1h3Z"/>
+  <path fill="#91313c" d="M11 1h10v1h2v1h2v1h1v1h1v1h1v1h1v2h1v3h1v8h-1v3h-1v2h-1v1h-1v1h-1v1h-1v1h-2v1h-2v1H11v-1H9v-1H7v-1H6v-1H5v-1H4v-1H3v-2H2v-3H1v-8h1V9h1V7h1V6h1V5h1V4h1V3h2V2h2Z"/>
+  <path fill="#d0422b" d="M11 1h9v1h2v1h2v1h2v2h1v2h1v2h1v8h-1v2h-1v3h-1v1h-1v2h-2v1h-2v1H11v-1H8v-1H6v-1H5v-1H4v-2H3v-3H2v-8h1V8h1V6h1V5h1V4h1V3h2V2h2Z"/>
+  <path fill="#f56b29" d="M11 1h9v1h2v1h2v2h2v5h1v7h-1v2h-2v1h-1v2h-2v1h-3v1h-8v-1H7v-1H5v-2H4v-2H3v-8h1V7h1V5h2V3h2V2h2Z"/>
+  <path fill="#ff993a" d="M11 1h8v1h2v2h2v3h1v5h-2v3h-2v1h-3v2h-6v-1H8v-1H5v-4H4V9h1V6h1V5h1V3h2V2h2Z"/>
+  <path fill="#ffc25e" d="M12 1h5v1h2v1h2v3h-1v2h-4v2h-4v2H8v1H6V8h1V6h1V4h2V3h2Z"/>
+  <path fill="#f9a13e" d="M1 12h1v8H1zM2 20h1v3H2zM3 23h2v2H3zM28 7h1v3h-1zM29 10h1v4h-1zM21 26h1v1h-1zM25 20h2v1h-2zM10 20h1v1h-1zM22 12h1v1h-1z"/>
+  <path fill="#fff6ac" d="M12 1h8v1h-8zM8 3h3v1H8zM7 4h1v1H7zM6 5h1v1H6zM4 6h1v3H4zM2 10h1v3H2zM11 5h4v1h-4zM10 6h3v2h-3zM8 8h2v1H8zM17 5h1v1h-1zM6 11h1v1H6z"/>
+  <!-- The long grooves meet at the two leather tips. -->
+  <path fill="#361531" d="M1 18h3v-1h3v-1h4v-1h4v-1h3v-1h3v-1h3v-1h2v-1h2V9h2v2h-1v1h-2v1h-2v1h-3v1h-3v1h-3v1h-4v1H8v1H4v1H1Z"/>
+  <path fill="#49182b" d="M11 1h3v2h1v2h1v3h1v3h1v3h1v3h1v5h1v8h-2v-7h-1v-4h-1v-4h-1v-3h-1V9h-1V6h-1V4h-1V2h-1Z"/>
+  <path fill="#3e1429" d="M5 4h2v1h2v1h3v1h3v1h6V7h3V6h2V5h1v2h-1v1h-2v1h-3v1h-7V9h-3V8H8V7H6V6H5ZM6 27h1v-2h1v-1h2v-1h2v-1h2v-1h2v-1h3v-1h4v-1h8v2h-7v1h-4v1h-3v1h-2v1h-2v1h-2v1H9v1H8v1H6Z"/>
+  <path fill="#fe9a42" d="M8 8h3v1H8zM16 10h3v1h-3zM12 17h3v1h-3zM21 14h3v1h-3zM8 26h2v1H8z"/>
+</svg>

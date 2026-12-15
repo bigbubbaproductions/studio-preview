@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 155" shape-rendering="crispEdges">
+  <title>A torchlit cellar with a pedestal for the Poo-tem</title>
+  <defs>
+    <linearGradient id="wall" x2="0" y2="1">
+      <stop stop-color="#191735"/><stop offset=".67" stop-color="#434b74"/><stop offset="1" stop-color="#282a52"/>
+    </linearGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#68618a"/><stop offset=".7" stop-color="#323668"/><stop offset="1" stop-color="#11142f"/>
+    </linearGradient>
+    <pattern id="brick" width="54" height="19" patternUnits="userSpaceOnUse">
+      <path d="M0 0H54V1H0ZM0 9H54V10H0ZM2 1H3V9H2ZM21 1H22V9H21ZM40 1H42V9H40ZM10 10H11V19H10ZM34 10H35V19H34Z" fill="#191431"/>
+      <path d="M4 1H19V2H4ZM23 1H35V2H23ZM43 1H54V2H43ZM0 10H9V11H0ZM12 10H33V11H12ZM36 10H54V11H36ZM31 6H33V7H31ZM49 13H51V14H49Z" fill="#747397" opacity=".57"/>
+      <path d="M3 8H20V9H3ZM11 17H34V19H11ZM41 1H54V9H41ZM35 10H43V11H35ZM1 0H21V5H15V6H8V8H5V7H3Z" fill="#171733" opacity=".27"/>
+    </pattern>
+    <radialGradient id="light">
+      <stop stop-color="#fff7a5"/><stop offset=".17" stop-color="#ffad3b" stop-opacity=".94"/><stop offset=".34" stop-color="#ff842d" stop-opacity=".6"/><stop offset="1" stop-color="#fc5d3a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="rim">
+      <stop offset=".64" stop-color="#11142f" stop-opacity="0"/><stop offset="1" stop-color="#11142f"/>
+    </radialGradient>
+    <g id="arch">
+      <path d="M-32 76V26h2v-7h3v-6h5V8h7V4h6V2H9v2h6v4h7v5h5v6h3v7h2v50z" fill="#17132f"/>
+      <path d="M-30 76V27h2v-7h3v-6h5v-4h6V6h6V4H9v2h5v4h6v4h5v6h3v7h2v49z" fill="#6c6d94"/>
+      <path d="M-30 76V29h2v-7h3v-6h5v-4h6V8h6V6H9v2h5v4h6v4h5v6h3v7h2v47z" fill="#3e4169"/>
+      <path d="M-24 76V27h2v-6h4v-4h5v-4h7v-2H6v2h7v4h5v4h4v6h2v49zM-31 29h7v2h-7zM24 29h7v2h-7zM-30 49h6v2h-6zM24 49h6v2h-6z" fill="#17152c"/>
+      <path d="M-21 76V30h2v-7h4v-5h5v-3h20v3h5v5h4v7h2v46z" fill="#242245"/>
+      <path d="M-17 76V30h2v-7h4v-2h4v55h-3V25h-2v51zM0 18h2v58H0zM8 20h3v56H8zM15 25h2v51h-2zM-21 39h42v4h-42z" fill="#141537"/>
+      <path d="M-8 2H8v5H6v7H-6V7h-2z" fill="#171737"/>
+      <path d="M-6 3H6v4H4v5h-8V7h-2z" fill="#646b91"/>
+      <path d="M-6 3H5v1H-6zM-31 29h9v3h-9zM22 29h9v3h-9zM-30 51h6v1h-6zM24 51h6v1h-6z" fill="#8885a4"/>
+    </g>
+    <g id="torch">
+      <path d="M-2 8H2V28H-2zM-6 7H6v5H4v3H-4v-3h-2z" fill="#211728"/>
+      <path d="M-5 8H5v2H-5zM-3 12H3v1H-3zM-1 16H0v7H-1z" fill="#ba7344"/>
+      <circle r="39" fill="url(#light)"/>
+      <path d="M-6 6V-4h2v3h2v-6h2v-7h1v5h2v2h1v6h2v8H-4V6z" fill="#ff703b"/>
+      <path d="M-5 4V0h2v-3h2v-4h2v3h2v5h2v4H3v2h-7V4zM0-15h1v2H0zM-6-9h1v1h-1z" fill="#ffcc45"/>
+      <path d="M-3 6V1h2v-4h2v4h2v5zM-3 8H0v1h-3zM4-9h1v1H4z" fill="#fffacd"/>
+    </g>
+    <g id="vine">
+      <path fill="#183d50" d="M0 0h37v3H27v2H16v6h-3v10H9v6H7v-9h3v-7H8V5H4v11H2V9H0zM19 9h4v6h-2v3h-2z"/>
+      <path fill="#3a7a51" d="M1 0h6v2H1zM8 0h9v2H8zM6 3h6v2H6zM17 3h8v1h-8zM9 6h6v2H9zM3 8h2v6H3zM12 11h3v5h-3zM6 16h3v3H6zM19 11h3v2h-3z"/>
+      <path fill="#91b454" d="M1 0h4v1H1zM14 0h2v1h-2zM15 9h2v2h-2zM10 6h3v1h-3zM7 16h2v1H7zM25 0h4v2h-4z"/>
+    </g>
+    <g id="flag">
+      <path d="M-12 0H12V30L0 37l-12-7z" fill="#160d2f"/>
+      <path d="M-10 1H10v28H8v1H6v1H4v1H2v1h-4v-1h-2v-1h-2v-1h-2v-1h-2z" fill="#793450"/>
+      <path d="M-8 1h1v26h-1zM7 1h1v26H7zM-6 27h2v1h-2zM4 27h2v1H4zM-3 29h6v1h-6zM-4 18h8v1h2v2H-6v-2h2zM-3 14h6v1h1v2h-8v-2h1zM0 8h1v2h1v3h-4v-2h2z" fill="#d7a066"/>
+    </g>
+  </defs>
+
+  <path fill="url(#wall)" d="M0 0H248V94H0Z"/>
+  <path fill="url(#brick)" d="M0 0H248V94H0Z"/>
+  <use href="#arch" x="104" y="18"/><use href="#arch" x="185" y="18"/>
+  <use href="#flag" x="40" y="18"/>
+  <path fill="#23213d" d="M0 9H248V18H0ZM0 90H248V101H0Z"/>
+  <path fill="#64638c" d="M0 14H248V16H0ZM0 90H248V93H0Z"/>
+  <use href="#vine" x="6" y="15"/><use href="#vine" x="78" y="15"/>
+  <use href="#vine" transform="translate(225 15) scale(-1 1)"/>
+  <use href="#torch" x="63" y="45"/><use href="#torch" x="145" y="45"/>
+  <path fill="url(#floor)" d="M0 97H248V155H0Z"/>
+  <path d="M0 106H248M0 120H248M0 140H248M56 97L50 106M89 97L85 106M151 97L153 106M187 97L192 106M71 106L64 120M122 106V120M175 106L179 120M88 120L82 140M150 120L153 140M215 120L229 140" stroke="#21183b" fill="none"/>
+  <path d="M0 107H248M0 121H248M0 141H248" stroke="#847a92" opacity=".48"/>
+  <path d="M0 126h31v7h44v3h60v-2h54v-6h59v27H0z" fill="#11142f"/>
+  <ellipse cx="104" cy="117" rx="37" ry="4" fill="#15122f" opacity=".79"/>
+  <ellipse cx="185" cy="122" rx="39" ry="3" fill="#131231" opacity=".65"/>
+  <path fill="#15132f" d="M155 108h60v10h-4v5h-52v-5h-4z"/>
+  <path fill="#68799b" d="M157 109h56v6h-56zM161 116h48v5h-48z"/>
+  <path fill="#344067" d="M157 111h56v4h-56zM161 116h48v4h-48z"/>
+  <path fill="#a3bde0" d="M158 109h54v1h-54zM159 112h2v2h-2zM209 112h2v2h-2z"/>
+  <path fill="#713356" d="M179 108h12v2h2v10h-2v2h-12v-2h-2v-10h2z"/>
+  <path fill="#ffe365" d="M180 109h10v2h2v8h-2v2h-10v-2h-2v-8h2z"/>
+  <path fill="#389a6c" d="M181 111h8v1h1v6h-2v2h-6v-2h-2v-6h1z"/>
+  <path fill="#bfff87" d="M182 111h6v2h-4v3h-3v-4h1z"/>
+  <path fill="url(#rim)" d="M0 0H248V155H0Z"/>
+</svg>

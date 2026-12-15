@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="760" height="750" viewBox="0 -250 760 750">
+  <defs>
+    <radialGradient id="warm">
+      <stop stop-color="#ffde58" stop-opacity=".95"/><stop offset=".2" stop-color="#ff8f13" stop-opacity=".69"/>
+      <stop offset=".58" stop-color="#ff5c12" stop-opacity=".21"/><stop offset="1" stop-color="#ff4b00" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2=".99" y2=".11">
+      <stop stop-color="#6e253a"/><stop offset=".24" stop-color="#fff48d"/><stop offset=".43" stop-color="#ffab28"/><stop offset=".83" stop-color="#b4401f"/><stop offset="1" stop-color="#4b1729"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2=".14" y2="1">
+      <stop stop-color="#ff8426"/><stop offset=".44" stop-color="#ffcd21"/><stop offset="1" stop-color="#fff09a"/>
+    </linearGradient>
+    <path id="cable" d="M8-232q184 330 372 318 203 10 374-314"/>
+    <g id="lamp" stroke-linecap="round">
+      <circle cy="25" r="116" fill="url(#warm)"/>
+      <path d="M0 4v13" stroke="#301426" stroke-width="8"/>
+      <path d="M-8 20v9q0 5-6 13c-13 21 4 35 14 35 18 0 27-19 14-35q-6-8-6-13v-9Z" fill="url(#glass)" stroke="#cb491f" stroke-width="3"/>
+      <path fill="none" stroke="#fffee2" stroke-width="4" d="m-5 23 1 35q4 11 8 0l1-35m-17 29q2-7 4-6"/>
+      <path d="M-10-5 7-6 12 3 9 18l2 7H-12l4-6-4-15Z" stroke="#37101e" stroke-width="3" fill="url(#metal)"/>
+      <path fill="none" stroke="#45112a" stroke-width="2.5" d="m-9 4 18-3m-17 11 17-3m-17 9 17-2"/>
+      <ellipse cy="52" rx="89" ry="101" fill="url(#warm)" opacity=".49"/>
+      <ellipse cy="62" rx="4" ry="6" fill="#ffffd0"/>
+    </g>
+  </defs>
+  <use xlink:href="#cable" fill="none" stroke="#1e0c21" stroke-width="13"/>
+  <use xlink:href="#cable" fill="none" stroke="#9b4b37" stroke-width="6" y="-1"/>
+  <use xlink:href="#cable" fill="none" stroke="#f8aa5c" stroke-width="2.5" stroke-dasharray="8 5" y="-3"/>
+  <use xlink:href="#lamp" transform="translate(122 -60) rotate(-7)"/>
+  <use xlink:href="#lamp" transform="translate(380 84) rotate(4)"/>
+  <use xlink:href="#lamp" transform="translate(648 -63) rotate(-5)"/>
+</svg>

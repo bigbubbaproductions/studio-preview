@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 640" width="480" height="640">
+  <title>The last light on the mesas and the pines below the screen</title>
+  <defs>
+    <linearGradient id="mist" x2=".1" y2="1">
+      <stop stop-color="#ffecc1" stop-opacity=".63"/><stop offset=".29" stop-color="#fccfe5" stop-opacity=".53"/>
+      <stop offset="1" stop-color="#bc8fe9" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="face" x2=".12" y2="1">
+      <stop stop-color="#944989"/><stop offset="1" stop-color="#df73a4"/>
+    </linearGradient>
+    <linearGradient id="spruce" x1=".2" y1=".84" x2=".84" y2=".4">
+      <stop stop-color="#181431"/><stop offset="1" stop-color="#351b52"/>
+    </linearGradient>
+    <path id="pine" d="M-4 3l1-22-17 8 7-13-18 6 14-20-12 4 13-21-6 2 8-20-8 6 13-29-6 2 9-22-5 4L0-156l6 31-2-4 10 32-7-6 13 32-10-6 10 20-6-2 11 16-7-3 13 21-14-5 12 19-22-10L5 4Z"/>
+    <g id="grove">
+      <use href="#pine" transform="translate(11) scale(.6 .8)"/>
+      <use href="#pine" transform="translate(28) scale(.55 .61)"/>
+      <use href="#pine" transform="translate(49) scale(.82 .94)"/>
+      <use href="#pine" transform="translate(70) scale(.45 .61)"/>
+      <use href="#pine" transform="translate(84) scale(.31 .39)"/>
+      <use href="#pine" transform="translate(97) scale(.44 .73)"/>
+      <use href="#pine" transform="translate(111) scale(.39 .46)"/>
+      <use href="#pine" transform="translate(137) scale(.69 .85)"/>
+      <use href="#pine" transform="translate(161) scale(.37 .52)"/>
+      <use href="#pine" transform="translate(183) scale(.56 .69)"/>
+    </g>
+    <g id="tree">
+      <use href="#pine" fill="url(#spruce)"/>
+      <path d="m1-153 5 28-2-4 10 32-7-6 13 32-14-18 3 1-7-27 7 7-8-23ZM10-77l10 20-6-2 11 16-7-3 13 21-14-5 12 19-16-24 11 4L7-68l5 5Z" fill="#895279"/>
+      <path d="M-18-66-9-84l-2 9 5-3ZM-27-20l16-23-4 14 7-8Z" fill="#492858"/>
+    </g>
+    <radialGradient id="glow">
+      <stop stop-color="#fffbcf"/><stop offset=".15" stop-color="#ffc05d"/><stop offset="1" stop-color="#f88538" stop-opacity="0"/>
+    </radialGradient>
+    <g id="speck">
+      <circle fill="url(#glow)" r="12"/>
+      <ellipse rx="2.3" ry="2.6" fill="#fffcba"/>
+    </g>
+  </defs>
+  <!-- The last low clouds, lit from below. -->
+  <path fill="url(#mist)" d="M-10 75Q30 70 41 107 69 105 72 130C111 123 130 169 198 138Q173 177 70 162L-10 150ZM127 192q19-14 45-9 25-26 51-9 38-7 64 8l89 4Z"/>
+  <path fill="#ffdbbb" opacity=".48" d="M0 117q60 31 110 25-73 16-110 0Zm154 78 111-4-42 10ZM49 217l61-8 26 4Z"/>
+  <path fill="url(#face)" d="m0 328 71-27 27-11 25-24 9-22 14-6 6-33 11-4 36-2 16 7 9 30 11-1 12 29 24 1 41 36 81 12 85-4v129H0Z"/>
+  <path fill="#ff9891" d="m179 201 18-2 18 7 9 30 11-1 12 29 24 1 29 29-63-20-21-26-6-24-13-11 4 21-13-29Zm-50 68 23-12-9 15L91 303Z"/>
+  <path fill="#593374" d="m149 237 6-31 20-3-9 25-6-2-12 23-18 9Z" opacity=".6"/>
+  <path fill="#713e87" d="M-1 269q54-18 102 22l56 11 42 20 79-4 46-18 36 15 81-10 39-21v189H-1Z"/>
+  <path d="m0 282 50-3 81 30 22 3 38 16-93-16-29-14Z" fill="#dc729e" opacity=".7"/>
+  <g fill="#4c2d72">
+    <use href="#grove" transform="translate(0 357) scale(.85 .38)"/>
+    <use href="#grove" transform="translate(146 377) scale(.77 .25)"/>
+    <use href="#grove" transform="translate(294 378) scale(.99 .38)"/>
+    <path d="M0 338q112 13 193 31t289-20v209H0Z"/>
+  </g>
+  <g fill="#302157">
+    <use href="#grove" transform="translate(-17 414) scale(1.08 .71)"/>
+    <use href="#grove" transform="translate(174 458) scale(1.6 .56)"/>
+    <path d="M0 366q109 7 183 41t302 18v109H0Z"/>
+  </g>
+  <!-- Near silhouettes catch light on the tips of their branches. -->
+  <use href="#tree" transform="translate(67 486) scale(1.54 1.82) rotate(4)"/>
+  <use href="#tree" transform="translate(145 506) scale(1.1 1.36) rotate(4)"/>
+  <use href="#tree" transform="translate(0 485) scale(2.67 2.44)"/>
+  <path d="M0 402q43 14 53 32 8-9 30-2 18-22 36 2 42 0 55 19 48-14 80 21l120-31 107 11v189H0Z" fill="#181431"/>
+  <path d="m70 430-2-13 9 10 7-17 4 13q17-15 30 5-22-9-48 2Zm72 16-7-20 7 5 8-8-1 16 25-18-10 18Z" fill="#432953"/>
+  <path fill="#ef7973" d="m98 417 8-11 6 11 10 4-8-1-8-6Z"/>
+  <use href="#speck" transform="translate(57 362) scale(.8)"/>
+  <use href="#speck" transform="translate(110 383) scale(1.14)"/>
+  <use href="#speck" transform="translate(196 411) scale(.69)"/>
+  <use href="#speck" transform="translate(34 433) scale(.66)"/>
+  <use href="#speck" transform="translate(138 451) scale(.6)"/>
+  <use href="#speck" transform="translate(216 389) scale(.73)"/>
+  <use href="#speck" transform="translate(240 449) scale(.73)"/>
+</svg>

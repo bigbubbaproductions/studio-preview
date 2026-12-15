@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 242 300">
+  <title>Away fans at the rooftop court</title>
+  <defs>
+    <linearGradient id="shine" x1=".9" y1=".74" x2="0" y2="0">
+      <stop stop-color="#d9f6fe" stop-opacity="0"/><stop offset="1" stop-color="#9cfeff" stop-opacity=".49"/>
+    </linearGradient>
+    <radialGradient id="glare">
+      <stop stop-color="#f9ffeb"/><stop offset=".45" stop-color="#63d1eb" stop-opacity=".39"/><stop offset="1" stop-color="#4dc8fa" stop-opacity="0"/>
+    </radialGradient>
+    <g id="lights">
+      <circle cx="0" cy="0" r="4.2"/><circle cx="11" cy="0" r="4.2"/>
+      <circle cx="22" cy="0" r="4.2"/><circle cx="33" cy="0" r="4.2"/>
+    </g>
+    <g id="fan">
+      <path d="M-10 1Q-10-6-4-8H6Q12-7 12 1L10 9L5 13H-5L-10 9Z" fill="#3d365b"/>
+      <path d="M-10 0Q-5-7 4-6Q10-5 12 1L8 10H-5L-10 8Z" fill="#dc966c"/>
+      <path d="M-8 0Q-7-10 4-9L11-6L13-1Z" fill="#442442"/>
+      <path d="M-8 13L1 10L8 13L10 28H-11Z" fill="currentColor"/>
+      <path d="M-9 16L-16 6M8 16L17 8" stroke="#dc916c" stroke-linecap="round" stroke-width="6"/>
+      <path d="M1 4V5M9 4V5" stroke="#272039" stroke-linecap="round" stroke-width="2.4"/>
+      <path d="M-2 11L2 15L6 11" stroke="#ffeabb" stroke-width="2" fill="none"/>
+      <path d="M-8 28v6M4 28v6" stroke="#d5b482" stroke-width="6"/>
+    </g>
+    <g id="cap">
+      <path d="M-8 28v6M4 28v6" stroke="#7c4638" stroke-width="6"/>
+      <path d="M-11 25L-9 12L-1 10L8 12L11 27H-12Z" fill="currentColor"/>
+      <path d="M-7 14L-14 19L-9 22M9 16L15 1" stroke="#8c5041" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" fill="none"/>
+      <path d="M-10 3Q-10-8 3-8Q14-7 12 5L10 11L1 13Q-7 12-10 8Z" fill="#965542"/>
+      <path d="M-12 3V-4L-8-8L2-10L10-8L14-4L11-1L-5 1V6Z" fill="#241e36"/>
+      <path d="M-11-1Q-15-9-6-12Q6-15 10-9L17-6L0-4Z" fill="#ed572f"/>
+      <path d="M-8-6Q2-9 10-9" fill="none" stroke="#ffc644" stroke-width="2"/>
+      <path d="M1 4V5M9 4V5" stroke="#20192b" stroke-linecap="round" stroke-width="2.5"/>
+      <path d="M-5 15L1 17L6 15M-2 20H3L0 25" stroke="#ffffd9" stroke-width="2" fill="none"/>
+      <path d="M11 3L13-9Q15-13 17-8L16-4L21-3L20 2L17 5Z" fill="#ff9a3c" stroke="#6f3426"/>
+    </g>
+    <g id="curls">
+      <path d="M-8 27v7M4 27v7M-7 17L-15 7M7 17L13 11" stroke="#b97049" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-10 27V15L-4 10H6L11 16V27Z" fill="currentColor"/>
+      <path fill="#321833" d="M-11 9Q-18 6-13 1Q-18-6-11-8Q-11-15-4-13Q0-17 5-13Q13-14 13-9Q20-5 15 0Q19 6 12 9Q9 14 0 11Q-7 14-11 9Z"/>
+      <path fill="#c27b51" d="M-9 0Q-4 1 0-2Q5 1 11-1Q17 10 4 13Q-11 12-9 0Z"/>
+      <path d="M-11-2L13-5" stroke="#ffecb9" stroke-width="3"/>
+      <path d="M1 4V5M9 3V4" stroke="#261830" stroke-linecap="round" stroke-width="2.5"/>
+      <path d="M1 8L8 7Q5 12 1 8Z" fill="#ffe8c6"/>
+      <path d="M-8 23H9" stroke="#ffe8c6" stroke-width="3.5"/>
+    </g>
+    <g id="stand">
+      <path d="M0 24H236V58H0Z" fill="#15233f"/>
+      <path d="M0 24H236" stroke="#56afb7" stroke-width="3"/>
+      <use href="#fan" x="3" y="2" color="#434ec5"/><use href="#curls" x="34" color="#ff9937"/>
+      <use href="#cap" x="67" y="1" color="#30969a"/><use href="#fan" x="104" y="-3" color="#d06f42"/>
+      <use href="#curls" x="138" color="#af77d4"/><use href="#fan" x="177" y="5" color="#4155c3"/>
+      <use href="#cap" x="208" y="-2" color="#10a7aa"/>
+    </g>
+    <pattern id="chain-link" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M0 0L30 30M30 0L0 30" stroke="#577488" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <path d="M0 149H221V224H0Z" fill="url(#chain-link)"/>
+  <path d="M0 149H221M50 149V228M149 149V227" stroke="#375875" stroke-width="4"/>
+  <path d="M61 83V149" stroke="#152440" stroke-width="9"/>
+  <path d="M66 88V147" stroke="#4c89a0" stroke-width="2"/>
+  <g transform="translate(48 69) rotate(19)" fill="#efffe6">
+    <path d="M-8-7H42V19H-8Z" fill="#162d4b"/>
+    <use href="#lights"/><use href="#lights" y="11"/>
+    <ellipse cx="16" cy="5" rx="55" ry="36" fill="url(#glare)"/>
+  </g>
+  <path d="M47 79L226 217L210 93L84 83Z" fill="url(#shine)"/>
+  <use href="#stand" transform="translate(-18 185) scale(.82)" opacity=".56"/>
+  <use href="#stand" transform="translate(-19 221)"/>
+  <path d="M0 261H239V280H0Z" fill="#0c172d"/>
+  <path d="M0 262H238" stroke="#5384a1" stroke-width="3"/>
+</svg>

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 92" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <title>Lanterns in the last light at the edge of the grove</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#1a162e"/><stop offset=".25" stop-color="#392249"/>
+      <stop offset=".54" stop-color="#b35a7c"/><stop offset=".77" stop-color="#ffbb7c"/>
+    </linearGradient>
+    <radialGradient id="sunset">
+      <stop stop-color="#ffe998"/><stop offset=".24" stop-color="#ffbd70" stop-opacity=".8"/>
+      <stop offset="1" stop-color="#ff8662" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="light">
+      <stop stop-color="#ffdb70" stop-opacity=".93"/><stop offset="1" stop-color="#f78134" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="sky-dust" patternUnits="userSpaceOnUse" width="141" height="51">
+      <path fill="#f9cfba" d="M21 17h1v1h-1zM48 11h1v1h-1zM137 26h1v1h-1zM103 19h1v1h-1zM59 31h1v1h-1z"/>
+      <path fill="#96708a" d="M2 18h1v1H2zM16 23h1v1h-1zM73 9h1v1h-1zM34 29h1v1h-1zM124 12h1v1h-1z"/>
+    </pattern>
+    <path id="fir" d="M0 0h1v4h1v3h1v3h1v2h1v2H3v2h1v2h1v2h1v2h1v2H4v2h1v2h2v2h1v2h1v2h1v2H1v8h-2v-8h-9v-2h1v-2h1v-2h1v-2h2v-2h1v-2h-3v-2h1v-2h1v-2h1v-2h1v-2h-2v-2h1v-2h1V7h1V4h1V0Z"/>
+    <g id="ridge" fill="currentColor">
+      <use href="#fir" transform="translate(6 10) scale(.55)"/><use href="#fir" x="17"/>
+      <use href="#fir" transform="translate(28 4) scale(.7)"/><use href="#fir" x="38" y="7"/>
+      <use href="#fir" transform="translate(50 9) scale(.63)"/><use href="#fir" x="61" y="1"/>
+      <use href="#fir" transform="translate(74 3) scale(.79)"/><use href="#fir" x="86" y="9"/>
+      <path d="M0 26h92v22H0z"/>
+    </g>
+    <pattern id="wood" width="92" height="49" patternUnits="userSpaceOnUse"><use href="#ridge" color="#542753"/></pattern>
+    <g id="elm">
+      <path fill="#2b1842" d="M-5 0H6v2h5v5h5v4h3v8h-2v3h4v8h-3v4h-3v2H8v-2H3v9h5v2h-19v-2h6V34h-9v-3h-4v-5h-3V16h4v-3h3V7h4V3h5z"/>
+      <path fill="#622c57" d="M-5 1H6v2h4v5h5v4h3v7h-3v-4h-5v4H4v-5h-5v2h-6v6h-4v-4h-4v4h-5v-5h4v-3h3V8h4V4h4z"/>
+      <path fill="#a94759" d="M-4 1H5v2h5v5h4v3h-4V9H7v2H2V8h-8v3h-6V8h4V4h4zM-16 14h5v2h-5zM11 21h5v2h-5z"/>
+      <path fill="#f19357" d="M-4 1h9v1h4v2H2V3h-6zM7 5h3v2H7zM-8 5h4v2h-4z"/>
+      <path fill="#1a1332" d="M-4 45V30h-3v-3h-4v-3h2v2h3v2h3v-9h2v6h4v-3h2v-2h3v3H6v3H4v2H2v17z"/>
+      <path fill="#74304b" d="M1 29h2v13h2v2H2v-2H1z"/>
+    </g>
+    <g id="torch">
+      <path fill="#361934" d="M-1 0h3v3h2v6H1v8h-2V9h-3V3h3z"/>
+      <circle cx="0" cy="6" r="12" fill="url(#light)"/>
+      <path fill="#ffe894" d="M-2 4h4v4h-4z"/><path fill="#fffcc7" d="M-1 4h2v2h-2z"/>
+    </g>
+    <path id="glint" fill="#ffe9a8" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+    <g id="flower"><path fill="#cc6271" d="M1 0h2v1h1v2H3v1H1V3H0V1h1z"/><path fill="#ffbf79" d="M1 1h2v1H1z"/></g>
+  </defs>
+
+  <path fill="url(#sky)" d="M0 0h640v92H0z"/><path fill="url(#sky-dust)" d="M0 0h640v46H0z"/>
+  <ellipse fill="url(#sunset)" cx="271" cy="58" rx="118" ry="54"/>
+  <use href="#glint" x="191" y="12"/><use href="#glint" x="419" y="20"/><use href="#glint" x="587" y="15"/>
+  <path fill="#ffa582" opacity=".52" d="M99 39h22v-2h10v-2h18v2h10v2h23v2H99zM196 33h15v-2h8v-3h15v2h11v2h18v2h-67zM370 41h43v-3h16v-2h27v3h34v2h-120zM514 32h20v-3h40v2h31v2h-91z"/>
+  <path fill="#fff9ba" d="M266 38h11v1h3v2h3v3h2v4h1v11h-1v4h-3v3h-3v2h-16v-3h-3v-3h-2v-4h-1V48h1v-4h2v-3h3v-2h3z"/>
+  <path fill="#ffc773" d="M257 51h29v1h-29zM257 55h29v2h-29zM259 60h25v2h-25z"/>
+  <path fill="#a55974" d="M0 32h23v5h12v8h38v5h18v2h23v-6h24v5h13v-8h25v-3h8v-4h10v4h11v5h8v4h12v4h13v3h22v3h41v-4h35v-6h26v-4h16v-7h21v-4h9v-4h13v5h12v6h14v4h15v4h35v-5h34v-5h28v-3h41V31h42v42H0z"/>
+  <path fill="url(#wood)" d="M0 49h640v40H0z"/>
+  <g color="#392047">
+    <use href="#ridge" x="-12" y="19"/><use href="#ridge" x="78" y="31"/>
+    <use href="#ridge" x="169" y="40"/><use href="#ridge" x="385" y="35"/>
+    <use href="#ridge" x="475" y="24"/><use href="#ridge" x="566" y="21"/>
+  </g>
+  <path fill="#49234b" d="M0 61h45v5h74v-5h21v-4h45v4h25v4h35v4h145v-6h61v4h25v-4h40v-8h37v-6h87v43H0z"/>
+
+  <!-- Cabin and stacked firewood -->
+  <g transform="translate(308 31)">
+    <path fill="#ac7891" d="M30 1h3v-3h-3v-2h-7v-4h-7v-2h9v2h2v2h5v2h3v3h-2v3h-3zM12-12h6v2h-6z" opacity=".72"/>
+    <path fill="#281532" d="M26 0h11v3h-2v11h-7V3h-2zM0 17h48v23H0z"/>
+    <path fill="#a34743" d="M29 3h5v10h-5zM2 20h44v19H2z"/>
+    <path fill="#68283e" d="M1 23h45v2H1zM1 28h45v2H1zM1 33h45v2H1zM3 36h42v3H3z"/>
+    <path fill="#26132f" d="M-4 17h3v-3h3v-3h3V8h3V5h3V2h26v3h3v4h3v3h3v3h3v2h3v5H-4z"/>
+    <path fill="#a44944" d="M-1 17h3v-3h3v-3h3V8h3V5h25v3h3v3h3v4h3v3h3v1H-1z"/>
+    <path fill="#813147" d="M6 14h9v-2h13v-2h-5V8h13v2h3v3h3v3h3v2H17v-2H6z"/>
+    <path fill="#ec7750" d="M-1 17h3v-3h3v-3h3V8h3V5h25v2H12v3H9v3H6v3H3v3h-4zM13 10h7v2h-7zM25 14h5v2h-5z"/>
+    <path fill="#2c1736" d="M5 24h10v11H5zM32 24h10v11H32zM19 23h10v16H19z"/>
+    <ellipse cx="10" cy="29" rx="13" ry="14" fill="url(#light)"/>
+    <ellipse cx="37" cy="29" rx="12" ry="14" fill="url(#light)"/>
+    <path fill="#ffef88" d="M6 25h3v4H6zM10 25h4v4h-4zM6 30h3v3H6zM10 30h4v3h-4zM33 25h3v4h-3zM37 25h4v4h-4zM33 30h3v3h-3zM37 30h4v3h-4zM21 25h6v6h-6zM26 33h1v2h-1z"/>
+    <path fill="#e38a53" d="M17 39h14v2H17zM14 42h20v2H14z"/>
+  </g>
+  <path fill="#332044" d="M0 61h92v3h69v4h22v2h38v3h48v-3h55v3h16v-3h42v-4h63v-6h42v-5h47v-6h50v-4h56v47H0z"/>
+  <path fill="#853658" d="M162 67h22v2h38v3h45v-2h47v2h-45v2h-49v-2h-37v-2h-21zM339 70h41v-4h63v2h-61v4h-43z"/>
+  <path fill="#a44756" d="M253 75h18v2h-18zM283 72h12v2h-12zM321 75h20v2h-20zM310 78h24v2h-24zM353 71h21v2h-21zM368 75h10v1h-10z"/>
+  <use href="#elm" x="208" y="26"/><use href="#elm" x="238" y="39"/>
+  <use href="#elm" x="394" y="23"/><use href="#elm" x="427" y="30"/>
+  <use href="#torch" x="296" y="57"/><use href="#torch" x="363" y="56"/>
+  <use href="#torch" x="479" y="48"/><use href="#torch" x="137" y="49"/>
+  <use href="#flower" x="245" y="72"/><use href="#flower" x="251" y="75"/>
+  <use href="#flower" x="375" y="71"/><use href="#flower" x="385" y="69"/>
+  <g color="#231638">
+    <use href="#ridge" x="5" y="30"/><use href="#ridge" x="39" y="33"/>
+    <use href="#ridge" x="442" y="43"/><use href="#ridge" x="533" y="27"/>
+  </g>
+  <g fill="#fff09b">
+    <path d="M97 38h2v2h-2zM118 56h2v2h-2zM166 48h2v2h-2zM232 29h2v2h-2zM184 57h2v2h-2zM219 65h2v2h-2zM255 58h2v2h-2zM281 62h2v2h-2zM372 46h2v2h-2zM385 61h2v2h-2zM422 57h2v2h-2zM457 50h2v2h-2zM503 29h2v2h-2zM576 55h2v2h-2z"/>
+  </g>
+  <path fill="#271539" d="M0 48h34v4h20v6h31v7h25v3h45v-5h18v4h10v6h51v3h36v3h31v4h50v-3h26v-4h40v-7h31v4h38v-4h36v-4h44v-9h21v-8h53v44H0z"/>
+  <path fill="#392044" d="M0 61h32v4h43v6h37v5h39v-3h20v4h36v4h42v-3h10v3h16v4h29v-2h20v3h24v-4h15v1h32v-4h16v-4h18v5h36v-4h44v-3h43v-4h62v-6h26v29H0z"/>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80">
+  <title>Garlands at the fairground</title>
+  <defs>
+    <g id="flag">
+      <path d="M-10 1L1 29L10 1Z" fill="currentColor" stroke="#220f1f" stroke-width="1.1"/>
+      <path d="M-8 2L1 24L8 2" stroke="#ffba55" stroke-width=".85" fill="none"/>
+      <path d="M0 4L1.1 7.5H4.6L1.8 9.6L2.6 13L0 11L-2.7 13L-1.7 9.5L-4.2 7.5H-1.1Z" fill="#ffd16f"/>
+    </g>
+    <g id="bulb">
+      <circle r="4.5" fill="#fff7a4"/><circle r="2.6" fill="white"/>
+    </g>
+    <g id="row">
+      <use href="#flag" transform="translate(16 20) rotate(19)" color="#8f2550"/>
+      <use href="#flag" transform="translate(44 29) rotate(14)" color="#2a7e7c"/>
+      <use href="#flag" transform="translate(72 36) rotate(10)" color="#a1344b"/>
+      <use href="#flag" transform="translate(102 40) rotate(7)" color="#704d87"/>
+      <use href="#flag" transform="translate(130 43) rotate(5)" color="#af3d47"/>
+      <use href="#bulb" x="31" y="25"/><use href="#bulb" x="87" y="38"/><use href="#bulb" x="145" y="44"/>
+    </g>
+  </defs>
+  <path d="M-1 14Q160 76 321 14" stroke="#27112b" stroke-width="5" fill="none"/>
+  <path d="M-1 14Q160 76 321 14" stroke="#ef974f" stroke-width="1.8" fill="none"/>
+  <use href="#row"/><use href="#row" transform="translate(320 0) scale(-1 1)"/>
+  <use href="#flag" transform="translate(160 45)" color="#177073"/>
+</svg>

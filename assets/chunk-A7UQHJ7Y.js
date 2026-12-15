@@ -1,0 +1,1 @@
+var e="/studio-preview",n=t=>e?e+t+(t==="/"?"":"/"):t;function _(t){return t.pathname.startsWith(e+"/")?t.pathname.slice(e.length).replace(/(?:\/index\.html|\.html|\/)$/,"")||"/":""}export{e as a,n as b,_ as c};

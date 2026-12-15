@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 61" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>Basket on the rim of the gallery</title>
+  <path d="M74 27V61" stroke="#10122b" stroke-width="10"/>
+  <path d="M72 27V61" stroke="#5e9aaa" stroke-width="3"/>
+  <rect x="67" y="2" width="10" height="34" rx="2" stroke="#182139" stroke-width="3" fill="#fff3dc"/>
+  <path d="M68 22V9" stroke="#f07838" stroke-width="4"/>
+  <path id="net" d="M8 27L17 57H53L62 27M9 27L40 57M23 27L53 55M37 27L56 45M51 27L60 35M62 27L31 57M48 27L18 56M34 27L14 46M20 27L10 36"/>
+  <use href="#net" stroke="#142435" stroke-width="4" opacity=".73"/>
+  <use href="#net" stroke="#fff6de" stroke-width="2"/>
+  <path d="M5 26H67" stroke="#1b182c" stroke-width="10"/>
+  <path d="M5 26H67" stroke="#fe7130" stroke-width="6"/>
+  <path d="M6 25H48" stroke="#ffbe4b" stroke-width="2"/>
+</svg>

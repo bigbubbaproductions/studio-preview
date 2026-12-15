@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 29 29" width="116" height="116" shape-rendering="crispEdges">
+  <title>A striped slime sticker</title>
+  <path fill="#fffce8" d="M11 3h6v2h3v2h2v3h2v3h2v3h1v7h-2v2h-2v1H5v-1H3v-2H1v-7h1v-3h2v-3h2V7h2V5h3Z"/>
+  <path fill="#2a1337" d="M12 5h4v1h3v2h2v3h2v3h1v2h1v6h-2v1h-1v1H6v-1H5v-1H3v-6h1v-2h1v-3h2V8h2V6h3Z"/>
+  <path fill="#fb7961" d="M12 7h4v1h2v1h2v3h1v2h1v2h1v5h-2v1H7v-1H5v-5h1v-2h1v-2h1V9h2V8h2Z"/>
+  <path fill="#ffdc63" d="M18 9h2v3h-2v2h-3v2h-3v2H9v2H6v1H5v-5h1v-2h1v-2h2v-1h3V9h3V8h3Z"/>
+  <path fill="#80e885" d="M20 11v1h1v2h1v2h-2v1h-3v2h-3v1h-3v2H7v-1H5v-3h2v-2h3v-2h3v-2h3v-2h3V9h1Z"/>
+  <path fill="#6cceff" d="M21 13v1h1v2h1v5h-2v1H7v-1H6v-1h3v-2h3v-2h3v-2h3v-2h2v-1h1Z"/>
+  <path fill="#af76ed" d="M23 16v5h-2v1H10v-1h3v-2h3v-2h3v-2h3v1Z"/>
+  <path fill="#ff6291" d="M23 18v3h-2v1h-5v-1h2v-2h3v-2h2Z"/>
+  <path fill="#311738" opacity=".28" d="M5 19h2v1h14v-1h2v2h-2v1H7v-1H5Z"/>
+  <path fill="#fffbd6" d="M8 11h2V9h2v1h-1v2H8Zm5-3h2v2h-2Z"/>
+  <path fill="#301532" d="M9 15h2v3H9Zm8 0h2v3h-2Zm-5 2h4v2h-1v1h-2v-1h-1Z"/>
+  <path fill="#ff9aab" d="M13 18h2v1h-2Z"/>
+  <path fill="#ffdd49" stroke="#fffce6" d="M23 2h2v2h2v2h-2v2h-2V6h-2V4h2Z"/>
+</svg>

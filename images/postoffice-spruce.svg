@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170" height="228" viewBox="0 0 170 228" stroke-linejoin="round">
+  <defs>
+    <linearGradient id="foliage" x1=".09" y1=".16" x2=".91" y2=".54">
+      <stop stop-color="#26e3a2"/><stop offset=".38" stop-color="#27976d"/><stop offset=".76" stop-color="#116357"/><stop offset="1" stop-color="#0a3946"/>
+    </linearGradient>
+    <g id="bough">
+      <path fill="#103047" d="M0 0Q-39 79-63 84l16-1-8 16 28-13-8 15 11-5-6 20 18-13 7 6 6-14 24 18-3-17 17 9-7-16 22 9-11-18 19 10Z"/>
+      <path fill="url(#foliage)" d="M0 0Q-39 73-62 81l16-4-8 15 28-15-8 18 11-9-5 22 14-15 7 8 6-14 24 18-3-17 19 9-10-20 22 10-13-18 23 13Z"/>
+      <path fill="#41ba67" d="M0 0-35 63l-26 17 15-5-6 14 21-24-3 28L0 27l13 28Z"/>
+      <path fill="#b3ee58" d="m-3 10-56 68 24-16-14 26 22-22Z"/>
+      <path fill="#13575e" d="m8 24 11 48 14 16-7-15 30 7-27-22-4 5Z"/>
+      <path fill="#39cb8a" d="m-5 31-22 75 14-17 2-18 7 5Z"/>
+    </g>
+    <g id="fir">
+      <path fill="#401e30" d="m-8 89-3 104 19 4L6 80Z"/>
+      <path fill="#974329" d="m-7 118-1 70 6 2 5-66Z"/>
+      <path fill="#fd983f" d="m-7 161 6 17-6-2Z"/>
+      <use xlink:href="#bough" y="65"/>
+      <use xlink:href="#bough" transform="translate(0 42) scale(.81 .88)"/>
+      <use xlink:href="#bough" transform="translate(0 21) scale(.61 .8)"/>
+      <use xlink:href="#bough" transform="scale(.43 .67)"/>
+    </g>
+  </defs>
+  <use xlink:href="#fir" transform="translate(124 75) scale(-.69 .7)"/>
+  <use xlink:href="#fir" transform="translate(72 4) rotate(3) scale(.93 1.1)"/>
+</svg>

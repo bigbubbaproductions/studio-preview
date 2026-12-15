@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <title>Basketball</title>
+  <g transform="rotate(-29 24 24)" fill="#ff7a1a" stroke="#2a2238" stroke-width="2.6">
+    <circle cx="24" cy="24" r="22.4"/>
+    <path d="M4 34Q32 43 39 9Q53 26 36 42Q17 53 4 34" fill="#cc391c" stroke="none"/>
+    <path d="M5 21Q10 2 30 4L23 7Q15 9 12 14Z" fill="#ffd173" stroke="none"/>
+    <path d="M2 24H46M24 1V47M8 9Q24 24 8 39M40 9Q24 24 40 39" fill="none"/>
+  </g>
+</svg>

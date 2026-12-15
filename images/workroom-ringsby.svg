@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 224" fill="none" stroke="#47304b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <title>Ringsby tries on three expressions</title>
+  <defs>
+    <pattern id="shade" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(37)">
+      <path d="M3 0v7" stroke-width="2" opacity=".61"/>
+    </pattern>
+    <g id="wood">
+      <!-- Blue pencil underdrawing, then a pass of ink. -->
+      <g stroke="#527892" stroke-width="1.6" opacity=".52">
+        <path d="M12 194q77 12 202-9M26 203q57-4 183-4M55 80Q10 114 153 106Q257 83 145 73Q48 71 44 91l-8 89M184 87l14 96"/>
+        <path d="M72 105q87 19 115-14M39 132q58 12 129-1M118 102l4 80"/>
+      </g>
+      <path fill="#ffd48b" d="M47 93q2-9 33-11l85-3q23 2 21 13l2 35 2 19c0 13 8 21 19 32l5 12-22-3-6 7-27-3q-14 0-18 9l-22-3-35 3-20-8-24 5-21-4 12-16q10-12 10-25l4-10-2-5z"/>
+      <path fill="#eaa769" stroke="none" d="M46 95l24 7-8 19q-7 19 2 40l-21 19 23-6 56 11 43-9 12-12 3-54-12-10 16-11q-1 48 9 79l14 16-23-6-6 10-19-7-25 15-41-2-23-6-27 6-20-4 15-15 8-22z"/>
+      <path fill="url(#shade)" stroke="none" d="M46 95l24 7-10 20-9 45-18 16-10 6 15-15 8-22zm136-1 4 54 14 28-20-19-12-44zM43 181l18-6 53 11 47-9-28 17-52-1-15-7-26 7z"/>
+      <path d="M45 88q-8 23 70 20c29-1 74-5 71-22q-1-11-46-14l-13 1-11-1-19 3-22 1q-25 4-30 12Z" fill="#ffeec1"/>
+      <g stroke-width="2.3">
+        <path d="M52 95q28 13 93 6m8-2 12-3M74 89c6-11 84-10 85-3 1 6-18 10-44 10-22 1-39 0-41-3m26-3q16-6 36-3m-30 3 10 1"/>
+        <path d="m48 83 29 4-17 3m121-6-17 7 19-1m-74 16-4 5m51-9-3 11 5-5M73 106l2 13M41 156q6 1 7-13l1-14m9-21-3 22m2 12 3 13m96-42 4 8m14-14-2 29 3 13m4-7 5 21m-77 13c36 2 34 9 35 16m-3-10 15-13m9 2 7 8m-38 12-4-4m-64-5q7 4 9 12m10-13 12 11m-39-25q-8 6-17 20m18-12-10 15m-6 2 10 2m146-11-8-9"/>
+        <path d="M42 126l7-24m-14 59 3-18m31 14 1 8m-14 3 3 1m114 6-2-13m-47 30-9-7m23-77 3-1"/>
+      </g>
+      <!-- Two fresh leaves. -->
+      <path d="M117 84Q118 50 91 30q25 18 28 32 6-19 44-32-38 15-40 53" fill="#669475" stroke-width="3"/>
+      <path d="M126 55Q135 20 175 16l12-6q6 38-31 44l-17-1-10 9z" fill="#93c98b"/>
+      <path d="M113 52Q107 27 81 26l-17-4q5 36 43 31Z" fill="#bcd77a"/>
+      <path d="M128 55q17-20 42-27m-19 11 15-1m-22 3 2-9m-32 21Q93 37 79 35m12 5-5 4" stroke-width="2.6"/>
+      <path d="M130 55q31-1 40-7l-20 4-10-4zm-19-3L88 41l-17-4q9 12 40 15Z" fill="url(#shade)" stroke="none"/>
+      <path d="M130 43q6-15 20-19m13-5 22-8M63 29q-1 6 6 14" stroke="#527892" opacity=".6" stroke-width="2"/>
+      <g stroke="#ad4b38" fill="#ffbf5c" stroke-width="2.6">
+        <path d="m42 42 4 13 9 4-11 4-5 12-2-13-11-4 11-3zM210 91l2 9 8 4-7 3-4 9-3-10-7-4 8-2z"/>
+        <path d="M28 76l-3 6m-1-21-9 7m181-45 5-9m-2 23 14-9"/>
+      </g>
+      <g stroke="#cd5840" stroke-width="3.2">
+        <path d="m74 153 5-5m1 7 6-6m1 6 4-4m55-2 5-6m2 7 6-7m1 7 3-4"/>
+      </g>
+    </g>
+  </defs>
+  <use href="#wood"/>
+  <path d="M72 119q21 7 37 7l-4 6-26-7Zm54 6 34-13-5 8-26 11Z" fill="#47304b"/>
+  <path d="M93 130c-9-3-8 14 0 12 6-2 7-12 0-12Zm46-2c-9-1-9 16 0 14s8-14 0-14Z" fill="#47304b"/>
+  <path d="M103 161q14-19 29-4" stroke-width="5"/>
+  <path d="m99 165 2-4m26 1-6-2" stroke-width="2"/>
+  <g transform="translate(240)">
+    <use href="#wood"/>
+    <path d="M80 119q6-5 18-4m30 0 14-3M83 141q9-21 19-2m27-3q10-21 20-1" stroke-width="5.5"/>
+    <path d="M100 147q25 5 36-4-1 24-16 24t-20-20Z" fill="#47304b"/>
+    <path d="M109 159q13-8 20-2-4 7-10 7t-10-5" stroke="none" fill="#f58772"/>
+    <path d="m31 99-12-5m9 20-16 3m183-50 15-14m-9 24 19-5" stroke="#ad4b38" stroke-width="3"/>
+  </g>
+  <g transform="translate(480)">
+    <use href="#wood"/>
+    <path d="m71 122 30-3m32-2q12-7 22-1" stroke-width="5"/>
+    <path d="M90 132c-8 0-8 14 0 14 7 0 7-14 0-14Zm53-5c-10 0-7 14 1 14 7 0 6-14-1-14Z" fill="#47304b"/>
+    <path d="M111 154q14 7 21-4" stroke-width="5"/>
+  </g>
+</svg>

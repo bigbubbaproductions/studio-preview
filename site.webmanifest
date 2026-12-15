@@ -1,0 +1,20 @@
+{
+  "name": "Big Bubba Productions",
+  "short_name": "Big Bubba",
+  "start_url": "/studio-preview/",
+  "display": "browser",
+  "background_color": "#190f2b",
+  "theme_color": "#190f2b",
+  "icons": [
+    {
+      "src": "/studio-preview/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/studio-preview/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

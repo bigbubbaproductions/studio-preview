@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 858 167" width="858" height="167" fill-rule="evenodd" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <linearGradient id="ivory" x2="0" y2="1">
+      <stop stop-color="#fffdf0"/><stop offset=".48" stop-color="#ffedc7"/><stop offset=".85" stop-color="#ffe4a7"/><stop offset="1" stop-color="#ffcf7a"/>
+    </linearGradient>
+    <linearGradient id="gold" x2="0" y2="1">
+      <stop stop-color="#ffe763"/><stop offset=".68" stop-color="#ffc21d"/><stop offset="1" stop-color="#ffb20d"/>
+    </linearGradient>
+    <path id="p" d="M4 10Q7 2 36 1 81-3 82 35q0 37-45 37l1 26q0 10-14 10L8 107Q3 106 3 97ZM36 25l.5 23C59 50 59 21 36 25Z"/>
+    <path id="r" d="M5 10Q7 4 35 2q46-4 47 32Q82 55 62 62l21 28q5 8-3 12l-20 7q-5 2-9-5L35 75l1 24q0 7-5 8l-20 1q-7 0-7-7Zm30 15v22c19 1 20-25 0-22Z"/>
+    <path id="e" d="M4 9q0-6 8-6L67 0q8 0 8 7l-1 14q0 6-6 6l-32 2v11l25-1q6-1 6 5l-1 14q0 5-5 5l-25 1v13l31-2q9 0 9 7v15q0 8-8 8l-55 2q-10 0-10-9Z"/>
+    <path id="s" d="M69 10q4 2 2 8l-7 12q-3 5-9 2-18-11-21-2Q32 35 51 42q27 10 25 35-3 31-42 31Q13 108 2 98q-5-4-2-10l8-14q3-5 10-1 22 15 25 4Q45 71 27 65 0 56 2 32 4 1 38 1q21 0 31 9Z"/>
+    <path id="o" d="M3 54Q3 0 47 0t44 53q0 56-44 56T3 54Zm34 0q0 28 10 28t10-29q0-28-10-28T37 54Z"/>
+    <path id="m" d="M10 11q0-8 8-8h18q5 0 8 7l12 35 14-35q2-7 9-7l18 1q7 1 7 9l6 87q1 8-8 8l-17 1q-8 0-8-8l-1-39-11 32q-2 4-6 4H51q-6 0-8-6L34 62l-3 38q0 6-5 6H8q-7 0-7-8Z"/>
+    <g id="press">
+      <use xlink:href="#p" transform="translate(12 30) rotate(-5) scale(1 1.04)"/>
+      <use xlink:href="#r" transform="translate(102 26) rotate(-3)"/>
+      <use xlink:href="#e" transform="translate(199 23) rotate(-1)"/>
+      <use xlink:href="#s" transform="translate(283 19) rotate(-3)"/>
+      <use xlink:href="#s" transform="translate(370 13) rotate(2)"/>
+    </g>
+    <g id="room" transform="translate(471 13) scale(.968 .99)">
+      <use xlink:href="#r" transform="rotate(-2)"/>
+      <use xlink:href="#o" transform="translate(91 1) rotate(2)"/>
+      <use xlink:href="#o" transform="translate(190 5) rotate(2)"/>
+      <use xlink:href="#m" transform="translate(290 8) rotate(3) scale(.9 1)"/>
+    </g>
+    <g id="mark">
+      <use xlink:href="#press"/>
+      <use xlink:href="#room"/>
+    </g>
+  </defs>
+  <use xlink:href="#mark" stroke="#291028" fill="#291028" stroke-width="22" y="12"/>
+  <use xlink:href="#mark" stroke="#421125" fill="#421125" stroke-width="18" y="4"/>
+  <use xlink:href="#mark" stroke="#931e1e" fill="#931e1e" stroke-width="8" y="11"/>
+  <use xlink:href="#mark" stroke="#e14a1a" fill="#e14a1a" stroke-width="4.5" y="7"/>
+  <use xlink:href="#press" stroke="#f5933f" stroke-width="3" fill="#f5933f" y="4"/>
+  <use xlink:href="#press" stroke="#fffdf2" stroke-width="3" fill="#fffdf2" y="-1"/>
+  <use xlink:href="#press" fill="url(#ivory)"/>
+  <use xlink:href="#room" stroke="#ff7a14" stroke-width="3" fill="#ff7a14" y="4"/>
+  <use xlink:href="#room" stroke="#fff595" stroke-width="4" fill="#fff595" y="-1"/>
+  <use xlink:href="#room" fill="url(#gold)"/>
+  <path fill="none" stroke="#fffef4" stroke-width="7" d="m29 55 1-10 18-5m68 10 2-11 18-4m80 5 35-2m47 11q5-14 17-16m68 8q6-11 17-12"/>
+  <path fill="none" stroke="#fff7aa" stroke-width="6.5" d="m484 37 2-11 17-4M577 39q5-12 20-14M673 43q4-12 18-13M767 47l2-14"/>
+</svg>

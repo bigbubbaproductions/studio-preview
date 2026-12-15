@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 188" shape-rendering="crispEdges">
+  <title>Moonrise and fireflies over the willows</title>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#1a162e"/><stop offset=".3" stop-color="#241f4e"/><stop offset=".69" stop-color="#49447e"/><stop offset="1" stop-color="#ab668f"/>
+    </linearGradient>
+    <radialGradient id="lunar"><stop stop-color="#fcfbaa"/><stop offset=".3" stop-color="#b1e5ff" stop-opacity=".64"/><stop offset="1" stop-color="#7f9cff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="bug"><stop stop-color="#fff9ad"/><stop offset=".29" stop-color="#ceff70" stop-opacity=".56"/><stop offset="1" stop-color="#5ce38d" stop-opacity="0"/></radialGradient>
+    <pattern id="stars" patternUnits="userSpaceOnUse" width="151" height="64">
+      <path fill="#d9d7e9" d="M21 17h1v1h-1zM48 11h1v1h-1zM137 26h1v1h-1zM103 19h1v1h-1zM59 31h1v1h-1zM134 45h1v1h-1ZM5 52h1v1H5Z"/>
+      <path fill="#8c91de" d="M2 18h1v1H2zM16 23h1v1h-1zM73 9h1v1h-1zM106 57h1v1h-1zM124 12h1v1h-1z"/>
+    </pattern>
+    <path id="star" fill="#fdf6cd" d="M0-2h1v2h2v1H1v2H0V1h-2V0h2z"/>
+    <g id="firefly"><circle r="10" fill="url(#bug)"/><path fill="#effe9e" d="M-1-1H1V1H-1Z"/></g>
+    <path id="fir" d="M0 0h1v5h1v3h1v3h1v4H2v2h2v3h2v3h2v2H4v3h2v3h2v3h2v3h2v4H1v9h-2v-9h-11v-4h2v-3h2v-3h2v-3h2v-3h-4v-2h2v-3h2v-3h2v-2h-3v-4h2V8h1V5h1V2h1Z"/>
+    <g id="ridge">
+      <use href="#fir" x="6" y="8"/><use href="#fir" transform="translate(20 16) scale(.76)"/>
+      <use href="#fir" x="34" y="1"/><use href="#fir" x="47" y="11"/><use href="#fir" x="60" y="4"/>
+      <use href="#fir" transform="translate(77 13) scale(.85)"/><use href="#fir" x="88" y="5"/>
+      <path d="M0 41H95V56H0Z"/>
+    </g>
+    <g id="willow">
+      <path fill="#16152f" d="M-6 55V35H-10V30H-15V26H-20V16H-17V24H-12V26H-9V29H-5V15H2V22H7V18H10V26H7V29H2V47H5V53H11V55Z"/>
+      <path fill="#17405a" d="M-25 4H-19V0H-10V-4H2V-1H10V3H19V10H24V17H26V27H24V20H20V36H17V27H13V21H10V28H8V15H5V17H1V13H-7V16H-10V22H-13V17H-17V25H-19V37H-21V21H-24V31H-26V17H-30V11H-25Z"/>
+      <path fill="#22617a" d="M-22 4H-19V1H-10V-3H2V0H10V4H18V10H23V15H20V9H15V16H12V8H8V13H3V9H-6V7H-13V11H-17V18H-19V15H-22V13H-24V23H-26V16H-29V12H-24V8H-22Z"/>
+      <path fill="#418f99" d="M-19 1H-10V-2H2V1H9V4H3V2H-4V4H-13V6H-19ZM12 6H17V8H12ZM-24 8H-20V10H-24ZM15 23H16V32H15ZM-28 14H-25V17H-28Z"/>
+      <path fill="#75bab4" d="M-8-2H1V0H-8ZM7 2H10V4H7ZM-19 3H-15V4H-19Z"/>
+    </g>
+    <g id="edge">
+      <path fill="#15142b" d="M0 0H11V26H14V45H20V53H26V46H34V38H40V29H45V37H43V46H38V51H32V56H26V62H22V71H25V105H31V128H48V142H59V155H0Z"/>
+      <path fill="#332858" d="M8 5H10V31H13V42H11V34H8ZM17 56H22V59H19V77H17ZM20 87H22V104H25V116H22V108H20ZM26 56H30V52H35V54H31V58H26Z"/>
+      <path fill="#14152e" d="M0 0H69V7H78V12H85V21H78V26H72V22H65V35H60V31H54V34H45V42H40V37H33V41H25V38H16V28H0Z"/>
+      <path fill="#1b2844" d="M40 22H55V16H60V10H70V14H77V19H66V23H61V28H54V24H48V31H40ZM6 30H20V34H26V39H17V35H6Z"/>
+      <use href="#firefly" x="35" y="69"/><use href="#firefly" x="45" y="53"/>
+    </g>
+  </defs>
+  <path d="M0 0H800V107H0Z" fill="url(#sky)"/>
+  <path d="M0 5H800V90H0Z" fill="url(#stars)" opacity=".74"/>
+  <use href="#star" x="338" y="48"/><use href="#star" x="368" y="21"/><use href="#star" x="463" y="32"/><use href="#star" x="507" y="48"/>
+  <g transform="translate(31 -11)"><circle fill="url(#lunar)" cx="371" cy="54" r="56"/>
+  <path fill="#fff9bc" d="M366 37H376V38H380V40H383V43H385V46H387V51H388V58H387V63H385V66H382V69H379V71H374V72H367V71H362V69H359V67H357V64H355V60H354V49H355V46H357V43H359V41H362V39H366Z"/>
+  <path fill="#ffdda0" d="M363 44H368V47H363ZM360 48H364V50H360ZM378 57H383V61H378ZM373 62H378V65H373Z"/>
+  </g>
+  <path fill="#d9b1cb" opacity=".72" d="M288 60H320V58H331V55H347V58H359V59H375V61H288ZM398 47H414V44H427V43H436V45H453V48H398Z"/>
+  <path fill="#504070" d="M0 47H144V55H201V62H219V56H260V58H281V62H310V68H325V75H348V78H365V82H390V73H412V70H424V65H439V61H453V62H479V56H500V61H528V66H550V62H594V58H617V54H645V51H693V59H800V127H0Z"/>
+  <g fill="#34305d">
+    <use href="#ridge" x="49" y="58"/><use href="#ridge" x="141" y="61"/><use href="#ridge" x="230" y="48"/><use href="#ridge" transform="translate(307 72) scale(.68)"/>
+    <use href="#ridge" transform="translate(371 77) scale(.54)"/><use href="#ridge" x="419" y="60"/><use href="#ridge" x="508" y="54"/><use href="#ridge" x="599" y="59"/><use href="#ridge" x="691" y="56"/>
+  </g>
+  <path fill="#202049" d="M0 72H88V77H111V83H240V80H272V86H303V92H325V96H341V100H363V106H403V102H420V93H467V87H498V84H529V89H602V87H650V79H701V74H800V164H0Z"/>
+  <g fill="#1b1835"><use href="#ridge" x="261" y="70"/><use href="#ridge" x="454" y="57"/><use href="#fir" x="358" y="76"/><use href="#fir" x="442" y="65"/></g>
+  <use href="#willow" x="330" y="63"/><use href="#willow" transform="translate(470 54) scale(-1.08 1.08)"/>
+  <path fill="#1a162e" d="M0 91H88V87H133V91H225V99H271V105H300V112H340V116H450V111H479V106H532V93H642V88H756V80H800V188H0Z"/>
+  <g opacity=".66"><use href="#firefly" x="293" y="97"/><use href="#firefly" x="491" y="87"/><use href="#firefly" x="512" y="117"/></g>
+  <use href="#edge"/><use href="#edge" transform="translate(800 0) scale(-1 1)"/>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 324" preserveAspectRatio="none">
+  <title>The gym, just before free throw practice</title>
+  <defs>
+    <linearGradient id="glass" x2="0" y2="1">
+      <stop stop-color="#a4dff3"/><stop offset="1" stop-color="#fffde4"/>
+    </linearGradient>
+    <linearGradient id="floor" x2="0" y2="1">
+      <stop stop-color="#fff2b7"/><stop offset="1" stop-color="#e79854"/>
+    </linearGradient>
+    <pattern id="boards" width="124" height="48" patternUnits="userSpaceOnUse">
+      <path fill="#fff2c1" opacity=".34" d="M0 0H124V13H0ZM42 14H118V28H42Z"/>
+      <path stroke="#a9633c" opacity=".32" d="M0 0H124M0 13H124M0 29H124M33 0V13M87 13V29M21 29V48"/>
+    </pattern>
+    <g id="flag">
+      <path d="M0 0H28V58L14 68 0 58Z" fill="currentColor"/>
+      <path d="M4 4H24V56L14 63 4 56Z" fill="none" stroke="#fffce2" stroke-width="1.8" opacity=".62"/>
+      <path d="M14 30 16 37 23 37 17 41 19 48 14 44 9 48 11 41 5 37 12 37Z" fill="#fffce2"/>
+    </g>
+  </defs>
+  <path fill="#f8f2dd" d="M0 0H480V324H0Z"/>
+  <path fill="url(#glass)" d="M0 0H200V105H0Z"/>
+  <path stroke="#fffdf3" stroke-width="7" d="M35 0V106M75 0V106M115 0V106M155 0V106M196 0V106M0 103H200"/>
+  <path fill="#75c8c2" d="M0 122H480V211H0Z"/>
+  <path fill="#51b2b0" d="M0 136H480V205H0Z"/>
+  <path fill="#356b80" d="M0 204H480V211H0Z"/>
+  <path fill="#fffff0" opacity=".25" d="M0 105H34L152 211H118ZM39 105H74L192 211H157ZM79 105H114L233 211H197ZM119 105H154L273 211H237ZM159 105H194L313 211H277Z"/>
+  <use href="#flag" x="252" y="-5" color="#55bcb6"/>
+  <use href="#flag" x="286" y="-5" color="#9497da"/>
+  <use href="#flag" x="320" y="-5" color="#f6b855"/>
+  <path fill="#2b7682" d="M183 131H254V211H183Z"/>
+  <path fill="#429b9a" d="M186 134H217V209H186ZM220 134H251V209H220Z"/>
+  <path fill="#beede2" d="M193 142H210V164H193ZM227 142H244V164H227ZM187 120H250V125H187Z"/>
+  <path stroke="#f2ffed" stroke-width="3" stroke-linecap="round" d="M212 171V181M225 171V181"/>
+  <path fill="url(#floor)" d="M0 211H480V324H0Z"/>
+  <path fill="url(#boards)" d="M0 211H480V324H0Z"/>
+  <path fill="#fffbde" opacity=".42" d="M0 211H35L0 243ZM40 211H74L0 278V247ZM80 211H114L0 313V283ZM120 211H154L26 324H0V318ZM160 211H194L66 324H32Z"/>
+  <path fill="#78c8ba" d="M263 217H480V254H253Z"/>
+  <g fill="none" stroke="#fffce7" stroke-width="2.7">
+    <path d="M0 214H480M480 218H263L253 254H480M334 211C83 218 73 297 410 298"/>
+    <ellipse cx="254" cy="236" rx="49" ry="18"/>
+  </g>
+  <path fill="#2c5269" d="M19 182H25V211H19ZM20 183H137V189H20ZM126 183H132V211H126Z"/>
+  <path fill="#a56448" d="M10 179H142V186H10Z"/>
+  <path stroke="#ffe0a5" stroke-width="4.5" stroke-linecap="round" d="M11 178H142"/>
+  <path fill="#c24052" d="M34 172V153L37 150V145H45V150L48 153V172Q48 175 45 175H37Q34 175 34 172"/>
+  <path fill="#ffdc95" d="M36 144H46V148H36ZM34 158H48V167H34Z"/>
+</svg>

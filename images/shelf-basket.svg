@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="120" viewBox="0 0 240 100" preserveAspectRatio="none">
+  <title>A rooftop hoop and its little city court</title>
+  <path fill="#fff8d8" d="M18 33c-5-13 13-17 19-13C40 4 72 2 75 20c5 0 10 2 12 8 6-2 11 1 12 5Z"/>
+  <circle fill="#ffd068" cx="110" cy="35" r="21"/>
+  <path d="M0 31h15v14h15V33h22v25h15v-9h10v12h11V26h6v-6h7v6h8v26h14V41h18v10h8v-7h26v17h46V35h19v51H0" fill="#75d4c3"/>
+  <path d="M0 45h9V32h8v-7h5V18h3v7h7v7h7v34h12V48h21v28h44V58h17v7h35V49h32v5h17V42h19v11h4v26H0" fill="#377e8f"/>
+  <path d="M12 35h6v5h-6zm0 10h6v5h-6zm0 10h6v5h-6zm14 0h6v5h-6zm0-20h6v5h-6zm28 16h5v5h-5zm0 9h5v5h-5zm80-15h4v10h-4zm89 1h5v5h-5zm0 12h5v5h-5z" fill="#ffed8c"/>
+  <path d="M0 71h240v29H0Z" fill="#d88b4e"/><path d="M0 73h240v3H0z" fill="#ffdf90"/>
+  <path d="M0 84h240M0 96h240M29 73 9 100M212 73l20 27M56 83 44 96m83-23 2 11m24 12-1-12" stroke="#b05739" stroke-width="2"/>
+  <path d="M133 80h94l6 12H129c-11-4-7-10 4-12Z" fill="#55cbb6" stroke="#fff1c2" stroke-width="2"/>
+  <path d="M223 88V25h-21" stroke="#182f56" stroke-width="12" fill="none" stroke-linejoin="round"/>
+  <path d="M222 85V25h-21" stroke="#43779d" stroke-width="6" fill="none" stroke-linejoin="round"/>
+  <rect x="182" y="4" width="25" height="38" rx="4" fill="#fffbdb" stroke="#1a3657" stroke-width="4"/>
+  <path d="M185 12h10v20h-10" stroke="#ef632d" stroke-width="3.5" fill="none"/>
+  <path d="m148 32 11 25h11l8-25m-24 1 15 24m-6-24 10 13m-2-13-13 23m4-23-7 13m-3-2h22" fill="none" stroke="white" stroke-width="2.6" stroke-linejoin="round"/>
+  <path d="M146 32h38" stroke="#371d39" stroke-width="11" stroke-linecap="round"/>
+  <path d="M146 31h38" stroke="#f8682a" stroke-width="6" stroke-linecap="round"/>
+  <ellipse fill="#77322b" opacity=".47" cx="95" cy="90" rx="23" ry="3"/>
+  <path d="m62 23 3 8 8 3-8 3-3 8-3-8-8-3 8-3Z" fill="#fff49e"/>
+</svg>

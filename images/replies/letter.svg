@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 104" fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <title>A little heart on the letter</title>
+  <defs>
+    <path id="heart" d="M0 17C-8 10-18 4-18-5C-18-15-6-20 0-10C6-20 18-15 18-5C18 4 8 11 0 17Z"/>
+    <radialGradient id="flame"><stop stop-color="#ff8e71" stop-opacity=".87"/><stop offset="1" stop-color="#ff7b44" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="40" cy="24" r="24" fill="url(#flame)"/>
+  <use href="#heart" x="40" y="24" fill="#fa4554" stroke="#34132c" stroke-width="3.5"/>
+  <path d="M27 19Q28 15 32 14" stroke="#ffc698" stroke-width="3"/>
+  <path d="M10 12L12 18L18 20L12 22L10 28L8 22L2 20L8 18ZM68 24L70 30L76 32L70 34L68 40L66 34L60 32L66 30Z" fill="#ffedab"/>
+  <g stroke="#391c33" stroke-width="3.2">
+    <rect x="3" y="53.4" width="74" height="48" rx="4" fill="#edac60"/>
+    <path d="M5 97L36 72H44L75 97" fill="#ffe7a4" stroke="#b66240" stroke-width="2.2"/>
+    <path d="M4 58L36 83Q40 86 44 83L76 58" fill="#fff5cc" stroke="#b76141" stroke-width="2.2"/>
+    <path d="M4.6 59Q4.6 55 8 55H72Q75.4 55 75.4 59" stroke="none" fill="#fff6d0"/>
+    <path d="M8 56H72" stroke="white" stroke-width="1.7"/>
+    <use href="#heart" fill="#f64a3b" stroke="#b43634" stroke-width="4" transform="translate(40 80) scale(.43)"/>
+    <path d="M35 78Q35 76 37 76" stroke="#ffce82" stroke-width="1.9"/>
+  </g>
+</svg>

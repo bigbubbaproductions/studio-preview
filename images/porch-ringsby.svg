@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="420" height="218" viewBox="0 0 420 218">
+  <title>Ringsby, a starry-eyed stump who waves from the corner of the cabin photo</title>
+  <defs>
+    <linearGradient id="oak" x1="0" y1=".18" x2=".97" y2=".76">
+      <stop stop-color="#ffcd65"/><stop offset=".29" stop-color="#ff9840"/><stop offset=".64" stop-color="#ea662b"/><stop offset=".83" stop-color="#bc4226"/><stop offset="1" stop-color="#7d2d37"/>
+    </linearGradient>
+    <linearGradient id="rings" x1=".93" y1=".83" x2=".24" y2=".22"><stop stop-color="#ff963d"/><stop offset=".43" stop-color="#ffc05c"/><stop offset="1" stop-color="#fff09b"/></linearGradient>
+    <linearGradient id="leaf" x1=".5" y1="0" x2=".51" y2=".96"><stop stop-color="#eaff67"/><stop offset=".43" stop-color="#93de2b"/><stop offset="1" stop-color="#26a83f"/></linearGradient>
+    <linearGradient id="eye" x1="0" y1="0" x2=".25" y2="1"><stop stop-color="#4e243c"/><stop offset=".49" stop-color="#24112e"/><stop offset=".72" stop-color="#281029"/><stop offset="1" stop-color="#7c3148"/></linearGradient>
+    <g id="base" stroke="#421532" stroke-linecap="round" stroke-linejoin="round">
+      <!-- The cream border follows the tips of both leaves. -->
+      <path stroke="#fff0b8" fill="#fff0b8" stroke-width="15" d="M99 63l0-9Q67 52 41 17Q78 8 101 37Q115 3 163 11Q152 42 114 51L113 62Q156 63 167 79Q161 158 183 187L150 187L140 201L106 195L82 202L68 193L22 192Q47 167 39 81Q44 66 99 63Z"/>
+      <!-- The trunk and its roots. -->
+      <path fill="url(#oak)" stroke-width="5.5" d="M39 81Q95 48 167 80Q163 146 175 170Q181 180 183 187L169 185L150 189L141 201L121 198 104 193Q90 199 82 202L70 193L43 191L22 192L32 178Q45 165 39 81Z"/>
+      <path fill="#763034" opacity=".61" stroke="none" d="M143 95L157 91Q155 139 161 147L166 141L169 165L178 182 150 184 141 195 104 189 83 197 73 190 55 188 81 186 89 172 88 190 106 184 136 188 125 167 144 181 149 163 144 155 139 162 136 153 142 139Z"/>
+      <path fill="#fff384" opacity=".72" stroke="none" d="M44 90l12 7-5 36-5 9 3-27ZM46 158l6-4-3 19 15-9-17 19-10 2ZM66 106l3-7 2 6-5 13Z"/>
+      <path d="M53 182l10-16 3-12m17 37-6-7 1-14m26-4-1 12-7 8m19-19 3 14 6 5M56 116l4-16m69 5 4 11m18-10 1 9m-40-7 1 6m-24-10-1 6" fill="none" stroke="#923425" stroke-width="3" opacity=".74"/>
+      <path d="M39 81C37 53 164 50 167 79C170 107 53 112 39 83Z" fill="url(#rings)" stroke-width="5"/>
+      <path d="M109 79c-5 5-18 3-18 0-1-5 32-7 36 0 2 10-54 12-54 2 2-11 48-12 67-6 31 13-30 19-44 17-23 0-51-3-39-15 4-4 15-7 22-7" stroke="#cf672c" fill="none" stroke-width="2.8"/>
+      <path d="M129 96l-5-5 14 1m-71 3 4-5-12 1m86-27-6 5" fill="#7c2730" stroke-width="2.1"/>
+      <path d="M48 76q6-8 32-11" stroke="#fffbd4" stroke-width="4"/>
+      <!-- Leaves fold along the dark lower plane and meet at the stem. -->
+      <path d="M102 50Q78 55 41 17Q86 5 102 44Q117 4 163 11Q153 44 111 50l-2 26q-5 4-10 0Z" fill="url(#leaf)" stroke-width="5"/>
+      <path fill="#187937" stroke="none" d="M48 20Q78 23 99 49Q73 48 48 20ZM110 47Q140 24 159 14Q145 42 110 47Z"/>
+      <path d="M57 18q21 4 39 25m16-5q14-16 35-22" fill="none" stroke="#fff786" stroke-width="4"/>
+      <path d="M103 54l-1 18" fill="none" stroke="#93e650" stroke-width="2.7"/>
+      <!-- Rosy cheeks and the left branch. -->
+      <path d="M44 136Q39 119 22 132Q9 143 17 153Q30 162 44 146" stroke="#ffeebc" stroke-width="16" fill="#ffeebc"/>
+      <path d="M42 132Q34 124 23 130Q8 140 16 152C22 159 39 155 45 144" stroke-width="5" fill="#e77636"/>
+      <path d="M23 136q6-5 11-4" fill="none" stroke="#ffcf5d" stroke-width="4"/>
+      <g fill="#ff5364" stroke="none"><ellipse cx="61" cy="146" rx="11" ry="7"/><ellipse cx="144" cy="143" rx="10" ry="7"/></g>
+      <g stroke="#ffcf7d" stroke-width="2.8"><path d="M57 144l-1 2m7-2-1 2m79-6-1 3m7-3-1 3"/></g>
+    </g>
+    <g id="shine">
+      <ellipse rx="10" ry="13" fill="url(#eye)" stroke="#451632" stroke-width="2"/>
+      <circle cx="-3" cy="-5" r="3.7" fill="#fff"/>
+      <circle cx="4" cy="4" r="1.7" fill="#ffa886"/>
+    </g>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#base"/>
+    <use xlink:href="#shine" x="72" y="129"/>
+    <use xlink:href="#shine" x="131" y="127"/>
+    <path d="M91 142q12 14 23-1" stroke="#391432" stroke-width="5.3" fill="none"/>
+    <path d="M166 129q14-5 21 11t-9 20q-10 2-15-11" stroke="#fff0b8" stroke-width="15" fill="#fff0b8"/>
+    <path d="M162 132q14-13 25 8 6 14-7 18-11 4-20-11" stroke="#44132c" stroke-width="5" fill="url(#oak)"/>
+    <path d="M169 134q5-2 8 2" fill="none" stroke="#ffce65" stroke-width="3"/>
+    <g transform="translate(210)">
+      <use xlink:href="#base"/>
+      <use xlink:href="#shine" x="74" y="128"/>
+      <path d="M123 130l15-8m-15 8 14 4" stroke="#391432" stroke-width="6" fill="none"/>
+      <path d="M90 140q15 1 25-3-2 12-11 14-10 2-14-11Z" fill="#3d1028" stroke="#391432" stroke-width="4"/>
+      <path d="M96 147q6-5 14-1-6 9-14 1" fill="#ff8c8e"/>
+      <path d="M166 120q6-26 21-24 21 6 1 34-11 13-20 10" stroke="#fff0b8" stroke-width="15" fill="#fff0b8"/>
+      <path d="M161 121q8-28 26-25 21 6 1 34-20 20-27 4" stroke="#44132c" stroke-width="5" fill="url(#oak)"/>
+      <path d="M174 110q5-9 11-8" fill="none" stroke="#ffea78" stroke-width="4"/>
+      <path d="M177 87l-4-11m14 10 6-11m2 15 8-3" stroke="#ffdb52" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 208" fill="none" stroke-linejoin="round" stroke-linecap="round">
+  <title>Riverboat Beau at the fairground counter</title>
+  <defs>
+    <linearGradient id="felt" x1=".03" x2=".97" y2=".16">
+      <stop stop-color="#fb7157"/><stop offset=".09" stop-color="#c03c4f"/><stop offset=".46" stop-color="#83123c"/><stop offset=".87" stop-color="#460f32"/><stop offset="1" stop-color="#85294c"/>
+    </linearGradient>
+    <linearGradient id="brass" x2=".98" y2=".21">
+      <stop stop-color="#de6514"/><stop offset=".18" stop-color="#fff09a"/><stop offset=".33" stop-color="#ffb831"/><stop offset=".71" stop-color="#da6111"/><stop offset=".94" stop-color="#ffb52a"/><stop offset="1" stop-color="#ffeb85"/>
+    </linearGradient>
+    <linearGradient id="maple" x2=".68" y2=".9">
+      <stop stop-color="#ffec88"/><stop offset=".3" stop-color="#ffb832"/><stop offset=".72" stop-color="#ee7e12"/><stop offset="1" stop-color="#bb431c"/>
+    </linearGradient>
+    <linearGradient id="walnut" x2="0" y2="1">
+      <stop stop-color="#de7942"/><stop offset=".13" stop-color="#923932"/><stop offset="1" stop-color="#481829"/>
+    </linearGradient>
+    <linearGradient id="glove" x2=".42" y2=".91">
+      <stop stop-color="#fffee3"/><stop offset=".7" stop-color="#ffe2a7"/><stop offset="1" stop-color="#d08150"/>
+    </linearGradient>
+    <radialGradient id="glass" cx=".36" cy=".23" r=".78"><stop stop-color="white"/><stop offset=".13" stop-color="#85f6ff"/><stop offset=".37" stop-color="#3970b0"/><stop offset=".68" stop-color="#141335"/><stop offset=".82" stop-color="#4d285a"/><stop offset="1" stop-color="#ff9620"/></radialGradient>
+    <radialGradient id="bulb"><stop stop-color="#ffdda9" stop-opacity=".99"/><stop offset=".45" stop-color="#ff9b29" stop-opacity=".38"/><stop offset="1" stop-color="#ff7f16" stop-opacity="0"/></radialGradient>
+    <radialGradient id="lights"><stop stop-color="#fe9730" stop-opacity=".45"/><stop offset="1" stop-color="#c32547" stop-opacity="0"/></radialGradient>
+    <g id="lamp">
+      <circle r="18" fill="url(#bulb)"/>
+      <circle r="4.2" fill="currentColor" stroke="#fff6b3" stroke-width="1"/>
+      <ellipse rx="1.6" ry="2" cx="-1" cy="-1.6" fill="white"/>
+    </g>
+    <g id="strand">
+      <path d="M0 0Q70 64 149 25" stroke="#ad5250" stroke-width="2.5"/>
+      <use href="#lamp" x="12" y="10" color="#ffcc55"/><use href="#lamp" x="38" y="25.9" color="#66f8df"/>
+      <use href="#lamp" x="65" y="35.2" color="#ffe766"/><use href="#lamp" x="94" y="39.1" color="#ffcd65"/>
+      <use href="#lamp" x="121" y="35.6" color="#73ffdc"/>
+    </g>
+    <g id="tent">
+      <path d="M-41 50Q-19 42 0 13Q14 37 43 50L41 78H-42Z" fill="#6c2346"/>
+      <path d="M0 13Q-11 39-33 50H-18Q-4 32 0 13Q-3 40-8 50H7Q3 44 0 13Q6 37 15 50H30Q11 36 0 13" fill="#cf6555"/>
+      <path d="M0 14V-1L21 4L0 8" fill="#e68e4c" stroke="#ef994b" stroke-width="2"/>
+      <path d="M-42 51H43" stroke="#ce7248" stroke-width="2"/>
+      <path d="M-41 52H42" stroke="#ffd969" stroke-width="3" stroke-dasharray=".5 10"/>
+    </g>
+    <g id="eye">
+      <ellipse rx="6.8" ry="9.8" fill="#321524"/>
+      <ellipse rx="2.6" ry="3.3" cx="-2.1" cy="-4" fill="#fffbd9"/>
+      <ellipse rx="2.7" ry="1.3" cy="6.6" fill="#9d4941"/>
+    </g>
+    <g id="peg">
+      <path d="M-8 5V-4H8V5Q0 9-8 5" stroke="#37112c" stroke-width="3" fill="url(#brass)"/>
+      <ellipse cy="-4" rx="8.6" ry="3.5" fill="url(#brass)" stroke="#ffdc79" stroke-width="1.4"/>
+    </g>
+  </defs>
+  <ellipse cx="199" cy="110" rx="194" ry="93" fill="url(#lights)"/>
+  <g opacity=".69">
+    <use href="#tent" transform="translate(80 87) scale(.86)"/>
+    <use href="#tent" transform="translate(322 67) scale(1.18)"/>
+    <use href="#tent" transform="translate(365 117) scale(.55)"/>
+    <use href="#tent" transform="translate(38 113) scale(.57)"/>
+  </g>
+  <use href="#strand" x="16" y="28"/><use href="#strand" transform="translate(380 14) scale(-.86 1)"/>
+  <g stroke="#291129" stroke-width="3.6">
+    <path fill="url(#felt)" d="M122 155Q123 116 164 120Q216 112 252 118Q299 105 307 155Z"/>
+    <path fill="#05777d" d="M169 124H246L227 165H190Z"/>
+    <path d="M163 136L181 160M247 134L234 160" stroke="#ffc742" stroke-width="3"/>
+    <circle cx="208" cy="153" r="4.1" fill="url(#brass)" stroke-width="1.6"/>
+    <!-- The same maple block, tall hat and brass monocle, now smiling. -->
+    <g transform="rotate(9 212 95)">
+      <path fill="url(#maple)" d="M147 69Q147 49 167 49H259Q280 49 280 69V123Q280 144 261 144H167Q147 144 147 124Z"/>
+      <path fill="#aa4919" opacity=".5" stroke="none" d="M252 52Q262 59 262 73V123Q262 136 253 142H263Q278 140 278 124V67Q278 54 265 52Z"/>
+      <path d="M154 98V70Q154 56 171 56H193" stroke="#ffeb8b" stroke-width="4"/>
+      <path d="M267 73Q273 88 266 102M274 108V121Q273 132 265 135M168 138Q157 136 155 122M255 110Q260 121 254 125M271 103V94" stroke="#9c411d" stroke-width="1.7" opacity=".75"/>
+      <path fill="#ffdb8d" stroke="#c66a2a" stroke-width="1.9" d="M158 98L166 90L169 78L182 78L192 69L202 74L216 69L225 77L237 78L239 90L249 99L244 109L245 120L232 125L228 133L214 131L203 138L192 132L180 133L174 125L162 123L163 110Z"/>
+      <path d="M169 112H178M223 114H233" stroke="#ef9767" stroke-width="5.4"/>
+      <use href="#eye" x="180" y="101" stroke="none"/><use href="#eye" x="218" y="101" stroke="none"/>
+      <path fill="#892037" stroke-width="2.3" d="M188 116Q198 119 208 115Q202 133 191 121Z"/>
+      <path d="M194 122Q198 120 202 122Q199 126 194 122Z" stroke="none" fill="#fc7181"/>
+      <path d="M236 104C248 132 278 101 257 81" stroke="#58212a" stroke-width="5"/>
+      <path d="M236 104C248 132 278 101 257 81" stroke="#ffad36" stroke-width="1.9" stroke-dasharray="2.2 3"/>
+      <circle cx="257" cy="82" r="5" stroke-width="2" fill="url(#brass)"/>
+      <circle cx="219.5" cy="101" r="17.3" stroke="#713220" stroke-width="7"/>
+      <circle cx="219.5" cy="101" r="17.3" stroke="url(#brass)" stroke-width="4.9" fill="#7fdfe9" fill-opacity=".18"/>
+      <path d="M208 96Q211 89 218 90M228 110L231 107" stroke="#fff8da" stroke-width="3.1"/>
+      <path fill="url(#felt)" d="M170 59L164 17Q162 6 212 6Q255 6 253 17L248 59Z"/>
+      <path fill="#911a40" stroke="#dd4651" stroke-width="2" d="M167 16Q172 9 212 9Q247 9 250 16Q237 23 212 23Q176 23 167 16Z"/>
+      <path fill="url(#brass)" stroke="#5d182c" stroke-width="2" d="M168 42Q207 34 250 42L248 56L171 58Z"/>
+      <path d="M172 43Q191 39 211 39" stroke="#fff6a4" stroke-width="1.9"/>
+      <path fill="url(#felt)" d="M148 61C148 49 269 43 270 57C270 65 238 66 208 66C184 66 148 71 148 61Z"/>
+      <path d="M155 59Q179 53 205 54" stroke="#ef6b64" stroke-width="2.5"/>
+    </g>
+    <!-- The sloped counter has a brass letter rack and room for a ball. -->
+    <path fill="#122249" d="M20 157Q193 132 383 157L344 186H51Z"/>
+    <path fill="url(#walnut)" d="M19 160Q197 138 382 160L375 182Q206 209 27 182Z"/>
+    <path d="M24 161Q197 140 377 161" stroke="url(#brass)" stroke-width="4"/>
+    <path d="M26 172Q182 195 378 172" stroke="#36112a" stroke-width="6"/>
+    <path d="M26 172Q182 195 378 172" stroke="url(#brass)" stroke-width="2.5"/>
+    <path d="M45 181Q188 201 356 182" stroke="#ffbb3e" stroke-width="2.9" stroke-dasharray=".2 10"/>
+    <path fill="#69213e" d="M91 148Q86 130 112 123L140 145L135 164Z"/>
+    <path fill="url(#glove)" d="M72 148Q77 136 94 140Q111 144 111 156Q110 165 102 165Q101 171 93 169Q88 174 82 168Q74 169 71 158Z"/>
+    <path d="M82 167Q77 162 80 156M94 168Q89 166 91 157" stroke="#bb6243" stroke-width="2"/>
+    <path fill="url(#felt)" d="M240 143Q260 110 286 125Q303 132 296 156L248 159Z"/>
+    <path d="M243 145Q255 118 282 132Q290 136 291 150" stroke="url(#brass)" stroke-width="4"/>
+    <path fill="url(#glove)" d="M228 157Q238 132 259 134Q283 136 283 155Q283 164 273 165Q268 174 261 170Q254 177 247 172Q237 173 235 167Q227 166 228 157Z"/>
+    <path d="M247 171Q241 164 248 154M261 170Q255 165 265 152M273 165Q270 160 275 153" stroke="#b76a48" stroke-width="2.2"/>
+    <path d="M238 151Q244 141 256 141" stroke="#fffce3" stroke-width="3.7"/>
+    <path fill="#692240" d="M99 165L176 162L181 177H94Z"/>
+    <path d="M102 174H171" stroke="#f7b243" stroke-width="3"/>
+  </g>
+  <use href="#peg" x="44" y="158"/><use href="#peg" x="202" y="166"/><use href="#peg" x="354" y="158"/>
+  <circle cx="319" cy="144" r="18.5" fill="url(#glass)" stroke="#ffda77" stroke-width="1.7"/>
+  <path d="M307 132L310 124L312 132L320 134L312 136L310 144L308 136L300 134Z" fill="#fffbd1"/>
+</svg>

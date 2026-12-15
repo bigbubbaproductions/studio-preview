@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240" width="360" height="240" stroke-linejoin="round" stroke-linecap="round">
+  <title>Evening light on Ringsby and Piglet, sharing popcorn on a log</title>
+  <defs>
+    <linearGradient id="oak" x1=".07" y1=".84" x2=".94" y2=".31">
+      <stop stop-color="#44234a"/><stop offset=".51" stop-color="#93384a"/><stop offset=".78" stop-color="#df5e37"/><stop offset=".97" stop-color="#ffb556"/><stop offset="1" stop-color="#ffeaae"/>
+    </linearGradient>
+    <linearGradient id="pig" x1=".16" y1=".93" x2=".78" y2="0">
+      <stop stop-color="#803661"/><stop offset=".49" stop-color="#da5880"/><stop offset=".82" stop-color="#ff999b"/><stop offset="1" stop-color="#fff5bc"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1=".35" y1=".86" x2=".72" y2=".15">
+      <stop stop-color="#2c756c"/><stop offset=".5" stop-color="#6eb533"/><stop offset="1" stop-color="#f5fb7b"/>
+    </linearGradient>
+    <g id="eye">
+      <ellipse rx="6.4" ry="10" fill="#260f29"/>
+      <circle cx="1" cy="-4" r="2.9" fill="#fff8e1"/>
+      <circle cx="-2" cy="4" r="1.7" fill="#be7a98"/>
+    </g>
+    <g id="corn">
+      <path fill="#ffe392" stroke="#a74b36" stroke-width="1.8" d="M-6 5q-12-3-3-11 1-10 12-6 10-3 10 10 2 5-6 7-10 7-13 0Z"/>
+      <path fill="#ffc352" d="M-1-2q7-8 11-3L6 3-3 6Z"/>
+      <path stroke="#ffffd7" stroke-width="4" d="M-7 0q1-8 6-7" fill="none"/>
+    </g>
+  </defs>
+  <!-- A split log, in shadow below the screen. -->
+  <path fill="#2b1837" stroke="#110d2b" stroke-width="6" d="M25 195q26-12 104-6l181-1q16 2 12 31l-4 6-272 6Z"/>
+  <path fill="#5e304b" d="m42 204 264-5 9-10 6 13-2 11-6-6-50 2 29-5-130 3 20 3-34 6 13-6-119 4ZM34 219l97-3-39 6-23-3-29 6Z"/>
+  <ellipse cx="30" cy="210" rx="19" ry="21" fill="#743849" stroke="#160f2d" stroke-width="5"/>
+  <path fill="none" d="M28 192q19 3 16 21-8 26-26 4-9-14 7-20 18-1 13 16-14 16-17-2 3-13 11-4l-5 6" stroke="#391b3d" stroke-width="3"/>
+  <!-- Ringsby leans in, looking up at the film. -->
+  <g transform="rotate(-9 99 148)">
+    <path fill="url(#oak)" stroke="#281331" stroke-width="6" d="M37 86Q39 63 137 74l24 14q-5 63 9 84l-6 12-23 3-17 10-58-5-43-11q20-33 14-95Z"/>
+    <path fill="#48203e" d="M42 100q31 7 88 2l-25 8-50 4-4 26 7-7-3 19 14 26 14 3-3-15 10 21 33 2-19-8 3-19 7 14 30 6-12 11-64-5-29-9 13-48Z" opacity=".72"/>
+    <path d="m46 122 3-16m12 6 4 11-1 17m18-33-2 14m-8 54-2-13 6-9m33 26-3-20m11-51 1 11" stroke="#5b2541" stroke-width="3.5" fill="none"/>
+    <ellipse cx="99" cy="87" rx="62" ry="17" fill="#ffbc65" stroke="#441b33" stroke-width="5"/>
+    <path d="M72 77Q131 69 153 85" fill="none" stroke="#fff2b6" stroke-width="6"/>
+    <path d="M62 81c-40 22 91 23 88 7-5-13-79-9-78 1 0 6 54 5 54-2l-19-1" fill="none" stroke="#bb5737" stroke-width="3"/>
+    <path d="M95 88 94 58Q52 60 26 13Q84 7 100 45Q128-1 178 26Q141 63 105 58l1 29q-6 6-11 1Z" fill="url(#leaf)" stroke="#241630" stroke-width="5"/>
+    <path d="M32 17q19 8 63 38-39 1-63-38Zm73 37q40-17 65-27-21 26-65 27Z" fill="#167269"/>
+    <path d="M58 19q20 3 31 18m26 0q13-13 36-12" stroke="#ffffab" stroke-width="5" fill="none"/>
+    <use href="#eye" transform="translate(146 121) rotate(-5)"/>
+    <ellipse fill="#ff607d" cx="129" cy="136" rx="10" ry="6"/>
+    <path d="m127 134-1 2m7-2-1 2" stroke="#ffd691" stroke-width="2.4"/>
+    <path d="M149 132q3 6 7 1" fill="none" stroke="#381328" stroke-width="4"/>
+    <path d="M112 153q-8 18 14 23" stroke="#401630" stroke-width="11" fill="none"/>
+    <path d="M117 154q-11 15 8 20" stroke="#b74d36" stroke-width="9" fill="none"/>
+  </g>
+  <!-- Piglet, right ear turned towards the music. -->
+  <path d="M190 170q-30-3-25 16 7 12 21 4 11-9-1-12-18 3-15 11" fill="none" stroke="#321532" stroke-width="13"/>
+  <path d="M190 170q-30-3-25 16 7 12 21 4 11-9-1-12-18 3-15 11" fill="none" stroke="#e26d8a" stroke-width="7"/>
+  <g transform="rotate(-13 219 159)">
+    <path d="M179 163Q179 125 223 123l5-20q19-6 29 23 17 3 20 34-10 22-27 18 2 11-2 18l-16 1-4-7-21 1-5 5-16-2q-10-12-7-31Z" fill="url(#pig)" stroke="#2a1332" stroke-width="5.5"/>
+    <path d="M187 155q6 32 59 24l-4 11h-6l-6-7-26 1-5 7-10-1Z" fill="#8f3667"/>
+    <path d="M202 133q-2-12 3-24 8-2 20 7t4 26" stroke="#3e1a3d" fill="url(#pig)" stroke-width="4.5"/>
+    <path d="m207 115 15 17-12-2Z" fill="#be436c"/>
+    <path d="M229 125q15-6 28 4M221 116l-9-3" fill="none" stroke="#ffeeb0" stroke-width="5"/>
+    <use href="#eye" transform="translate(251 144) scale(.8)"/>
+    <ellipse cx="240" cy="156" rx="8" ry="5" fill="#ff5276"/>
+    <path d="M267 141q9-5 15 3l4 11q1 11-13 10-14-1-11-18Z" fill="#ff9294" stroke="#4e1c3b" stroke-width="4"/>
+    <path stroke="#902854" stroke-width="3" d="m276 149 2 5m-8-4 2 5"/>
+  </g>
+  <!-- Paper tub, kernels catch the projected light. -->
+  <g transform="translate(143 161) rotate(-9)">
+    <g fill="#da313d" stroke="#281531" stroke-width="4">
+      <path d="M-24-6h48l-5 46q-20 5-38 0Z"/>
+    </g>
+    <path fill="#ffcf8a" d="M-18 1h8l1 39-5-1ZM-5 2h8v38l-7 1ZM10 0h8l-3 39-7 1Z"/>
+    <use href="#corn" x="-15" y="-9"/><use href="#corn" x="2" y="-16"/>
+    <use href="#corn" x="13" y="-7"/><use href="#corn" x="-3" y="-2"/>
+    <path d="M-24 5q24 3 48 0" stroke="#652039" stroke-width="7" fill="none"/>
+    <path d="M-24 3q24 3 48 0" stroke="#fff6c5" stroke-width="4" fill="none"/>
+  </g>
+  <path fill="#151431" d="M0 236l2-16 7 9-3-28 12 19 3-8 7 15 33 4-6-10 13 6-1-6 10 7q85-7 143-3l-7-7 16 2 4-11 9 14 44 2 9-11-2 10 19-13-2 9 14-5 2-16 6 10 18-10-12 22 20-8-3 18-102 6Z"/>
+  <path fill="#427081" d="m10 216-5-19 10 19Zm319 4 17-18-9 19Zm-24-8 10-9-4 8ZM2 223l-2-11 6 13Z"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 396 184" width="396" height="184">
+  <title>Four porch lights strung on a cable</title>
+  <defs>
+    <linearGradient id="metal" x2="1" y2=".2">
+      <stop stop-color="#421735"/><stop offset=".36" stop-color="#ffb459"/><stop offset=".78" stop-color="#a54a3a"/><stop offset="1" stop-color="#180d2c"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fffa8f"/><stop offset=".24" stop-color="#ffb432" stop-opacity=".72"/><stop offset=".62" stop-color="#fa573b" stop-opacity=".24"/><stop offset="1" stop-color="#fe475b" stop-opacity="0"/>
+    </radialGradient>
+    <g id="light">
+      <circle cy="37" r="54" fill="url(#glow)"/>
+      <path d="M0 11C-2 31-16 27-15 44Q-13 57 0 58T15 44C17 32 3 26 2 11Z" fill="#fff7af" stroke="#ffb736" stroke-width="3"/>
+      <path d="M-6 26q-4 28 6 21 7-1 5-21" stroke="#ffb840" stroke-width="3" fill="none"/>
+      <path stroke="#220e2f" stroke-width="3" d="M-11 7Q-10-8 0-5 10-7 10 5L8 18l2 7H-10l2-8Z" fill="url(#metal)"/>
+      <path d="M-9 6 9 3M-9 14l18-4M-9 21l18-4" stroke="#391736" stroke-width="2"/>
+      <path d="M-9 44q0-7 4-8" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="4"/>
+    </g>
+    <path id="cable" d="M0 10Q198 182 396 10"/>
+  </defs>
+  <use href="#cable" stroke="#170c30" stroke-width="11" fill="none"/>
+  <use href="#cable" stroke="#b15d44" stroke-dasharray="9 4" stroke-width="3" y="-2" fill="none"/>
+  <use href="#light" transform="translate(43 43) rotate(-6)"/>
+  <use href="#light" transform="translate(133 87) rotate(6)"/>
+  <use href="#light" transform="translate(228 94) rotate(-3)"/>
+  <use href="#light" transform="translate(324 61) rotate(7)"/>
+</svg>

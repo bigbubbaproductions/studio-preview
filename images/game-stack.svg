@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 11" shape-rendering="crispEdges">
+  <title>One layer of the Poo-tem</title>
+  <path d="M5 0h30v2h3v2h2v5h-4v2H4V9H1V3h4z" fill="#2d182a"/>
+  <path d="M5 1h29v2h3v2h1v3h-4v2H6V8H3V4h2z" fill="#804031"/>
+  <path d="M5 1h21v2h6v2H20v3H7V6H3V4h2z" fill="#d17c46"/>
+  <path d="M5 2h9v1h5v1h-9v2H4V4h1zM29 6h2v1h-2z" fill="#ffbd64"/>
+  <path d="M8 2h5v1H8zM5 4h3v1H5z" fill="#fff28d"/>
+  <path d="M34 4h3v4h-4v1h-8V7h8z" fill="#53263b"/>
+</svg>

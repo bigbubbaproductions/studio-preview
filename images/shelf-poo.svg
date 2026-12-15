@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="120" viewBox="0 0 96 40" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <title>A gem in a dungeon doorway beneath two glowing torches</title>
+  <defs>
+    <g id="wall">
+      <path fill="#402151" d="M0 4h6V2h7v2h6v2h4v4h2v5h3v6h3v14H0z"/>
+      <path fill="#744991" d="M0 5h8v4H0zm9 0h10v4H9zm11 3h3v1h-3zM0 10h5v4H0zm6 0h8v4H6zm9 0h9v4h-9zM0 15h10v4H0zm11 0h7v4h-7zm8 0h8v4h-8zM0 20h5v4H0zm6 0h8v4H6zm9 0h9v4h-9zm10 0h3v4h-3zM0 25h9v4H0zm10 0h10v4H10zm11 0h8v4h-8z"/>
+      <path fill="#ab81b7" d="M0 4h8v1H0zM9 4h10v1H9zm11 3h3v1h-3zM2 11h2v1H2zm17 4h8v1h-8zM0 15h7v1H0zm15 5h4v1h-4z"/>
+      <path fill="#43315e" d="M6 2h6v2H6zM0 12h1v1H0zm21 6h3v1h-3zm5 4h1v1h-1zM3 26h2v1H3z"/>
+      <path fill="#402151" d="M3 27h5v-4h5v4h3v5H3z"/>
+      <path fill="#6c40bd" d="M2 29v-7h3v-2h2v4h1v4h2v3H4z"/>
+      <path fill="#a093ff" d="M3 23h3v4h1v3H5v-3H3z"/>
+      <path fill="#64f9f7" d="M3 22h2v2H3z"/>
+      <path fill="#291838" d="M13 13h8v3h-1v2h-2v5h-3v-5h-1v-2h-1z"/>
+      <path fill="#f39833" d="M14 14h6v2h-6zm2 4h1v4h-1z"/>
+      <path fill="#f9692b" d="M13 9h1V6h2V2h2v4h2v2h1v5h-8z"/>
+      <path fill="#ffce3c" d="M14 10h1V8h2V5h1v4h2v4h-6z"/>
+      <path fill="#ffffa9" d="M15 11h1V9h2v2h1v2h-4z"/>
+    </g>
+  </defs>
+  <path fill="#cfb7e0" d="M0 9h32v4h4v7h4v3h16v-7h4v-4h5V7h22v28H0z"/>
+  <path fill="#ac84ce" d="M0 19h26v-4h6v4h2v9h17v-4h7v-4h6v-7h22v21H0z"/>
+  <use href="#wall"/><use href="#wall" transform="translate(96) scale(-1 1)"/>
+  <path fill="#382149" d="M0 30h32v1h33v-1h31v10H0z"/>
+  <path fill="#915e9d" d="M0 31h9v2H0zm10 0h11v2H10zm12 0h9v2h-9zm10 1h32v2H32zm33-1h13v2H65zm14 0h10v2H79zm11 0h6v2h-6z"/>
+  <path fill="#5f3b71" d="M0 34h8v4H0zm9 0h15v4H9zm16 0h12v4H25zm13 1h21v3H38zm22-1h13v4H60zm14 0h12v4H74zm13 0h9v4h-9z"/>
+  <path fill="#e3908e" d="M6 31h3v1H6zm5 0h8v1h-8zm57 0h7v1h-7zm11 0h6v1h-6z"/>
+  <path fill="#5f237a" d="M59 6h5v1h2v4h-2v2h-1v1h-3v-1h-1v-2h-2V7h2z"/>
+  <path fill="#2deac7" d="M59 7h5v1h1v2h-2v2h-1v1h-1v-1h-1v-2h-2V8h1z"/>
+  <path fill="#f1ffb4" d="M59 8h2v2h-2zm8-6h1v1h1v1h-1v1h-1V4h-1V3h1z"/>
+</svg>

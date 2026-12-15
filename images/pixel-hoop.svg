@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="32" viewBox="0 0 36 32" shape-rendering="crispEdges">
+  <title>The treehouse hoop</title>
+  <!-- Backplate and back edge of the rim. -->
+  <path fill="#221129" d="M3 0h30v1h2v2h1v11h-1v1h-2v1H3v-1H1v-1H0V3h1V1h2Z"/>
+  <path fill="#175267" d="M2 2h32v12H2Z"/>
+  <path fill="#47c9b2" d="M2 1h32v1H2zM1 2h1v11H1zM34 2h1v11h-1z"/>
+  <path fill="#ecab66" d="M3 3h30v10H3Z"/>
+  <path fill="#fff2b3" d="M3 3h30v8H3z"/>
+  <path fill="#cb4a33" d="M11 13V5h14v8h-2V7H13v6Z"/>
+  <path fill="#59152c" d="M8 15v-2h2v-1h16v1h2v2h-3v-1H11v1Z"/>
+  <path fill="#ef8835" d="M10 13h16v1H10z"/>
+  <path fill="#bb562d" d="M4 4h2v2H4zM30 4h2v2h-2z"/>
+  <!-- On the front plane the ball passes through the net. -->
+  <path fill="#35112c" d="M7 16h22v4h-1v1H8v-1H7Z"/>
+  <path fill="#d73935" d="M8 16h20v3H8Z"/>
+  <path fill="#ffb739" d="M8 16h20v1H8Z"/>
+  <path fill="#fff6cf" d="M8 16h5v1H8zM14 16h2v1h-2z"/>
+  <path fill="#ac9690" d="M10 21h2v3h1v5h2v3h-2v-2h-1v-5h-1v-1h-1ZM24 21h2v3h-1v1h-1v5h-1v2h-2v-3h2v-5h1ZM14 29h8v1h-8z"/>
+  <path fill="#ffedc9" d="M11 21h1v1h1v1h1v1h1v1h-1v2h-1v-3h-1v-1h-1ZM15 21h1v2h-1v1h-1v-1h1ZM20 21h1v2h1v1h-1v-1h-1ZM23 23h1v-1h1v1h-1v1h-1v3h-1v-2h-1v-1h2ZM16 23h1v1h2v-1h1v2h-1v1h-2v-1h-1ZM15 26h2v1h-1v2h-1zM19 26h2v3h-1v-2h-1ZM17 28h2v2h-2z"/>
+</svg>

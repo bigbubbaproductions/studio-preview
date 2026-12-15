@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="105" height="140" viewBox="0 0 105 140">
+  <title>A sunset balloon carrying a tiny star over the trees</title>
+  <defs>
+    <linearGradient id="red" x1=".1" y1=".2" x2=".75" y2=".92">
+      <stop stop-color="#ffbd55"/><stop offset=".4" stop-color="#ff7550"/><stop offset=".74" stop-color="#d33f51"/><stop offset="1" stop-color="#69234f"/>
+    </linearGradient>
+    <linearGradient id="cream" x1=".3" y1=".12" x2=".68" y2="1">
+      <stop stop-color="#fff8d0"/><stop offset=".32" stop-color="#ffde85"/><stop offset=".79" stop-color="#ed8846"/><stop offset="1" stop-color="#a74543"/>
+    </linearGradient>
+  </defs>
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path fill="none" stroke="#4b2140" stroke-width="3.5" d="m34 90 9 28m28-28-9 28M52 99v15"/>
+    <path fill="url(#red)" stroke="#572040" stroke-width="4" d="M52 6C12 6-3 40 12 66c9 14 19 20 26 33h29c7-13 17-19 26-33C108 40 93 6 52 6Z"/>
+    <path fill="url(#cream)" d="M47 8C15 13 11 52 35 82l10 16h6l-8-22C33 41 38 14 47 8m11 0c32 5 36 44 12 74L60 98h-6l8-22C72 41 67 14 58 8Z"/>
+    <path fill="none" stroke="#fff9c5" stroke-width="3" d="M18 32q7-13 19-17"/>
+    <path fill="none" stroke="#ffcb6a" stroke-width="2.5" d="M9 55Q20 70 28 52q25 22 48 0 12 18 20 3"/>
+    <path fill="#ffd759" stroke="#8b293e" stroke-width="3" d="m52 36 5 10 11 2-8 8 2 11-10-5-10 5 2-11-8-8 11-2z"/>
+    <path fill="#fff4a5" d="m52 39 1 12 12-2-9 7 4 8-8-5V47Z"/>
+    <path fill="#823443" stroke="#4b2340" stroke-width="3" d="M37 95h31l-3 8H40zm1 19h29l-4 19H42z"/>
+    <path fill="#fdb957" d="M40 115h25v5H40zm2-18h21v3H42z"/>
+    <path fill="none" stroke="#dd7741" stroke-width="3" d="M45 124h9m-7 5h8"/>
+  </g>
+</svg>

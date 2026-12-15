@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="70" height="24" viewBox="0 0 70 24" shape-rendering="crispEdges">
+  <title>Cherrywood trail sign</title>
+  <path fill="#1b0d26" d="M3 0h64v1h2v2h1v17h-1v2h-2v2H3v-2H1v-2H0V3h1V1h2Z"/>
+  <path fill="#923a2e" d="M3 2h64v1h1v17h-1v2H3v-2H2V3h1Z"/>
+  <path fill="#e27336" d="M3 2h64v1h1v15h-1v2H3v-1H2V3h1Z"/>
+  <path fill="#ffbf52" d="M3 2h64v2H3zM2 4h2v13H2zM66 4h2v6h-2zM6 19h30v1H6zM50 19h8v1h-8z"/>
+  <path fill="#fff1a7" d="M3 2h16v1H3zM2 4h1v7H2zM23 2h8v1h-8zM59 2h8v1h-8z"/>
+  <path fill="#672939" d="M4 4h62v15H4zM4 21h11v1H4zM24 21h31v1H24zM62 21h4v1h-4z"/>
+  <path fill="#451932" d="M4 4h62v2H4zM6 6h58v12H6zM6 18h10v1H6zM56 18h6v1h-6z"/>
+  <path fill="#4e2033" d="M9 7h16v1H9zM12 15h9v1h-9zM18 13h22v1H18zM45 16h12v1H45zM40 7h19v1H40z"/>
+  <path fill="#b75d3c" d="M2 13h1v3H2zM35 3h13v1H35zM65 16h1v2h-1zM15 19h8v1h-8zM54 19h1v1h-1zM58 19h6v1h-6z"/>
+  <path fill="#ffd688" d="M4 10h2v2H4zM64 10h2v2h-2z"/>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 402" width="580" height="402">
+  <title>Starlight above the trees</title>
+  <defs>
+    <path id="spark" d="M0-13Q2-2 10 0 2 2 0 13-2 2-10 0-2-2 0-13Z"/>
+    <path id="distant" d="M32 27h.1M48 64h.1M74 37h.1M120 20h.1M129 58h.1M200 96h.1M212 35h.1M275 18h.1M281 42h.1M308 112h.1M318 122h.1M389 78h.1M402 48h.1M427 89h.1M502 144h.1M551 13h.1M564 79h.1M11 171h.1M58 150h.1M101 113h.1M108 129h.1M133 181h.1M155 170h.1M263 198h.1M338 170h.1M376 193h.1M445 184h.1M561 187h.1"/>
+  </defs>
+  <g fill="#fff5ad" opacity=".8">
+    <use href="#spark" transform="translate(75 82) rotate(11) scale(.78)"/>
+    <use href="#spark" transform="translate(247 67) rotate(-12) scale(.55)"/>
+    <use href="#spark" transform="translate(356 270) rotate(4) scale(.84)"/>
+    <use href="#spark" transform="translate(511 223) rotate(7) scale(.56)"/>
+    <use href="#spark" transform="translate(168 298) rotate(-15) scale(.44)"/>
+    <use href="#spark" transform="translate(451 34) rotate(7) scale(.4)"/>
+  </g>
+  <g stroke="#ffe3d1" stroke-width="3" stroke-linecap="round" opacity=".69">
+    <use href="#distant"/>
+    <use href="#distant" transform="translate(566 406) rotate(180)"/>
+    <use href="#distant" transform="translate(56 130) scale(.91 1.11)" opacity=".68" stroke-width="1.5"/>
+    <use href="#distant" transform="translate(137 40) scale(.7 .74)" opacity=".72" stroke-width="2"/>
+  </g>
+</svg>

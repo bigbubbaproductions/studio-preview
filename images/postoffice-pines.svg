@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1360" height="118" viewBox="0 0 1360 118">
+  <defs>
+    <path id="pine" d="m-3 0v-10l-20 4 8-17-8 4 11-24-7 3 13-20-8 2L0-94l11 37-8-6 13 21-7-1 13 22-7-3 7 14-19-2L4 0Z"/>
+    <path id="fir" d="m-3 0 1-9-18 5 9-14-7 3 10-17-6 5 7-17-7 3L0-75l8 23-4-1 11 20-10-3 10 18-5-3 12 15L2-9 3 0Z"/>
+    <g id="cluster">
+      <use xlink:href="#pine" transform="translate(4) scale(.44 .62)"/>
+      <use xlink:href="#pine" transform="translate(23) scale(.71 .97)"/>
+      <use xlink:href="#fir" transform="translate(37) scale(.63)"/>
+      <use xlink:href="#pine" transform="translate(55) scale(.53 .78)"/>
+      <use xlink:href="#fir" transform="translate(67) scale(.47)"/>
+      <use xlink:href="#fir" transform="translate(79) scale(.72)"/>
+      <use xlink:href="#pine" transform="translate(98) scale(.59 .74)"/>
+      <use xlink:href="#pine" transform="translate(111) scale(.48 .36)"/>
+      <use xlink:href="#fir" transform="translate(126) scale(.54 .6)"/>
+      <use xlink:href="#fir" transform="translate(139) scale(.42)"/>
+    </g>
+    <g id="flat">
+      <use xlink:href="#cluster"/>
+      <use xlink:href="#cluster" transform="translate(148) scale(.7 .94)"/>
+      <use xlink:href="#cluster" transform="translate(373) scale(-.86 .79)"/>
+      <use xlink:href="#cluster" transform="translate(380) scale(.72 .88)"/>
+      <use xlink:href="#cluster" transform="translate(670) scale(-1.3 .9)"/>
+    </g>
+    <g id="mountains">
+      <path d="M0 11q97 15 236 45l81-19 27 6 111-15 81 25 40-8 32 19 115 3 103-34 98 13 85-19 19 7 53-14 66 5 63-11 83 18 87-21v110H0Z"/>
+      <use xlink:href="#flat" transform="translate(14 75) scale(1.05 .47)"/>
+      <use xlink:href="#flat" transform="translate(715 73) scale(.96 .44)"/>
+    </g>
+  </defs>
+  <use xlink:href="#mountains" opacity=".5" fill="#7d4573"/>
+  <use xlink:href="#mountains" transform="translate(1360 21) scale(-1 .92)" opacity=".82" fill="#472c5b"/>
+  <g fill="#190f2b">
+    <path d="M0 65q80-8 182-3 169 24 221 20 119 11 215 7t207-18q124-10 219 4 139 14 228-6l88-4v57H0Z"/>
+    <use xlink:href="#flat" transform="translate(0 92) scale(.57 .51)"/>
+    <use xlink:href="#flat" transform="translate(381 96) scale(.81 .28)"/>
+    <use xlink:href="#flat" transform="translate(932 91) scale(.64 .38)"/>
+    <use xlink:href="#cluster" transform="translate(29 78) scale(.72 .76)"/>
+    <use xlink:href="#cluster" transform="translate(355 94) scale(-.74 .63)"/>
+    <use xlink:href="#cluster" transform="translate(935 88) scale(1.17 .92)"/>
+    <use xlink:href="#cluster" transform="translate(1358 85) scale(-.88 .75)"/>
+  </g>
+</svg>

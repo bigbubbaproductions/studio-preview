@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 164 134" width="164" height="134" fill="none">
+  <title>Big Bubba’s trail hat</title>
+  <defs>
+    <linearGradient id="felt" x1=".32" y1="0" x2=".64" y2=".94">
+      <stop stop-color="#ffbd50"/><stop offset=".39" stop-color="#ed761a"/><stop offset="1" stop-color="#9e2b0d"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1=".46" y1="0" x2=".61" y2="1">
+      <stop stop-color="#ff4938"/><stop offset=".63" stop-color="#e00022"/><stop offset="1" stop-color="#980a27"/>
+    </linearGradient>
+    <linearGradient id="rim" x1=".24" y1=".12" x2=".58" y2=".92">
+      <stop stop-color="#ff9421"/><stop offset=".47" stop-color="#9a280c"/><stop offset="1" stop-color="#5c1020"/>
+    </linearGradient>
+    <linearGradient id="star" x1=".36" y1="0" x2=".54" y2=".92">
+      <stop stop-color="#fff68c"/><stop offset=".49" stop-color="#ffda1b"/><stop offset="1" stop-color="#ff9405"/>
+    </linearGradient>
+    <path id="badge" d="M90 28Q91 25 93 28L103 40L119 37Q123 36 121 40L112 54L119 69Q121 73 117 72L101 68L89 80Q86 82 86 78L85 61L70 53Q67 51 71 49L86 44Z"/>
+  </defs>
+  <g transform="translate(0 12)" stroke="#350f21" stroke-linecap="round" stroke-linejoin="round">
+    <!-- One swept brim carries the ribbon and star from the pixel wordmark. -->
+    <path d="M88 54C115 30 134 15 147 30C157 40 155 54 145 62L101 86Z" fill="url(#rim)" stroke-width="7"/>
+    <path d="M115 41Q134 25 142 31Q153 38 146 55Q150 29 115 41" stroke="none" fill="#ffb748"/>
+    <path d="M34 94C32 77 22 38 31 23C35 16 41 12 55 10L81-5C94-11 102-2 107 11L132 61C116 83 70 104 34 94Z" fill="url(#felt)" stroke-width="7"/>
+    <g stroke="none">
+      <path d="M30 49Q27 19 48 16L61 13L81 0Q94-8 99 6C93-1 84 9 77 13L67 19Q38 23 30 49" fill="#ffc34d"/>
+      <path d="M30 41C31 68 52 64 84 45Q52 66 33 64Z" fill="#a83511"/>
+      <path d="M39 43Q39 23 66 19C57 26 57 35 39 43" fill="#8e2116"/>
+      <path d="M40 43Q45 28 61 21Q52 30 51 35Z" fill="#c83d0d"/>
+      <path d="M36 31Q42 16 62 15Q40 22 36 31" fill="#fff896"/>
+      <path d="M90 1C103 10 104 26 110 34L97 41C105 24 91 14 90 1Z" fill="#b63613"/>
+      <path d="M62 12 84-2Q92-4 94 1L84 3Z" fill="#ffdf71"/>
+    </g>
+    <path d="M32 60C57 60 95 45 116 31L129 56C105 75 64 88 37 87Z" fill="url(#ribbon)" stroke-width="5.5"/>
+    <path d="M39 64Q62 61 82 53L69 61Q62 65 42 69Z" fill="#ff8461" stroke="none"/>
+    <path d="M39 74Q59 79 90 63L91 71L42 86Z" stroke="none" fill="#aa0b29"/>
+    <g transform="translate(-2 -7)">
+    <use href="#badge" transform="translate(1 2)" fill="#9b3608" stroke-width="7"/>
+    <use href="#badge" fill="url(#star)" stroke-width="5"/>
+    <path d="M92 31 96 54 88 45ZM96 54 103 43 117 40ZM96 54 114 68 101 65ZM96 54 88 60 89 75Z" fill="#fff8c5" stroke="none"/>
+    <path d="M74 51 96 54 88 60ZM96 54 108 54 115 69ZM89 75 96 54 101 65Z" fill="#ffac09" stroke="none"/>
+    </g>
+    <path d="M13 112C-4 95 6 65 23 65C41 65 52 87 77 81C109 75 130 59 137 35Q139 28 146 31C161 36 165 57 141 75C116 94 87 105 56 107C33 109 26 125 13 112Z" fill="url(#rim)" stroke-width="7.5"/>
+    <path d="M10 95Q6 63 28 70C40 72 50 89 77 85C109 80 137 58 140 34Q144 32 147 37C151 62 115 86 78 93C47 99 40 83 28 81Q15 77 10 95Z" fill="#ffa92d" stroke="none"/>
+    <path d="M14 81Q22 60 45 82Q22 68 14 81M63 88C98 89 131 64 140 45C135 66 105 92 63 88Z" fill="#fff298" stroke="none"/>
+    <path d="M19 113Q29 96 66 100C109 97 143 72 151 50Q142 80 98 96C65 108 46 98 19 113Z" fill="#511127" stroke="none"/>
+  </g>
+</svg>

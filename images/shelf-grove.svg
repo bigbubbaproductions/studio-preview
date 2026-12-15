@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="120" viewBox="0 0 96 40" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <title>Birches and an autumn maple at the edge of a tiny grove</title>
+  <defs>
+    <g id="pine">
+      <path fill="#145451" d="M4 0h2v3h1v2h1v2h1v2H7v1h1v2h1v2h1v2H6v3H4v-3H0v-2h1v-2h1v-2h1V9H1V7h1V5h1V3h1z"/>
+      <path fill="#51a760" d="M4 1h1v4H4v2h1v2H2V7h1V5h1zm0 9h2v2H5v1H4v2H1v-1h1v-2h2z"/>
+      <path fill="#a5d351" d="M4 2h1v2H4zm-1 4h1v1H3zm0 5h2v1H3z"/>
+    </g>
+    <g id="birch">
+      <path fill="#654035" d="M5 0h4v14h2v-3h2V8h1v5h-1v2h-2v2H9v11H5V13H3v-2H1V6h2v4h2z"/>
+      <path fill="#f8f1aa" d="M6 0h2v4H6zm0 5h1v7H6zm0 8h2v4H6zm0 5h1v5H6zm0 6h2v3H6z"/>
+      <path fill="#44994c" d="M4 0h6v2h2v2h2v5h-2v1H7V9H4v2H1V9H0V5h2V2h2z"/>
+      <path fill="#b1dc47" d="M4 0h5v2h3v2H9v2H7v1H4V6H2V3h2z"/>
+      <path fill="#fff18e" d="M4 1h4v1H4zm-2 3h2v1H2z"/>
+    </g>
+    <g id="flower"><path fill="#fffb9f" d="M1 0h2v1h1v2H0V1h1z"/><path fill="#eb822f" d="M1 1h2v2H1z"/></g>
+  </defs>
+  <path fill="#ffffe2" d="M17 8h5V6h5V4h8v2h4v2h4v2H17zm40-4h4V2h6v1h3v2h4v1H57z"/>
+  <path fill="#b9de8c" d="M0 16h14v-3h8v2h6v2h4v1h6v-2h4v-3h6v-2h14v2h5v3h5v2h9v-4h15v20H0z"/>
+  <path fill="#7ec590" d="M0 23h19v-2h17v1h6v2h8v-2h7v-2h5v-3h7v-2h27v18H0z"/>
+  <use href="#pine" x="51" y="9"/><use href="#pine" x="63" y="13"/><use href="#pine" x="27" y="11"/>
+  <use href="#birch" x="12" y="3"/><use href="#pine" x="4" y="14"/>
+  <use href="#pine" x="88" y="8"/>
+  <path fill="#753632" d="M78 11h5v9h3v-4h2v6h-3v2h-2v6h2v3h-9v-3h2V20h-4v-3h-2v-6h2v5h4z"/>
+  <path fill="#993d2d" d="M73 4h14v2h3v3h2v6h-2v2H79v-2h-4v3h-6v-3h-2V9h3V6h3z"/>
+  <path fill="#e86131" d="M74 2h10v1h3v3h3v3h1v4h-5v2h-5v-2h-8v3h-4v-3h-1V9h2V6h4z"/>
+  <path fill="#ffa632" d="M74 2h10v1h3v2h-4v2h-4v2h-8V6h3zM70 11h3v2h-3zm17-2h2v2h-2z"/>
+  <path fill="#fff18e" d="M75 2h6v1h-6zm-4 4h3v1h-3z"/>
+  <path fill="#2b703f" d="M0 22h9v1h4v2h10v2h7v2h29v-2h9v-2h7v3h9v-2h4v-3h8v17H0z"/>
+  <path fill="#639d36" d="M0 26h11v3h8v1h8v2h34v-2h8v-2h9v2h8v-2h6v-2h4v11H0z"/>
+  <path fill="#b0ce3b" d="M0 29h7v1h5v2h16v1h38v-2h6v-2h3v2h8v-2h5v-1h8v5H85v1h-9v1H56v1H23v-1H9v-2H0z"/>
+  <path fill="#295739" d="M0 36h7v1h5v-1h4v3h9v-1h6v1h19v-2h7v1h6v-1h5v1h15v-2h7v-2h6v6H0z"/>
+  <use href="#flower" x="4" y="31"/><use href="#flower" x="16" y="34"/><use href="#flower" x="72" y="32"/>
+  <use href="#flower" x="87" y="29"/><use href="#flower" x="91" y="31"/>
+</svg>

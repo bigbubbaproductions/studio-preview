@@ -1,0 +1,16 @@
+<svg width="80" height="73" viewBox="0 0 80 73" fill="none" xmlns="http://www.w3.org/2000/svg">
+ <defs>
+  <linearGradient id="gold" x2="1" y2=".24"><stop stop-color="#bb5621"/><stop offset=".18" stop-color="#fff381"/><stop offset=".4" stop-color="#ffb231"/><stop offset=".76" stop-color="#df7320"/><stop offset="1" stop-color="#fff48a"/></linearGradient>
+ </defs>
+ <g stroke-linecap="round">
+   <rect x="24" y="4" width="32" height="16" rx="8" stroke="#2b1035" stroke-width="3" fill="#ac783f"/>
+   <rect x="24" y="4" width="32" height="16" rx="8" stroke="url(#gold)" stroke-width="4"/>
+   <path d="M35 14h10" stroke="#421222" stroke-width="5"/>
+   <path d="M39 15Q38 25 40 38" stroke="#2b1026" stroke-width="14"/>
+   <path d="M39 14Q38 25 40 38" stroke="#b54a1c" stroke-width="8"/>
+   <path d="M39 14Q38 25 40 38" stroke="#ffc147" stroke-width="8" stroke-dasharray="4 5"/>
+   <path d="M37 13Q36 25 38 38" stroke="#fffbb7" stroke-width="3" stroke-dasharray="3 6"/>
+   <ellipse cx="40" cy="47" rx="12" ry="11" fill="#34182b" stroke="#240b25" stroke-width="8"/>
+   <ellipse cx="40" cy="47" rx="12" ry="11" stroke="url(#gold)" stroke-width="4"/>
+ </g>
+</svg>

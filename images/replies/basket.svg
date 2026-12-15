@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 208" stroke-linejoin="round" stroke-linecap="round" fill="none">
+  <title>Number seven on the locker room bench</title>
+  <defs>
+    <radialGradient id="gym"><stop stop-color="#5ac9be" stop-opacity=".52"/><stop offset="1" stop-color="#3984ad" stop-opacity="0"/></radialGradient>
+    <g id="door">
+      <rect x="1" y="2" width="60" height="129" rx="3" fill="#17556a" stroke="#171930" stroke-width="2"/>
+      <path fill="#236b7a" d="M3 4H59V55L3 110Z"/>
+      <path d="M1 125V3H59" stroke="#56b8b3" stroke-width="2"/>
+      <path d="M18 13H43M18 18H43M18 23H43" stroke="#123a56" stroke-width="3"/>
+      <path d="M18 15H43M18 20H43M18 25H43" stroke="#4eaba6" stroke-width="1"/>
+      <rect x="49" y="51" width="6" height="18" rx="2" fill="#122b48"/>
+      <rect x="49" y="52" width="3" height="13" rx="1" fill="#7abdbf"/>
+    </g>
+    <g id="shoe" stroke="#2a2238" stroke-width="2.8">
+      <path fill="#fefcef" d="M-12-23H14V-10Q31-9 32 3Q17 8-11 5Q-15 0-12-23Z"/>
+      <path d="M-12-24H14V-10L1-9L-4-2L-13-3Z" fill="#2c54d3"/>
+      <path d="M-11 3Q8 5 31 2" stroke="#c9bbdb" stroke-width="3.2"/>
+      <path d="M5-10L3-5M11-10L9-5M17-9L15-5" stroke="#645482" stroke-width="2.1"/>
+      <path d="M-12-17H13" stroke="#faf1d4" stroke-width="2.2"/>
+    </g>
+    <g id="eye">
+      <ellipse rx="10.8" ry="12.6" fill="#fffef9" stroke="#241e37" stroke-width="2.4"/>
+      <ellipse cx="3.5" cy="1.8" rx="6.4" ry="8.2" fill="#281f37"/>
+      <circle cx="1.9" cy="-1" r="3.15" fill="#fffdf8"/>
+      <circle cx="6.7" cy="5" r="1.4" fill="#b5b9fb"/>
+    </g>
+    <g id="spark" fill="#ffdf88"><path d="M0-11L3-3L10 0L3 3L0 11L-3 3L-10 0L-3-3Z"/></g>
+  </defs>
+  <ellipse fill="url(#gym)" cx="200" cy="100" rx="197" ry="86"/>
+  <ellipse cx="199" cy="185" rx="176" ry="12" fill="#0b1027"/>
+  <!-- The open locker, team pennants and a pair of warmup stripes. -->
+  <path d="M54 158V21H350V151H329V158Z" stroke="#10152f" stroke-width="5" fill="#123249"/>
+  <path fill="#0c233a" d="M61 146V23H348V42L309 41L308 146Z"/>
+  <path d="M52 20H352V25H52Z" stroke="#14213a" stroke-width="2.5" fill="#7bd2be"/>
+  <use href="#door" x="55" y="24"/><use href="#door" x="116" y="24"/>
+  <use href="#door" x="177" y="24"/>
+  <path d="M239 27H313V135H239ZM239 47H312" stroke="#276a7d" stroke-width="3"/>
+  <path d="M256 37H294" stroke="#638493" stroke-width="3"/>
+  <path d="M274 42Q280 38 280 42C280 46 275 45 275 53L253 65H298L275 53" stroke="#ede0b6" stroke-width="2.5"/>
+  <path d="M263 58L269 56Q275 69 282 56L290 58L292 74L298 84L294 113H257L253 84L261 74Z" fill="#277b6b" stroke="#131836" stroke-width="3"/>
+  <path d="M263 58Q263 76 254 80M289 58Q289 78 298 80M258 107H294M266 58Q275 75 285 58" stroke="#b9e5bf" stroke-width="2.9"/>
+  <path d="M313 27L354 38V157L313 150Z" fill="#398e94" stroke="#1a233c" stroke-width="3"/>
+  <path d="M313 28L354 39M314 30V114M322 53L346 59M322 58L346 64M322 63L346 69" stroke="#72cabf" stroke-width="2"/>
+  <path d="M61 97L109 48M61 101L109 52" stroke="#a2cecf" stroke-width="1" opacity=".23"/>
+  <path d="M66 62L104 73L69 78Z" fill="#fa7844" stroke="#ffba60" stroke-width="1.5"/>
+  <path d="M68 59V82" stroke="#fff0c5" stroke-width="2.8"/>
+  <path d="M41 148V183H54V147M327 148V183H340V147" fill="#417698" stroke="#1e1b34" stroke-width="4"/>
+  <path fill="#f2b678" stroke="#291c31" stroke-width="4" d="M42 129H342L368 142V154H17V142Z"/>
+  <path d="M18 142H366V153H18Z" fill="#ba684d" stroke="#2a2238" stroke-width="2.4"/>
+  <path d="M46 133H340M19 143H365" stroke="#ffe2a8" stroke-width="2.6"/>
+  <!-- A bottle at the far end of the bench. -->
+  <g stroke="#231e35" stroke-width="2.6">
+    <path d="M316 97L323 89H339L345 97V134Q330 138 316 134Z" fill="#f26a28"/>
+    <path d="M328 91V83H334V91M322 90H340V97H322Z" fill="#ffefc9"/>
+    <path d="M317 108H344V125H317Z" fill="#ffefca" stroke="none"/>
+    <path d="M321 102V131" stroke="#fff4ba" opacity=".65"/>
+    <path d="M333 108L325 118H331L328 125L338 115H332Z" stroke="none" fill="#f86325"/>
+  </g>
+  <!-- Wide yellow headband and royal blue number seven. -->
+  <g stroke="#2a2238" stroke-width="3.2">
+    <ellipse cx="177" cy="137" rx="53" ry="6" fill="#8c503c" stroke="none"/>
+    <path fill="#d48f62" d="M195 100Q214 92 220 108L235 117L262 108L271 127Q230 148 212 130L201 124Z"/>
+    <path fill="#e3a674" d="M148 98Q137 93 126 101L113 122Q109 136 133 143L140 130L133 124L152 114Z"/>
+    <path fill="#254db7" d="M226 111L241 116L238 137L224 136Z"/>
+    <path d="M147 95L201 88Q216 102 213 129L228 145L199 155L174 138L163 151L135 143L142 122Q137 106 147 95Z" fill="#3863f0"/>
+    <path fill="#2946bc" stroke="none" d="M152 98L155 116L149 131L171 127L197 131L210 122L215 135L203 149L175 135L161 145L144 138L148 122L144 104Z"/>
+    <path d="M150 93Q175 111 198 94M156 95Q144 115 141 115M207 99L212 113" stroke="#fff9db" stroke-width="3"/>
+    <path d="M169 108H186L175 128" stroke-width="10"/><path d="M169 108H186L175 128" stroke="#fffcdf" stroke-width="5"/>
+    <path d="M134 130L167 136L160 165L136 164ZM190 138L221 130L218 166H195Z" fill="#e4a877"/>
+    <path d="M132 139Q148 149 165 145L158 161H138ZM191 146Q208 152 221 139L219 162H193Z" fill="#fff4d5"/>
+    <path fill="#e3a778" d="M125 121Q132 114 143 123L151 127Q154 140 143 143L130 141Q118 137 125 121Z"/>
+    <circle cx="286" cy="121" r="13" fill="#e3a778"/>
+    <g transform="rotate(5 174 63)">
+      <path fill="#e9ad78" d="M106 64Q105 25 170 22Q231 22 238 68Q242 102 175 102Q127 103 114 84Q98 83 106 64Z"/>
+      <path stroke="none" fill="#be7e60" d="M111 75Q126 89 164 90Q217 93 237 73Q233 102 175 100Q128 101 115 82Z"/>
+      <path d="M108 65Q99 38 118 21Q140 5 176 6Q229 8 238 48L237 59Q187 47 115 69L114 62Z" fill="#292436"/>
+      <path d="M118 30Q127 12 159 12" stroke="#6a5264" stroke-width="3.8"/>
+      <path d="M105 32Q149 48 234 31Q244 38 240 52Q157 72 103 54Q98 47 105 32Z" fill="#fbc62e"/>
+      <path d="M106 36Q160 52 233 35" stroke="#fff080" stroke-width="3.9"/>
+      <path d="M108 50Q157 66 236 49" stroke="#e59e20" stroke-width="3.8"/>
+      <path d="M111 69Q107 72 112 77" stroke="#954c4b" stroke-width="2.1"/>
+      <use href="#eye" x="170" y="74"/><use href="#eye" x="214" y="70"/>
+      <path d="M182 86Q192 87 205 84Q202 97 192 95Q186 94 182 86Z" fill="#84263e" stroke-width="2.2"/>
+      <path d="M189 92Q194 89 199 92Q194 96 189 92" stroke="none" fill="#ff9387"/>
+    </g>
+  </g>
+  <use href="#shoe" transform="translate(146 182) scale(-1 1) rotate(-4)"/>
+  <use href="#shoe" transform="translate(207 182) rotate(-3)"/>
+  <g transform="translate(79 156) rotate(-22)" stroke="#271e34" stroke-width="3.5">
+    <circle r="35" fill="#ff771a"/>
+    <path fill="#d4491d" stroke="none" d="M-33 2Q-17 26 6 21Q25 18 33 0A33 33 0 0 1-33 2Z"/>
+    <path d="M-34 0H34M0-34V34M-21-26Q-4-6-20 26M20-27Q5-3 21 26"/>
+    <path d="M-28-12Q-26-18-22-21M-12-27L-7-29" stroke="#ffc247"/>
+  </g>
+  <use href="#spark" transform="translate(35 96) scale(.68)"/>
+  <use href="#spark" transform="translate(359 90) scale(.77)"/>
+</svg>
