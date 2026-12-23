@@ -1,34 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="288" height="120" viewBox="0 0 240 100" preserveAspectRatio="none">
-  <title>A red felt pegboard with polished brass posts and little horseshoes</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="288" height="120" viewBox="0 0 240 100" preserveAspectRatio="none" shape-rendering="crispEdges">
+  <title>A meadow with wooden pegs</title>
   <defs>
-    <linearGradient id="table" x2="0" y2="1">
-      <stop stop-color="#d05137"/><stop offset=".46" stop-color="#91213a"/><stop offset="1" stop-color="#400e28"/>
-    </linearGradient>
-    <linearGradient id="gold" x2="1" y2=".18">
-      <stop stop-color="#8c361a"/><stop offset=".25" stop-color="#ffa935"/><stop offset=".42" stop-color="#fff28e"/><stop offset=".74" stop-color="#db731e"/><stop offset="1" stop-color="#762221"/>
-    </linearGradient>
-    <linearGradient id="top" x2=".2" y2="1">
-      <stop stop-color="#fff9b7"/><stop offset=".83" stop-color="#ffbf40"/><stop offset="1" stop-color="#f88c28"/>
-    </linearGradient>
+    <linearGradient id="wood" x2="1" y2="0"><stop stop-color="#8a5526"/><stop offset=".2" stop-color="#d9a35c"/><stop offset=".45" stop-color="#f3cd8c"/><stop offset="1" stop-color="#a5682f"/></linearGradient>
+    <linearGradient id="near" x2="0" y2="1"><stop stop-color="#7fd02f"/><stop offset="1" stop-color="#2f7d17"/></linearGradient>
     <g id="peg">
-      <ellipse fill="#350f26" opacity=".47" cy="8" rx="15" ry="6"/>
-      <path fill="url(#gold)" stroke="#4f1824" stroke-width="2" d="M-8-5H8V6c0 6-16 6-16 0Z"/>
-      <ellipse fill="url(#top)" stroke="#64201f" stroke-width="2" cy="-5" rx="10" ry="6"/>
-      <path d="M-7-6q4-4 10-2" fill="none" stroke="#fffbe5" stroke-width="2.6" stroke-linecap="round"/>
+      <path fill="#1f4d12" opacity=".45" d="M-13 0h31v4h-31z"/>
+      <path fill="#2b1508" d="M-9-34H9V2H-9zM-14-46h28v15h-28z"/>
+      <path fill="url(#wood)" d="M-7-32H7V0H-7zM-12-44h24v11h-24z"/>
+      <path fill="#fbe3b0" d="M-12-44h24v3h-24z"/><path fill="#7a4720" d="M-7-31H7v3H-7zM-1-20h2v13h-2zM3-26h2v9h-2z"/>
     </g>
-    <g id="half">
-      <path d="M-3 0 29 91" stroke="#460e22" stroke-width="25"/>
-      <path d="M-3 0 29 91" stroke="url(#gold)" stroke-width="20"/>
-      <path d="M4 1 36 92" stroke="#ffe88d" stroke-width="3"/>
-      <path fill="none" stroke="#eda844" stroke-width="4.5" d="M53 74q-6 6-6 10c0 13 21 13 21 0q0-4-6-10"/>
-      <use href="#peg" x="35" y="15"/><use href="#peg" x="93" y="14"/>
-      <use href="#peg" x="61" y="42"/><use href="#peg" x="89" y="71"/>
-      <path d="M83 85v15m-49-8v8" stroke="url(#gold)" stroke-width="6"/>
-    </g>
+    <path id="face" fill="#1c0d06" d="M-6-24h4v5h-4zM2-24h4v5h-4zM-3-14h6v3h-6z"/>
   </defs>
-  <path d="M0 7Q49 1 106 21h28Q190 0 240 7v93H0z" fill="url(#table)"/>
-  <path d="M0 7Q49 1 106 21h28Q190 0 240 7" stroke="#832b21" stroke-width="4" fill="none"/>
-  <path d="M0 11Q49 5 106 25h28Q190 4 240 11" stroke="#ffbc44" stroke-width="3" fill="none"/>
-  <use href="#half"/><use href="#half" transform="translate(240) scale(-1 1)"/>
-  <path d="m28 28 2 6 7 2-7 2-2 6-2-6-7-2 7-2zm149 22 4 9 8 3-8 3-4 9-3-9-8-3 8-3z" fill="#fff4a6"/>
+  <path fill="#a6e04a" d="M0 44h16v-4h22v-4h34v4h20v5h30v-4h26v-6h36v3h22v6h34v56H0z"/>
+  <path fill="#5fb526" d="M0 58h26v-4h30v3h28v6h40v-5h34v-4h30v5h28v-3h24v44H0z"/>
+  <use href="#peg" transform="translate(40 66) scale(.72)"/><use href="#peg" transform="translate(204 64) scale(.66)"/>
+  <path fill="url(#near)" d="M0 74h20v-3h18v4h30v3h34v-3h38v-4h32v3h30v4h20v-3h18v25H0z"/>
+  <g transform="translate(170 84)"><use href="#peg"/><use href="#face"/></g><g transform="translate(66 88) scale(.94)"><use href="#peg"/></g>
+  <path fill="#b9ee58" d="M8 74v-5h2v5zM12 74v-3h2v3zM92 78v-6h2v6zM97 78v-4h2v4zM126 71v-5h2v5zM218 78v-6h2v6zM223 78v-3h2v3zM196 75v-4h2v4z"/>
+  <path fill="#fff7dc" d="M22 82h6v2h-6zM24 80h2v6h-2zM108 88h6v2h-6zM110 86h2v6h-2zM214 90h6v2h-6zM216 88h2v6h-2z"/><path fill="#ffca3a" d="M24 82h2v2h-2zM110 88h2v2h-2zM216 90h2v2h-2z"/>
+  <path fill="#f0605b" d="M130 92h4v2h-4zM131 91h2v4h-2zM36 93h4v2h-4zM37 92h2v4h-2z"/>
 </svg>

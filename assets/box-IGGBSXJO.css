@@ -1,0 +1,4 @@
+/* The games page: the knight as a ball where the old game had a glass one. Loaded after shelf-*.css. */
+.peg :is(.case-friend,.try-friend){aspect-ratio:214/230;border:0;border-radius:0;box-shadow:none;background:url(/studio-preview/media/bubba-peg-survivors/ball.webp) center/contain no-repeat}
+.peg .case-friend{width:19%;left:40%;bottom:5%}
+.peg.game-box{--evening:url(/studio-preview/images/shelf-peg.svg)}
